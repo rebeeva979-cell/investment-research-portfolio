@@ -10,7 +10,7 @@
 - **Bilingual portfolio (RU/EN):** [`docs/index.html`](docs/index.html)
 - **ETHFI case:** [`docs/ethfi.html`](docs/ethfi.html) · [verification report](04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_2026-11-20.md)
 - **Method:** [`docs/method.html`](docs/method.html)
-- **On-chain department:** [`docs/onchain-department.html`](docs/onchain-department.html) · [AI-native model](docs/ai-investment-company.html)
+- **Method:** [`docs/method.html`](docs/method.html) · source verification and research workflow are described in the repository documents.
 - **CV:** [`docs/cv.html`](docs/cv.html) · [PDF](docs/assets/Marina_Rebeeva_CV.pdf)
 - **Casebook:** [`06_PORTFOLIO_CAREER/PORTFOLIO_CASEBOOK.md`](06_PORTFOLIO_CAREER/PORTFOLIO_CASEBOOK.md)
 - **Status:** [`00_README/PROJECT_STATUS.md`](00_README/PROJECT_STATUS.md)
@@ -59,10 +59,12 @@ docs/                       public bilingual site (GitHub Pages root)
 01_LTC/ … 05_OTHER_ASSETS/  research cases and data packs
 04_ETHFI/                   ETHFI thesis, model, risk, on-chain report
    onchain/                  reproducible fetch → build → check pipeline
-06_PORTFOLIO_CAREER/        casebook, IPS, work plan, CV/LinkedIn copy
 07_HNT/                     HNT carrier economics and emission-risk case
-08_ONCHAIN_DEPARTMENT/      public operating model, roles and skill matrix
 07_PUBLICATION/             legacy publication builds
+
+Note: career planning, IPS, personal holdings, internal work plans and AI/on-chain
+department materials are kept outside the public export. They are not required to
+reproduce the research cases and should not be published with this repository.
 ```
 
 ## Reproducibility

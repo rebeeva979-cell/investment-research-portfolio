@@ -1,0 +1,4474 @@
+{
+ "items": [
+  {
+   "block_hash": "0xd9d248bf6167b830bef122b0826030eef534a6fe8281d1bdbc07a4a0210f4316",
+   "block_number": 25693074,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 234,
+   "method": "0x6a761202",
+   "timestamp": "2026-08-06T03:00:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xe990584F0C89AF7691832F8A59403725Df0D7Fd3",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "2000000000"
+   },
+   "transaction_hash": "0x7b44c4c9de2b4de40a2c9d25d46dfac2755c521e79bd6745888af8493a04525d",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xd9d248bf6167b830bef122b0826030eef534a6fe8281d1bdbc07a4a0210f4316",
+   "block_number": 25693074,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 233,
+   "method": "0x6a761202",
+   "timestamp": "2026-08-06T03:00:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x647Eb554DAD243351b641B64940E1F18310D9B61",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "1000000000"
+   },
+   "transaction_hash": "0x7b44c4c9de2b4de40a2c9d25d46dfac2755c521e79bd6745888af8493a04525d",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xd9d248bf6167b830bef122b0826030eef534a6fe8281d1bdbc07a4a0210f4316",
+   "block_number": 25693074,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 232,
+   "method": "0x6a761202",
+   "timestamp": "2026-08-06T03:00:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x6eDA08231cE926192B9bBC0859117D9F363c7564",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "866650000"
+   },
+   "transaction_hash": "0x7b44c4c9de2b4de40a2c9d25d46dfac2755c521e79bd6745888af8493a04525d",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9848626467c1808ff189fe22c09698ceefae72b60de65e32bad321700295a3c7",
+   "block_number": 25685647,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x452836Dc71903b8Af28AFfFAc33dB177060ACad8",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 579,
+   "method": "0x24856bc3",
+   "timestamp": "2026-08-05T02:09:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "6688000000"
+   },
+   "transaction_hash": "0x8bd87e283ff70c00258878a394af50922659ebe9d02056b94d3d11dfc6cc2c17",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x5defed72643b1d4c755a22cacdc2dc7d5effaceb721f9c3fa32071379b526c40",
+   "block_number": 25685639,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x452836Dc71903b8Af28AFfFAc33dB177060ACad8",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 979,
+   "method": "0x24856bc3",
+   "timestamp": "2026-08-05T02:08:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "100000000"
+   },
+   "transaction_hash": "0x591d04b8fc22420f10ebe4a0d494e1d4978acfbace9a3f075dfa67cdd9bb86af",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xaf6cb0f52dc672ff0edb1972dc031a36570424d322ff05ee7a235f590e5cce49",
+   "block_number": 25684545,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xB251555e0c395BD0A0e3d2b3Db5e9e0B6cf8cA5E",
+    "implementations": [
+     {
+      "address_hash": "0x27DbD0e71b85700E29994d6D3a51F2e32442AA61",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 863,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T22:28:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "500"
+   },
+   "transaction_hash": "0xd0bfda6519873049f24a39f04c1909877be60d6705b3b80a8fe25638a09be04f",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xe571a443076e38cbe0a98eb00af901abe43a2de91ea9019eccbd29695f70f312",
+   "block_number": 25684533,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x4ECFD900A4D80EdbE47A98acfEe6F16AeF89db43",
+    "implementations": [
+     {
+      "address_hash": "0xeCAD547E905892Ff19D162Ca57b91f0fEcF78469",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 808,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T22:26:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "150"
+   },
+   "transaction_hash": "0x418f7029d60608f96e7e18c18442b03fb8413f0164013ec024c3772668ac768c",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xe571a443076e38cbe0a98eb00af901abe43a2de91ea9019eccbd29695f70f312",
+   "block_number": 25684533,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xb25191d20DE4De02994C36a1D008588cBbf3Ca5e",
+    "implementations": [
+     {
+      "address_hash": "0xeCAD547E905892Ff19D162Ca57b91f0fEcF78469",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 806,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T22:26:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "500"
+   },
+   "transaction_hash": "0x418f7029d60608f96e7e18c18442b03fb8413f0164013ec024c3772668ac768c",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x4365b4e855bede1fa1036087c13b1d11b420a52c97a2eb8f9de5d84cdb49bff1",
+   "block_number": 25684123,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x46CBeD73AF0674bcC117b018567aC437744C85E7",
+    "implementations": [
+     {
+      "address_hash": "0x27DbD0e71b85700E29994d6D3a51F2e32442AA61",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 699,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T21:03:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "456"
+   },
+   "transaction_hash": "0x724af5c91657f7e859ffed0c4d1f4e1065094849f65f7045cae98442c99aa6d9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xad16179d54022746032d01ae74791b550fa08a96b2180f3cff3368f76b7ecd36",
+   "block_number": 25684104,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x46Cba1e9B1e5Db32dA28428f2fb85587BCb785E7",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "Beacon Depositor",
+       "ordinal": 0,
+       "slug": "beacon-depositor",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 95,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T20:59:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "93672146401"
+   },
+   "transaction_hash": "0x702fc0416981123317f12dfff83a4649976a9c8f69cc2721b288c119ad8cfe4d",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x11475ed4aa8e884df6d7ac59eda17706c377fe0a394dac34ec8feac6963384e8",
+   "block_number": 25683920,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xB251555e0c395BD0A0e3d2b3Db5e9e0B6cf8cA5E",
+    "implementations": [
+     {
+      "address_hash": "0x27DbD0e71b85700E29994d6D3a51F2e32442AA61",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 336,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T20:22:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "500"
+   },
+   "transaction_hash": "0x09bdb820d752661a67b6364be8ad661a55171ecc709c3613c2eb31049ce7b735",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xa1ec8cebd917d9a913d7fa240fa1fb2a35ddd22d5d8643b748d67b8862d13926",
+   "block_number": 25683911,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xb25191d20DE4De02994C36a1D008588cBbf3Ca5e",
+    "implementations": [
+     {
+      "address_hash": "0xeCAD547E905892Ff19D162Ca57b91f0fEcF78469",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1034,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T20:21:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "500"
+   },
+   "transaction_hash": "0xa976ae7e67795c25f6794bf76358d7ec2be2104faa33f4945998d3d917609f9f",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xa1ec8cebd917d9a913d7fa240fa1fb2a35ddd22d5d8643b748d67b8862d13926",
+   "block_number": 25683911,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x4ECFD900A4D80EdbE47A98acfEe6F16AeF89db43",
+    "implementations": [
+     {
+      "address_hash": "0xeCAD547E905892Ff19D162Ca57b91f0fEcF78469",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1032,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T20:21:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "150"
+   },
+   "transaction_hash": "0xa976ae7e67795c25f6794bf76358d7ec2be2104faa33f4945998d3d917609f9f",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x1b5744fc6492d9b043cf681c7891c1977308e1503123ecfa69802df31de492c3",
+   "block_number": 25683855,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x4ECF6649aC684E4AC5A328D59F31CC552f36D643",
+    "implementations": [
+     {
+      "address_hash": "0x27DbD0e71b85700E29994d6D3a51F2e32442AA61",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1286,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T20:09:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "150"
+   },
+   "transaction_hash": "0xc98770ebb4fedd7accf1261e6718c89ce8df36f7472f9f475b348652590e6323",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xc4fdd6a1dc9fea315030ef773a6306b6ee93177ab8ffc541b17401ef403ce77a",
+   "block_number": 25683849,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xB251555e0c395BD0A0e3d2b3Db5e9e0B6cf8cA5E",
+    "implementations": [
+     {
+      "address_hash": "0x27DbD0e71b85700E29994d6D3a51F2e32442AA61",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 764,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-08-04T20:08:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "500"
+   },
+   "transaction_hash": "0x2568bfd99d262824a6b1029c94b15f9d6fe8d9c395768cb284ab99166225315b",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xc4fdd6a1dc9fea315030ef773a6306b6ee93177ab8ffc541b17401ef403ce77a",
+   "block_number": 25683849,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 691,
+   "method": "0x6a761202",
+   "timestamp": "2026-08-04T20:08:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x4ECF024b92f36C27F487dcb88cF109A6704ED643",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "150000000000"
+   },
+   "transaction_hash": "0x3682f24354028884151c9600e7d961ad9edb13acefae7c31717db670d69642a9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xe42ab3d534c0f727a4cc86a04946e68c1f06d14b9b3a81b4045d4c310d14c321",
+   "block_number": 25683844,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 402,
+   "method": "0x6a761202",
+   "timestamp": "2026-08-04T20:07:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xb2513FB17000C51232eB19a82a246d34641Cca5e",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "500000000000"
+   },
+   "transaction_hash": "0x9d7be924048bc629fc49bd84102486d294db7a2f5f99899891d8b2c93cc6233a",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xabea0b31031e5a22c8aef835c85cc4d3d8c13897d5ea2659cf88e6bf796899ac",
+   "block_number": 25683420,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x25Ec9E5a96AdD501Cb544CcD9451be551aCEFAB6",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 144,
+   "method": "0x6a761202",
+   "timestamp": "2026-08-04T18:42:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "798990951018"
+   },
+   "transaction_hash": "0xf5973a0cae832a0d3e13f336796865dcaf19d6794ccdb25cea015e582fba88ac",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xde6036d91b3e23deb30aab5ee311057659497e23f04ef0e9d8bcf85aedac44b6",
+   "block_number": 25651658,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xE22C0211FEFb8a9707946DfA29Ca40bEad8F3Cc5",
+    "implementations": [
+     {
+      "address_hash": "0x27DbD0e71b85700E29994d6D3a51F2e32442AA61",
+      "name": null
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 777,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-07-31T08:31:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "300"
+   },
+   "transaction_hash": "0xaf84f7f5dba8ee0b8a7e4b1b7d9c16de33e40d7febee6fb9468669453f0e05a3",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x6793166018f33f393d979315a0c1ad5138b4a5ac5340d647e255b8b2d23af3aa",
+   "block_number": 25648463,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 842,
+   "method": "0xa9059cbb",
+   "timestamp": "2026-07-30T21:49:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xe22Cbf39e901553ca482686d7e1b681EDCe33cC5",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "0"
+   },
+   "transaction_hash": "0xa7ecf655c2e04d66e10aed732553edecda618c93c2fae9040b25a6050cc5faea",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x8bbfcbf4e1bce008904b2b2c5618fafba01f8837d418364923f9a608e3e0355f",
+   "block_number": 25647771,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 470,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-30T19:30:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x0FCDa4D56Ce5Ade64031A66C2838401f3448e1A9",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "21837810000"
+   },
+   "transaction_hash": "0xac56ae3317ea12dfa610fa17ac38db05a46bb4824d51c53525fbd21cfb70ce11",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x8bbfcbf4e1bce008904b2b2c5618fafba01f8837d418364923f9a608e3e0355f",
+   "block_number": 25647771,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 469,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-30T19:30:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x0FCDa4D56Ce5Ade64031A66C2838401f3448e1A9",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "14013230000"
+   },
+   "transaction_hash": "0xac56ae3317ea12dfa610fa17ac38db05a46bb4824d51c53525fbd21cfb70ce11",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xfaf367114aaa3a815a4db23f10ddfbec85582e7edcc8f927911bfc97e78755b7",
+   "block_number": 25647748,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 85,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-30T19:25:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xe22c831aCBe0E2DBf890A90ED0c6AF6eCB253cc5",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "30000000000"
+   },
+   "transaction_hash": "0xfb6e7be35eb65bc06cf769c11dd69187fe2537976fa2d3596b710332a53bb027",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2e969b3445921196d269fb802b2d75a05f07dc573fe7cc0411f326be3fa7fdb1",
+   "block_number": 25641582,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1072,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:48:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xe3580dc4f538823deAd072253150481ccBF8f81C",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "365000000"
+   },
+   "transaction_hash": "0x57c65355e918b7c55f0094fa5a48ac6ace131545aebed69c6fe2c762d01b1e98",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2e969b3445921196d269fb802b2d75a05f07dc573fe7cc0411f326be3fa7fdb1",
+   "block_number": 25641582,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1071,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:48:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x779D305AC1B38027693Ab54Cf96910E9c1aF17c3",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "195890000"
+   },
+   "transaction_hash": "0x57c65355e918b7c55f0094fa5a48ac6ace131545aebed69c6fe2c762d01b1e98",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2e969b3445921196d269fb802b2d75a05f07dc573fe7cc0411f326be3fa7fdb1",
+   "block_number": 25641582,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1070,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:48:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x82b2DE83Ac72b1D8aDd1ed3c1dCee46894d43bEd",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "1036610000"
+   },
+   "transaction_hash": "0x57c65355e918b7c55f0094fa5a48ac6ace131545aebed69c6fe2c762d01b1e98",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2e969b3445921196d269fb802b2d75a05f07dc573fe7cc0411f326be3fa7fdb1",
+   "block_number": 25641582,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1069,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:48:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xc3eCd7432C05e0E2ECF9Da9FF5a87836eC872d30",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "1475650000"
+   },
+   "transaction_hash": "0x57c65355e918b7c55f0094fa5a48ac6ace131545aebed69c6fe2c762d01b1e98",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2412fd4b03c442d8203d147886651a4183b1d20aeb7133ad282901abbe46bd92",
+   "block_number": 25641572,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 530,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:46:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xE17DD0559b2668BE303D37A46BDc10935a5695f5",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "353140000"
+   },
+   "transaction_hash": "0x970a5db9b4626435885e471eeb9ce33b18ec8aa433b71fce9ef81057f1cb33aa",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2412fd4b03c442d8203d147886651a4183b1d20aeb7133ad282901abbe46bd92",
+   "block_number": 25641572,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 529,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:46:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x20BA8b6E71d4E9dF4228a4b5e25e634e6F7D0C1b",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "407550000"
+   },
+   "transaction_hash": "0x970a5db9b4626435885e471eeb9ce33b18ec8aa433b71fce9ef81057f1cb33aa",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2412fd4b03c442d8203d147886651a4183b1d20aeb7133ad282901abbe46bd92",
+   "block_number": 25641572,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 528,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:46:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf541ad506CD1D0B7b079302c32502cf415Ef9748",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "41990000"
+   },
+   "transaction_hash": "0x970a5db9b4626435885e471eeb9ce33b18ec8aa433b71fce9ef81057f1cb33aa",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2412fd4b03c442d8203d147886651a4183b1d20aeb7133ad282901abbe46bd92",
+   "block_number": 25641572,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 527,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:46:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x2b768c4ea0cA25674557FB3bd3aA12a851E7aa64",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "1227480000"
+   },
+   "transaction_hash": "0x970a5db9b4626435885e471eeb9ce33b18ec8aa433b71fce9ef81057f1cb33aa",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x2412fd4b03c442d8203d147886651a4183b1d20aeb7133ad282901abbe46bd92",
+   "block_number": 25641572,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 526,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:46:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x6908B745B2EcDf0352C0051212462c6Fa503a0f7",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "5361640000"
+   },
+   "transaction_hash": "0x970a5db9b4626435885e471eeb9ce33b18ec8aa433b71fce9ef81057f1cb33aa",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9dd4783516e653f81bc273ac89a0050c450c425dd67443dacd2b6e360499bd86",
+   "block_number": 25641555,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 188,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:43:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x3Ce23eD437235C81aB776F86EA1ea31158818dEc",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "6650000"
+   },
+   "transaction_hash": "0xc5bf522b222bf93a49f31abe14a8de2d5b521d5026458bd77c0d6719758fd190",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9dd4783516e653f81bc273ac89a0050c450c425dd67443dacd2b6e360499bd86",
+   "block_number": 25641555,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 187,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-29T22:43:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x3Ce23eD437235C81aB776F86EA1ea31158818dEc",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "7006510000"
+   },
+   "transaction_hash": "0xc5bf522b222bf93a49f31abe14a8de2d5b521d5026458bd77c0d6719758fd190",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9091f2ef579bcd67ae89735deac55e71636d5578d2a3d6d7ae92c8d14ee7a10a",
+   "block_number": 25632389,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 667,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T16:03:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xe22c831aCBe0E2DBf890A90ED0c6AF6eCB253cc5",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "15467020000"
+   },
+   "transaction_hash": "0xe9f3f376e4c26c75e22191d539a0b7a228724a2ec4a543bcb0bec6c09431a8bd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9091f2ef579bcd67ae89735deac55e71636d5578d2a3d6d7ae92c8d14ee7a10a",
+   "block_number": 25632389,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 666,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T16:03:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x20BA8b6E71d4E9dF4228a4b5e25e634e6F7D0C1b",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "5800000000"
+   },
+   "transaction_hash": "0xe9f3f376e4c26c75e22191d539a0b7a228724a2ec4a543bcb0bec6c09431a8bd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9091f2ef579bcd67ae89735deac55e71636d5578d2a3d6d7ae92c8d14ee7a10a",
+   "block_number": 25632389,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 665,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T16:03:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xa9F25833E273586C990ADc6dC213703013b107A2",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "12057930000"
+   },
+   "transaction_hash": "0xe9f3f376e4c26c75e22191d539a0b7a228724a2ec4a543bcb0bec6c09431a8bd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9091f2ef579bcd67ae89735deac55e71636d5578d2a3d6d7ae92c8d14ee7a10a",
+   "block_number": 25632389,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 664,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T16:03:11.000000Z",
+   "to": {
+    "ens_domain_name": "inlovewith.eth",
+    "hash": "0xdb59FB1e9301696b479F3e44Eb44d57f3A39442a",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "Beacon Depositor",
+       "ordinal": 0,
+       "slug": "beacon-depositor",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "12057930000"
+   },
+   "transaction_hash": "0xe9f3f376e4c26c75e22191d539a0b7a228724a2ec4a543bcb0bec6c09431a8bd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9091f2ef579bcd67ae89735deac55e71636d5578d2a3d6d7ae92c8d14ee7a10a",
+   "block_number": 25632389,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 663,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T16:03:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x2b768c4ea0cA25674557FB3bd3aA12a851E7aa64",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "1000000000"
+   },
+   "transaction_hash": "0xe9f3f376e4c26c75e22191d539a0b7a228724a2ec4a543bcb0bec6c09431a8bd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf7e8b198c32865cde86fa8cdc3a92b46b872267cfd7cc0008465aaa4ca1cd527",
+   "block_number": 25631937,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 359,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T14:32:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9daAa8268781dA4538610b1F8851E48f7b6c3c54",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "9557930000"
+   },
+   "transaction_hash": "0x2ea8f155acdd16ced7b7bca99d34fc8abd59f3a78a3d8a858f1cf262bbefcabd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf7e8b198c32865cde86fa8cdc3a92b46b872267cfd7cc0008465aaa4ca1cd527",
+   "block_number": 25631937,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 358,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T14:32:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xc3eCd7432C05e0E2ECF9Da9FF5a87836eC872d30",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "14500000000"
+   },
+   "transaction_hash": "0x2ea8f155acdd16ced7b7bca99d34fc8abd59f3a78a3d8a858f1cf262bbefcabd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf7e8b198c32865cde86fa8cdc3a92b46b872267cfd7cc0008465aaa4ca1cd527",
+   "block_number": 25631937,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 357,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T14:32:11.000000Z",
+   "to": {
+    "ens_domain_name": "simone.dev",
+    "hash": "0x895c5A67168ab29D5E8E96a55f933ad7C948C612",
+    "implementations": [
+     {
+      "address_hash": "0x5A7FC11397E9a8AD41BF10bf13F22B0a63f96f6d",
+      "name": "AmbireAccount7702"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip7702",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3124590000"
+   },
+   "transaction_hash": "0x2ea8f155acdd16ced7b7bca99d34fc8abd59f3a78a3d8a858f1cf262bbefcabd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf7e8b198c32865cde86fa8cdc3a92b46b872267cfd7cc0008465aaa4ca1cd527",
+   "block_number": 25631937,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 356,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T14:32:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xa28dD4D75E8D2165c952a1A9767B2f9C2A135A4f",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3945630000"
+   },
+   "transaction_hash": "0x2ea8f155acdd16ced7b7bca99d34fc8abd59f3a78a3d8a858f1cf262bbefcabd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf7e8b198c32865cde86fa8cdc3a92b46b872267cfd7cc0008465aaa4ca1cd527",
+   "block_number": 25631937,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 355,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T14:32:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x69f98dC06160dBAD256D7F5b50efdDcb6FDDfCd5",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "10891260000"
+   },
+   "transaction_hash": "0x2ea8f155acdd16ced7b7bca99d34fc8abd59f3a78a3d8a858f1cf262bbefcabd",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb221f50aa519ea991e3b52169fc717b5680905790aac9b40ff359dca3bc3b7b1",
+   "block_number": 25631570,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 350,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T13:18:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xa015326aD5Cf4Fa2Ca7BC36e7985A15705520300",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "4362300000"
+   },
+   "transaction_hash": "0x51a70f6385a143c11d7140454bdd162007a74020f8cf139b45086615627fee63",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb221f50aa519ea991e3b52169fc717b5680905790aac9b40ff359dca3bc3b7b1",
+   "block_number": 25631570,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 349,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T13:18:23.000000Z",
+   "to": {
+    "ens_domain_name": "saturnino.eth",
+    "hash": "0xf1C30D30E07E6940D1C12Ea25502e2c40d752171",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "7487300000"
+   },
+   "transaction_hash": "0x51a70f6385a143c11d7140454bdd162007a74020f8cf139b45086615627fee63",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb221f50aa519ea991e3b52169fc717b5680905790aac9b40ff359dca3bc3b7b1",
+   "block_number": 25631570,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 348,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T13:18:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xf541ad506CD1D0B7b079302c32502cf415Ef9748",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "2264480000"
+   },
+   "transaction_hash": "0x51a70f6385a143c11d7140454bdd162007a74020f8cf139b45086615627fee63",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb221f50aa519ea991e3b52169fc717b5680905790aac9b40ff359dca3bc3b7b1",
+   "block_number": 25631570,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 347,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T13:18:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9a3c4E8F61b2Ba2f790f310574fD0f2932E3E5de",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "7793450000"
+   },
+   "transaction_hash": "0x51a70f6385a143c11d7140454bdd162007a74020f8cf139b45086615627fee63",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb221f50aa519ea991e3b52169fc717b5680905790aac9b40ff359dca3bc3b7b1",
+   "block_number": 25631570,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 346,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T13:18:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xecac6805E5Cd9509983eCb6b8C39b26F1204a128",
+    "implementations": [
+     {
+      "address_hash": "0xb71dB550d089d494053e9967401c04AB34B568CC",
+      "name": "TopUpV2"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "BeaconProxy",
+    "private_tags": [],
+    "proxy_type": "eip1967_beacon",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "2076980000"
+   },
+   "transaction_hash": "0x51a70f6385a143c11d7140454bdd162007a74020f8cf139b45086615627fee63",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x26074f4201a26d064604bf6f86f2b0741aaab3044262dac38c2fe275dc6fc0dc",
+   "block_number": 25631526,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 43,
+   "method": "0x6a761202",
+   "timestamp": "2026-07-28T13:09:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xea76221145500Cb54874fC16FB8b31221f78E653",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629191",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44511826970872985",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "16224590000"
+   },
+   "transaction_hash": "0x97f199dbdb4117ed20c8d68abc63dc5ff9a248a1ca919d32164adc779819853a",
+   "type": "token_transfer"
+  }
+ ],
+ "next_page_params": {
+  "index": 43,
+  "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "block_number": 25631526
+ }
+}

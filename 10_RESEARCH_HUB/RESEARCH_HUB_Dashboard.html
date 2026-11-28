@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Hub Dashboard — 2026-11-27</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#0b1220;color:#e5edf7;margin:0;padding:24px;line-height:1.45}
+h1,h2{color:#7dd3fc} table{border-collapse:collapse;width:100%;margin:12px 0 24px;font-size:14px}
+th,td{border:1px solid #1e293b;padding:8px 10px;text-align:left} th{background:#132035}
+.card{background:#111a2d;border:1px solid #1e293b;border-radius:8px;padding:14px 16px;margin:12px 0}
+a{color:#6ee7c8} code{background:#1e293b;padding:2px 5px;border-radius:4px}
+</style></head><body>
+<h1>Investment Research Hub — 2026-11-27</h1>
+<p>Собрано автоматически из первичных источников (Ethereum/Base RPC, SEC EDGAR) и агрегаторов (DefiLlama, CoinGecko, DexScreener, GoPlus).
+Отдельные дашборды: <a href="../08_MORPHO/MORPHO_Dashboard.html">MORPHO v0</a> · <a href="../09_UNI/UNI_Dashboard.html">UNI v0</a> ·
+<a href="../06_PORTFOLIO_CAREER/PROJECT_VERDICTS_2026-11-27.md">Вердикты по проектам</a>.</p>
+
+<h2>1. Проверка денежного потока держателям (DefiLlama 30d / 90d)</h2>
+<table><tr><th>Протокол</th><th>Revenue 30d</th><th>Revenue 90d</th><th>Holders 30d</th><th>Holders 90d</th><th>Дней с выплатой (90d)</th><th>Последняя дата</th></tr>
+<tr><td><b>uniswap</b></td><td>$8.13M</td><td>$30.99M</td><td>$8.13M</td><td><b>$30.99M</b></td><td>90/90</td><td>2026-11-27</td></tr><tr><td><b>aave</b></td><td>$7.05M</td><td>$17.13M</td><td>$0</td><td><b>$0</b></td><td>0/90</td><td>—</td></tr><tr><td><b>jupiter</b></td><td>$7.10M</td><td>$22.83M</td><td>$4.25M</td><td><b>$8.58M</b></td><td>89/90</td><td>2026-11-25</td></tr><tr><td><b>lido</b></td><td>$2.85M</td><td>$8.34M</td><td>$1.83M</td><td><b>$4.08M</b></td><td>2/90</td><td>2026-11-16</td></tr><tr><td><b>ether.fi</b></td><td>$3.73M</td><td>$11.24M</td><td>$0</td><td><b>$0</b></td><td>0/90</td><td>—</td></tr><tr><td><b>chainlink</b></td><td>$5.47M</td><td>$14.18M</td><td>$5.47M</td><td><b>$14.18M</b></td><td>13/90</td><td>2026-11-26</td></tr><tr><td><b>morpho</b></td><td>$0</td><td>$0</td><td>$0</td><td><b>$0</b></td><td>0/90</td><td>—</td></tr><tr><td><b>compound-finance</b></td><td>$365.3k</td><td>$1.06M</td><td>$0</td><td><b>$0</b></td><td>0/90</td><td>—</td></tr></table>
+
+<div class="card">
+<b>Ончейн-проверки (Ethereum RPC + Blockscout):</b><br>
+• <b>UNI:</b> на адресе <code>0xdead</code> лежит <b>114,689,581 UNI</b> из 1,000,000,000 (11.47% сожжено навсегда).<br>
+• <b>AAVE:</b> последнее поступление AAVE в Collector — <b>2026-04-19</b>; за последние 90 дней holders revenue = <b>$0</b>.<br>
+• <b>TIBBIR (Base RPC + GoPlus):</b> Base totalSupply = <b>410,295,833</b> (миграция на Robinhood Chain), <code>owner()</code> = <code>0xe220329659d41b2a9f26e83816b424bdacf62567</code> (не нулевой!), LP не заблокирован (<code>is_locked=0</code>), honeypot=0, holders=79998.
+</div>
+
+<h2>2. Акции: ZNTL, GPRO, LYFT (SEC EDGAR TTM + баланс)</h2>
+<table><tr><th>Тикер</th><th>Цена</th><th>Выручка TTM</th><th>OCF TTM</th><th>SBC TTM</th><th>Кэш + ценные бумаги</th><th>Обязательства</th><th>Акций</th><th>Последний SEC filing</th></tr>
+<tr><td><b>ZNTL</b></td><td>$1.66</td><td>—</td><td>$-133.84M</td><td>$12.75M</td><td>$228.89M</td><td>$65.31M</td><td>98.3M</td><td>2026-11-16 SCHEDULE 13G/A</td></tr><tr><td><b>GPRO</b></td><td>$0.526</td><td>$501.87M</td><td>$-36.86M</td><td>$15.28M</td><td>$33.53M</td><td>$433.44M</td><td>—</td><td>2026-11-23 PRER14A</td></tr><tr><td><b>LYFT</b></td><td>$17.85</td><td>$6.91B</td><td>$1.23B</td><td>$297.76M</td><td>$1.90B</td><td>$6.30B</td><td>377.9M</td><td>2026-11-25 144</td></tr></table>
+
+<h2>3. Сводка решений: стоит ли инвестировать (на 28.11.2026)</h2>
+<table>
+<tr><th>Статус</th><th>Активы</th><th>Главное основание</th><th>Отчёт / Decision Card</th></tr>
+<tr><td><b>🟢 Инвестировать (частями)</b></td><td><b>UNI</b>, <b>LYFT</b>, <b>BTC/ETH</b> (core)</td><td>UNI: 114.69M сожжено, $31M/90d (23×); LYFT: 6.5–7.9× чистый FCF (10-Q), +17% GB, buyback $450M; BTC/ETH — отсутствующий core</td><td><a href="../09_UNI/UNI_DECISION_CARD_2026-11-28.md">UNI Card</a> · <a href="../05_OTHER_ASSETS/LYFT_FCF_BRIDGE_2026-11-28.md">LYFT FCF</a></td></tr>
+<tr><td><b>🟡 Ждать / малой долей</b></td><td><b>AAVE</b>, <b>JUP</b>, <b>LDO</b>, <b>ETHFI</b>, <b>LINK</b></td><td>AAVE: $0 держателям 90d (выкуп стоит с 19.04); LDO: NEST ограничен порогом $40M/год; JUP: разлоки; ETHFI: $0 в sETHFI; LINK: 120×</td><td><a href="AAVE_LDO_ONCHAIN_CHECK_2026-11-28.md">AAVE/LDO</a></td></tr>
+<tr><td><b>🟠 Катализатор / watchlist</b></td><td><b>LTC</b> (34% книги), <b>MORPHO</b>, <b>ZNTL</b></td><td>LTC: сокращать к халвингу 07.2027; MORPHO: Eth 1B vs Base 26M сведено, но fee switch=$0; ZNTL: бинарный биотех</td><td><a href="../01_LTC/LTC_VERIFICATION_REPORT_2026-11-28.md">LTC</a> · <a href="../08_MORPHO/MORPHO_DECISION_CARD_2026-11-28.md">MORPHO</a></td></tr>
+<tr><td><b>🔴 Не инвестировать</b></td><td><b>SNX</b>, <b>GPRO</b>, <b>TIBBIR</b>, <b>ATOM</b>, <b>DOT</b>, EGLD, ZRX, COMP, AVAIL, ROSE, LRC и хвост</td><td>Нет выручки держателям или критический риск (SNX: 303× до hurdle; GPRO: нет 8-K о продлении $395M; TIBBIR: owner!=0, LP не лочен; ATOM 10% инфл.)</td><td><a href="../02_SNX/SNX_VERIFICATION_REPORT_2026-11-28.md">SNX</a> · <a href="../06_PORTFOLIO_CAREER/ATOM_DOT_DEEP_DIVE_2026-11-28.md">ATOM/DOT</a></td></tr>
+</table>
+
+<p><small>Ограничения: DefiLlama /emission (разлоки) требует Pro API (HTTP 402). Данные не являются индивидуальной инвестиционной рекомендацией.</small></p>
+</body></html>

@@ -1,0 +1,11 @@
+claim_id,metric,value,unit,as_of,source_url,raw_file,method,status,note
+UNI-001,contract,0x1f9840a85d5af5bf1d1762f925bdaddc4201f984,address,2026-11-26,https://developers.uniswap.org/docs/ecosystem/governance/uni,raw/2026-11-26/rpc_total_supply.json,official Ethereum UNI address cross-check,verified,mainnet token
+UNI-002,total_supply_official,1000000000,UNI,2026-11-26,https://developers.uniswap.org/docs/ecosystem/governance/uni,raw/2026-11-26/rpc_total_supply.json,official genesis/max supply and RPC totalSupply,verified,protocol docs state 1B genesis
+UNI-003,circulating_supply_aggregator,607095895.875979,UNI,2026-11-26,https://api.coingecko.com/api/v3/coins/uniswap,raw/2026-11-26/coingecko.json,CoinGecko market_data.circulating_supply,verified_aggregator,scope requires reconciliation
+UNI-004,supply_scope_gap,12.948862038067865,percent,2026-11-26,https://ethereum.publicnode.com,raw/2026-11-26/rpc_total_supply.json,(RPC / CoinGecko total)-1,blocked,do not silently replace total with circulating
+UNI-005,tvl,3246874926,USD,2026-11-26,https://api.llama.fi/protocol/uniswap,raw/2026-11-26/defillama_protocol.json,last protocol TVL point,verified_aggregator,protocol-level snapshot
+UNI-006,fees_30d,68916106.11,USD,2026-11-26,https://api.llama.fi/summary/fees/uniswap?dataType=dailyFees,raw/2026-11-26/defillama_fees.json,total30d,verified_aggregator,fees are not holder cash flow
+UNI-007,revenue_30d,8291427,USD,2026-11-26,https://api.llama.fi/summary/fees/uniswap?dataType=dailyRevenue,raw/2026-11-26/defillama_revenue.json,total30d,verified_aggregator,revenue is protocol-level aggregator data
+UNI-008,holders_count,432155,count,2026-11-26,https://eth.blockscout.com/api/v2/tokens/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984,raw/2026-11-26/blockscout_token.json,Blockscout token metadata,verified_aggregator,not a free-float count
+UNI-009,top10_holder_share,85.52594562635063,percent,2026-11-26,https://eth.blockscout.com/api/v2/tokens/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984/holders,raw/2026-11-26/blockscout_holders.json,sum top10 / circulating base,verified_with_caveat,includes contracts/treasury/bridges
+UNI-010,value_accrual,burn_mechanism_only,qualitative,2026-11-26,https://developers.uniswap.org/docs/ecosystem/governance/uni,none,official fee and burn description,verified_with_caveat,no pro-rata revenue claim

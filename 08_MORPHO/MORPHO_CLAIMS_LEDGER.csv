@@ -1,0 +1,11 @@
+claim_id,metric,value,unit,as_of,source_url,raw_file,method,status,note
+MOR-001,contract,0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842,address,2026-11-26,https://docs.morpho.org/developers/contracts/addresses/,raw/2026-11-26/rpc_total_supply.json,official Base MORPHO address cross-check,verified,wrapped MORPHO on Base
+MOR-002,total_supply_aggregator,1000000000,MORPHO,2026-11-26,https://api.coingecko.com/api/v3/coins/morpho,raw/2026-11-26/coingecko.json,CoinGecko market_data.total_supply,verified_aggregator,not a single-chain float
+MOR-003,circulating_supply,706296251.1562715,MORPHO,2026-11-26,https://api.coingecko.com/api/v3/coins/morpho,raw/2026-11-26/coingecko.json,CoinGecko market_data.circulating_supply,verified_aggregator,scope requires reconciliation
+MOR-004,rpc_base_supply,26092570.6436226,MORPHO,2026-11-26,https://mainnet.base.org,raw/2026-11-26/rpc_total_supply.json,eth_call totalSupply on Base,verified_chain,Base scope only
+MOR-005,supply_scope_gap,-97.39074293563775,percent,2026-11-26,https://mainnet.base.org,raw/2026-11-26/rpc_total_supply.json,(Base RPC / CoinGecko total)-1,blocked,not safe for FDV denominator
+MOR-006,tvl,9649529498,USD,2026-11-26,https://api.llama.fi/protocol/morpho,raw/2026-11-26/defillama_protocol.json,last protocol TVL point,verified_aggregator,protocol-level snapshot
+MOR-007,fees_30d,37928607,USD,2026-11-26,https://api.llama.fi/summary/fees/morpho?dataType=dailyFees,raw/2026-11-26/defillama_fees.json,total30d,verified_aggregator,fees are not holder revenue
+MOR-008,revenue_30d,0,USD,2026-11-26,https://api.llama.fi/summary/fees/morpho?dataType=dailyRevenue,raw/2026-11-26/defillama_revenue.json,total30d,blocked,zero means not reported until independently verified
+MOR-009,holders,not_collected,count,2026-11-26,https://base.blockscout.com/api/v2/tokens/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842/holders,raw/2026-11-26/blockscout_holders.json,endpoint returned 403,blocked,concentration unknown
+MOR-010,value_accrual,not_collected,qualitative,2026-11-26,https://docs.morpho.org/learn/governance/morpho-token/,none,fee-to-token path not proven,blocked,governance token not automatically cash flow
