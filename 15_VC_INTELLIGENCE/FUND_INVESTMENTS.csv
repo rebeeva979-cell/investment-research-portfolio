@@ -1,0 +1,31 @@
+inv_id,fund_id,fund_name,company,sector,entry_year,entry_valuation,outcome_status,outcome_note
+I01,F01,Ribbit Capital,Coinbase,Crypto Exchange,2013,undisclosed (Series B),MAJOR_WIN,IPO (NASDAQ: COIN); dominant US compliant on-ramp & Base L2 owner
+I02,F01,Ribbit Capital,Nubank,LATAM FinTech,2016,undisclosed,MAJOR_WIN,IPO (NYSE: NU); 100M+ customers across Brazil/Mexico/Colombia
+I03,F01,Ribbit Capital,Morpho,DeFi Lending,2024,undisclosed ($50M round),ACTIVE_MIXED,"$9.46B TVL & $219M/yr fees, but MORPHO token fee switch still OFF ($0 HRev)"
+I04,F01,Ribbit Capital,STON.fi,TON DEX,2025,undisclosed ($9.5M round),ACTIVE_EARLY,"TVL $19.3M, Rev $0.68M/yr as of Nov 2026; high TON ecosystem dependency"
+I05,F02,Multicoin Capital,Solana,L1 Blockchain,2019,undisclosed (Series A),MAJOR_WIN,"Top-tier L1 ecosystem, dominant retail DEX activity"
+I06,F02,Multicoin Capital,Helium,DePIN,2019,undisclosed,MIXED_CYCLICAL,"Real carrier data burn, but heavy token volatility and emission risk"
+I07,F02,Multicoin Capital,FTX,Crypto Exchange,2021,undisclosed,FAILURE_WRITEDOWN,Bankruptcy (Nov 2022) + custodial asset exposure; major anti-survivorship lesson on counterparty risk
+I08,F03,Paradigm,Uniswap,Spot DEX,2019,undisclosed (Seed),MAJOR_WIN,22.95% global spot DEX share; verified 4.81M UNI 90d burn at 0xdead
+I09,F03,Paradigm,Lido,Liquid Staking,2021,undisclosed,ACTIVE_MIXED,"Dominant ETH LST market share, but LDO token accrual gated by $40M/yr NEST hurdle"
+I10,F03,Paradigm,FTX,Crypto Exchange,2021,$25B (Series B-1),FAILURE_WRITEDOWN,Marked down to $0 after Nov 2022 collapse; governance & custody diligence failure
+I11,F04,Framework Ventures,Chainlink,Oracle Infra,2019,undisclosed,MAJOR_WIN,Industry-standard DeFi oracle infrastructure
+I12,F04,Framework Ventures,Aave,DeFi Lending,2020,undisclosed,WIN_ACTIVE,$16.6B TVL & $85M/yr protocol revenue; Collector buybacks paused Apr 2026
+I13,F04,Framework Ventures,Synthetix,DeFi Derivatives,2019,undisclosed,DRAW_DOWN_CHALLENGED,TVL -99% YoY; SIP-423 minted 236.5M SNX into 3-of-5 Safe with 303x hurdle gap
+I14,F05,1kx,CoW Protocol / Gnosis,Intents DEX,2021,undisclosed,ACTIVE_MIXED,"+57.2% MoM volume growth ($4.9B/30d), 5.5x FDV/Rev, but $0 holder revenue"
+I15,F05,1kx,Lido,Liquid Staking,2021,undisclosed,WIN_ACTIVE,Market leader in ETH staking; token value capture remains constrained
+I16,F05,1kx,Terra / Anchor Ecosystem,Algo Stablecoin,2021,undisclosed,FAILURE_WRITEDOWN,Algorithmic UST depeg collapse (May 2022); structural reflexive design failure
+I17,F06,Placeholder,MakerDAO / Sky,Decentralized Stablecoin,2018,undisclosed,MAJOR_WIN,"$10.4B ecosystem TVL, $87.7M/yr holder flow, -18M SKY 90d supply deflation"
+I18,F06,Placeholder,Uniswap,Spot DEX,2020,undisclosed,MAJOR_WIN,DeFi spot liquidity standard with live fee-switch burns
+I19,F06,Placeholder,Decred / Early L1s,Governance L1,2018,undisclosed,UNDERPERFORMED,Strong governance theory failed to win developer or liquidity network effects
+I20,F07,Pantera Capital,Bitstamp,Crypto Exchange,2014,undisclosed,WIN_EXIT,Acquired by Robinhood ($200M deal announced 2024); regulated EU/global rails
+I21,F07,Pantera Capital,Ondo Finance,RWA Tokenization,2022,undisclosed,ACTIVE_OVERHANG,"Strong RWA TVL traction, but $0 holder revenue ahead of Jan 2027 cliff unlock"
+I22,F07,Pantera Capital,Terra / LUNA,Algo Stablecoin,2021,undisclosed,FAILURE_WRITEDOWN,"Exited portion pre-crash per public letters, remaining exposure wiped in May 2022 collapse"
+I23,F08,Dragonfly,Ethena Labs,Synthetic Dollar,2023,undisclosed (Seed),ACTIVE_MIXED,"$4.92B USDe supply, but ENA -64.6% YoY with $0 holder revenue in bear funding regime"
+I24,F08,Dragonfly,Polymarket,Prediction Markets,2024,undisclosed,MAJOR_WIN,Breakout mainstream crypto consumer product
+I25,F08,Dragonfly,Three Arrows / CeFi Lending,CeFi Credit,2021,undisclosed,SECTOR_FAILURE,2022 CeFi credit contagion proved opaque off-chain rehypothecation is uninvestable
+I26,F09,a16z crypto,Coinbase,Crypto Exchange,2013,undisclosed (Series B),MAJOR_WIN,Flagship crypto equity exit (NASDAQ: COIN)
+I27,F09,a16z crypto,EigenLayer,Restaking Infra,2024,undisclosed ($100M),ACTIVE_CHALLENGED,"High initial TVL, but restaking yield compression hit downstream LRTs (ETHFI TVL -71%)"
+I28,F09,a16z crypto,OpenSea,NFT Marketplace,2021,"$13.3B (Series C, 2022)",SEVERE_MARKDOWN,NFT volume collapse & Blur competition forced >80% secondary valuation markdowns
+I29,F10,QED Investors,Nubank,LATAM FinTech,2015,undisclosed,MAJOR_WIN,Category-defining LATAM digital bank (NYSE: NU)
+I30,F10,QED Investors,Bitso,LATAM Crypto Exchange,2020,undisclosed,ACTIVE_CORE,Leading Mexico/Brazil crypto & US-MX stablecoin remittance corridor
