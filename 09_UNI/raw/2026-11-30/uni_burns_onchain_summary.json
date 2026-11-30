@@ -1,0 +1,37 @@
+{
+ "as_of_utc": "2026-11-30T06:02:39.046434+00:00",
+ "rpc": "https://rpc.mevblocker.io",
+ "method": "archive eth_call balanceOf(0xdead) delta",
+ "checkpoints": [
+  {
+   "days_ago": 0,
+   "block": 26526166,
+   "date": "2026-11-30",
+   "dead_balance_uni": 114763581.21
+  },
+  {
+   "days_ago": 30,
+   "block": 26310166,
+   "date": "2026-10-31",
+   "dead_balance_uni": 113593581.21
+  },
+  {
+   "days_ago": 60,
+   "block": 26094166,
+   "date": "2026-10-01",
+   "dead_balance_uni": 112429581.08
+  },
+  {
+   "days_ago": 90,
+   "block": 25878166,
+   "date": "2026-08-31",
+   "dead_balance_uni": 109949579.97
+  }
+ ],
+ "burned_last_30d_uni": 1170000.0,
+ "burned_30d_to_60d_uni": 1164000.13,
+ "burned_60d_to_90d_uni": 2480001.11,
+ "burned_90d_uni": 4814001.24,
+ "annualized_from_30d_uni": 14235000.0,
+ "annualized_from_90d_uni": 19523449.47
+}

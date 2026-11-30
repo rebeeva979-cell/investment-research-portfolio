@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-11-30T05:56:54.648670+00:00",
+ "btc": {
+  "as_of": "2026-11-29",
+  "price": 59675.08,
+  "mvrv": 1.127,
+  "realized_price": 52965.3,
+  "ma200": 71598.7,
+  "ma50": 73301.7,
+  "last_completed_weekly_close": 61103.7,
+  "etf_5d_net_usd_m": -842.0,
+  "etf_days_in_window": 2,
+  "triggers": {
+   "T0_base_dca": true,
+   "T1_value_close_le_realized": false,
+   "T2_deep_value_le_LTH_or_mvrv_le_0.9": false,
+   "R_reserve_mvrv_le_0.8": false,
+   "T3_trend_weekly_close_gt_ma200_and_etf_5d_pos": false,
+   "PAUSE_T3_etf_5d_lt_-1500m": false
+  }
+ },
+ "eth": {
+  "as_of": "2026-11-29",
+  "price": 1646.3,
+  "mvrv": 0.827,
+  "realized_price": 1989.6,
+  "ma200": 2099.7,
+  "ma50": 2116.2,
+  "last_completed_weekly_close": 1720.0,
+  "etf_5d_net_usd_m": -108.3,
+  "etf_days_in_window": 2,
+  "triggers": {
+   "T0_base_dca": true,
+   "T1_value_mvrv_lt_1": true,
+   "T2_deep_value_mvrv_le_0.7": false,
+   "R_reserve_mvrv_le_0.6": false,
+   "T3_trend_weekly_close_gt_ma200_and_etf_5d_pos": false,
+   "PAUSE_T3_etf_5d_lt_-1500m": false
+  }
+ },
+ "static_levels_lead": {
+  "btc_lth_cost": 48300,
+  "btc_sth_cost": 72500
+ }
+}
