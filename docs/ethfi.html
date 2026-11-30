@@ -311,8 +311,8 @@
       <div class="grid-2" style="margin:22px 0">
         <div class="card">
           <div class="num">UNLOCK OVERHANG</div>
-          <p class="ru">Core Contributors получают ~1.02M ETHFI в неделю (~$482k). Buyback покрывает ~26% этого потока. Разлоки непрерывные, без датированного «unlock day».</p>
-          <p class="en">Core Contributors receive ~1.02M ETHFI per week (~$482k). The buyback covers ~26% of that flow. Unlocks are continuous, without a dated “unlock day”.</p>
+          <p class="ru">Core Contributors получают ~1.02M ETHFI в неделю (~$482k). Buyback покрывает ~30.8% этого потока. Разлоки непрерывные, без датированного «unlock day».</p>
+          <p class="en">Core Contributors receive ~1.02M ETHFI per week (~$482k). The buyback covers ~30.8% of that flow. Unlocks are continuous, without a dated “unlock day”.</p>
         </div>
         <div class="card">
           <div class="num">STRUCTURAL RISK</div>
@@ -321,12 +321,98 @@
         </div>
       </div>
 
+      <div id="valuation" class="anchor"></div>
+      <h2 class="ru">8. Оценка (Valuation): 3-летняя сценарная модель и калькулятор</h2>
+      <h2 class="en">8. Valuation: 3-Year Scenario Model &amp; Interactive Calculator</h2>
+
+      <p class="ru">Главный вопрос оценки: <strong>оправдывает ли экономическая ценность держателя ETHFI текущую капитализацию $465.7M ($0.466)?</strong> Ниже — три сценария на 3 года от реальной базы trailing 12m revenue ($43.39M, <code>ethfi_metrics.csv</code>) при supply 1,000M ETHFI. Полная модель с формулами Excel: <code>04_ETHFI/ETHFI_VALUATION_MODEL.xlsx</code>.</p>
+      <p class="en">Core valuation question: <strong>does actual holder value accrual justify a $465.7M market cap ($0.466)?</strong> Below are three 3-year scenarios anchored to verified trailing 12m revenue ($43.39M, <code>ethfi_metrics.csv</code>) and 1,000M supply. Full Excel workbook: <code>04_ETHFI/ETHFI_VALUATION_MODEL.xlsx</code>.</p>
+
+      <div class="table-wrap" style="margin:18px 0 18px">
+        <table>
+          <thead><tr>
+            <th><span class="ru">Сценарий</span><span class="en">Scenario</span></th>
+            <th class="num-r"><span class="ru">Вероятность</span><span class="en">Prob.</span></th>
+            <th class="num-r">Rev CAGR</th>
+            <th class="num-r">Accrual / Rev</th>
+            <th class="num-r">Mult.</th>
+            <th class="num-r"><span class="ru">Цена (3Y)</span><span class="en">3Y Price</span></th>
+            <th class="num-r">vs. Spot</th>
+            <th class="num-r">PV @ 20%</th>
+          </tr></thead>
+          <tbody>
+            <tr><td><b>Bear</b></td><td class="num-r">30%</td><td class="num-r">−10%</td><td class="num-r">5%</td><td class="num-r">8×</td><td class="num-r">$0.013</td><td class="num-r">−97.3%</td><td class="num-r">$0.007</td></tr>
+            <tr><td><b>Base</b></td><td class="num-r">50%</td><td class="num-r">+25%</td><td class="num-r">20%</td><td class="num-r">15×</td><td class="num-r">$0.254</td><td class="num-r">−45.5%</td><td class="num-r">$0.147</td></tr>
+            <tr><td><b>Bull</b></td><td class="num-r">20%</td><td class="num-r">+50%</td><td class="num-r">35%</td><td class="num-r">25×</td><td class="num-r">$1.281</td><td class="num-r">+174.7%</td><td class="num-r">$0.742</td></tr>
+            <tr><td><b>Expected E(P)</b></td><td class="num-r"><b>100%</b></td><td class="num-r">—</td><td class="num-r">—</td><td class="num-r">—</td><td class="num-r"><b>$0.387</b></td><td class="num-r"><b>−17.0%</b></td><td class="num-r"><b>$0.224 (−52%)</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel" id="ethfi-calc" style="margin:20px 0 26px">
+        <div class="panel-head">
+          <span class="mono">Interactive 3Y Scenario Calculator · ETHFI</span>
+          <button type="button" id="ethfi-reset" class="btn" style="padding:4px 10px;font-size:12px"><span class="ru">Сбросить параметры</span><span class="en">Reset defaults</span></button>
+        </div>
+        <div class="grid-2" style="gap:14px;margin-top:12px">
+          <label class="small muted"><span class="ru">Годовой revenue сегодня ($M):</span><span class="en">Current annual revenue ($M):</span> <b id="v-rev">$43.4M</b><br><input id="i-rev" type="range" min="10" max="120" step="0.5" value="43.4" style="width:100%"></label>
+          <label class="small muted"><span class="ru">Годовой рост revenue (CAGR):</span><span class="en">Annual revenue growth (CAGR):</span> <b id="v-cagr">25%</b><br><input id="i-cagr" type="range" min="-30" max="70" step="1" value="25" style="width:100%"></label>
+          <label class="small muted"><span class="ru">Доля revenue держателям:</span><span class="en">Value accrual / revenue:</span> <b id="v-acc">20%</b><br><input id="i-acc" type="range" min="0" max="50" step="1" value="20" style="width:100%"></label>
+          <label class="small muted"><span class="ru">Мультипликатор ценности:</span><span class="en">Valuation multiple:</span> <b id="v-mult">15×</b><br><input id="i-mult" type="range" min="4" max="35" step="1" value="15" style="width:100%"></label>
+          <label class="small muted"><span class="ru">Supply через 3 года (M ETHFI):</span><span class="en">Supply in 3 years (M ETHFI):</span> <b id="v-sup">1000M</b><br><input id="i-sup" type="range" min="850" max="1150" step="10" value="1000" style="width:100%"></label>
+          <label class="small muted"><span class="ru">Текущая цена спот ($):</span><span class="en">Reference spot price ($):</span> <b id="v-spot">$0.466</b><br><input id="i-spot" type="range" min="0.10" max="1.50" step="0.01" value="0.466" style="width:100%"></label>
+        </div>
+        <div class="mini-result" style="margin-top:16px">
+          <div><b id="o-rev3">$84.8M</b><span class="ru">Revenue через 3 года</span><span class="en">Year-3 Revenue</span></div>
+          <div><b id="o-acc3">$17.0M</b><span class="ru">Value Accrual (3Y)</span><span class="en">Year-3 Value Accrual</span></div>
+          <div><b id="o-mcap3">$254.3M</b><span class="ru">Сценарная капитализация</span><span class="en">Implied 3Y Mcap</span></div>
+          <div><b id="o-p3">$0.254 (−45.5%)</b><span class="ru">Сценарная цена (3Y)</span><span class="en">Implied 3Y Price</span></div>
+        </div>
+        <p class="tiny dim" style="margin:12px 0 0"><span class="ru">Модель показывает терминальную сценарную цену через 3 года (не приведённую справедливую стоимость сегодня), без учёта промежуточных выплат и торговых издержек. Выкупы на операционный кошелёк не равны гарантированному денежному потоку держателя.</span><span class="en">Outputs represent a terminal Year-3 scenario price (not today’s discounted fair value), excluding interim payouts and trading costs. Discretionary buybacks are not guaranteed holder cash flow.</span></p>
+      </div>
+      <script>
+      (function(){
+        const ids = ['rev','cagr','acc','mult','sup','spot'];
+        const def = {rev:43.4, cagr:25, acc:20, mult:15, sup:1000, spot:0.466};
+        const el = k => document.getElementById('i-' + k);
+        function recalc(){
+          const rev = parseFloat(el('rev').value);
+          const cagr = parseFloat(el('cagr').value) / 100;
+          const acc = parseFloat(el('acc').value) / 100;
+          const mult = parseFloat(el('mult').value);
+          const sup = parseFloat(el('sup').value);
+          const spot = parseFloat(el('spot').value);
+          document.getElementById('v-rev').textContent = '$' + rev.toFixed(1) + 'M';
+          document.getElementById('v-cagr').textContent = (cagr*100).toFixed(0) + '%';
+          document.getElementById('v-acc').textContent = (acc*100).toFixed(0) + '%';
+          document.getElementById('v-mult').textContent = mult.toFixed(0) + '×';
+          document.getElementById('v-sup').textContent = sup.toFixed(0) + 'M';
+          document.getElementById('v-spot').textContent = '$' + spot.toFixed(3);
+          const rev3 = rev * Math.pow(1 + cagr, 3);
+          const acc3 = rev3 * acc;
+          const mcap3 = acc3 * mult;
+          const p3 = mcap3 / sup;
+          const chg = ((p3 / spot) - 1) * 100;
+          document.getElementById('o-rev3').textContent = '$' + rev3.toFixed(2) + 'M';
+          document.getElementById('o-acc3').textContent = '$' + acc3.toFixed(2) + 'M';
+          document.getElementById('o-mcap3').textContent = '$' + mcap3.toFixed(1) + 'M';
+          document.getElementById('o-p3').textContent = '$' + p3.toFixed(3) + ' (' + (chg>=0?'+':'') + chg.toFixed(1) + '%)';
+        }
+        ids.forEach(k => el(k).addEventListener('input', recalc));
+        document.getElementById('ethfi-reset').addEventListener('click', function(){
+          ids.forEach(k => { el(k).value = def[k]; });
+          recalc();
+        });
+        recalc();
+      })();
+      </script>
+
       <div id="decision" class="anchor"></div>
-      <h2 class="ru">8. Decision card</h2>
-      <h2 class="en">8. Decision card</h2>
+      <h2 class="ru">9. Decision card</h2>
+      <h2 class="en">9. Decision card</h2>
 
       <div class="decision">
-        <div class="top"><b>ETHFI · 20.11.2026</b><span class="badge wait">WAIT · MAX 0–2%</span></div>
+        <div class="top"><b>ETHFI · 30.11.2026</b><span class="badge wait">WAIT</span></div>
         <h3 class="ru">Ждать. Не покупать «дешёвый токен» и не шортить.</h3>
         <h3 class="en">Wait. Do not buy the “cheap token”, do not short it.</h3>
         <p class="ru" style="font-size:13px;color:var(--muted);margin:0 0 16px">Горизонт пересмотра — 3–6 месяцев. Позиция 0–2% обусловлена не силой тезиса, а тонкой ликвидностью и неподтверждённой выплатой.</p>
@@ -365,8 +451,8 @@
       <p class="en">Why not short: the buyback is a real mechanical bid, float is thin, and borrow cost and squeeze risk are unmeasured. Why not long: no holder yield, falling revenue, unproven distribution. Watching is the honest position with this dataset.</p>
 
       <div id="sources" class="anchor"></div>
-      <h2 class="ru">9. Источники, воспроизводимость и ограничения</h2>
-      <h2 class="en">9. Sources, reproducibility and limitations</h2>
+      <h2 class="ru">10. Источники, воспроизводимость и ограничения</h2>
+      <h2 class="en">10. Sources, reproducibility and limitations</h2>
 
       <div class="table-wrap" style="margin:18px 0 8px">
         <table>

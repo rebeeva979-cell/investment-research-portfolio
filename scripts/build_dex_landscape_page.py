@@ -133,19 +133,19 @@ def build_html() -> None:
     <p class="tiny dim" style="margin:0 0 18px"><a href="index.html#work">← <span class="ru">Портфолио</span><span class="en">Portfolio</span></a> &nbsp;/&nbsp; Venture &amp; Sector Research #01</p>
     <div class="meta">
       <span class="ticker" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(110,231,200,.3);padding:3px 7px;border-radius:5px">SECTOR RESEARCH</span>
-      <span class="badge live">6 DEXs · 10 METRICS</span>
+      <span class="badge live">12 DEXs · 10 METRICS · DEX/CEX 14.12%</span>
       <span class="mono dim">as of 30.11.2026</span>
       <span class="mono dim">10 min read</span>
     </div>
     <h1 class="ru">DEX Investment Landscape: где оседает стоимость торговой инфраструктуры</h1>
     <h1 class="en">DEX Investment Landscape: Where Trading Infrastructure Value Accrues</h1>
-    <p class="dek ru">Сравнение 6 ключевых DEX-архитектур — Uniswap, Hyperliquid, Jupiter, Aerodrome, Raydium и CoW Protocol — по 10 метрикам и 5 проверяемым гипотезам. Главный вопрос: какие протоколы создадут экономическую стоимость за 3–7 лет и какая часть этой стоимости дойдёт до инвестора?</p>
-    <p class="dek en">A 10-metric, hypothesis-driven comparison of six DEX architectures — Uniswap, Hyperliquid, Jupiter, Aerodrome, Raydium and CoW Protocol. Core question: which protocols create durable economic value over 3–7 years, and how much of it actually accrues to the token investor?</p>
+    <p class="dek ru">Сравнение 12 DEX-протоколов — Uniswap, Hyperliquid, Jupiter, Aerodrome, Raydium, CoW Protocol, PancakeSwap, Curve, Orca, Meteora, GMX и dYdX — по 10 метрикам, 5 проверяемым гипотезам и DEX/CEX Ratio (14.12%). <a href="dex-cex-memo.html"><b>Открыть IC Memo: DEX vs CEX →</b></a></p>
+    <p class="dek en">A 10-metric, hypothesis-driven comparison of 12 DEX protocols — Uniswap, Hyperliquid, Jupiter, Aerodrome, Raydium, CoW Protocol, PancakeSwap, Curve, Orca, Meteora, GMX and dYdX — plus Spot DEX/CEX Ratio (14.12%). <a href="dex-cex-memo.html"><b>Read IC Memo: DEX vs CEX →</b></a></p>
     <div class="kpi">
-      <div><b>$3.21T</b><span class="ru">Spot DEX TAM, 12м ($240.8B / 30д)</span><span class="en">Spot DEX TAM, 12m ($240.8B / 30d)</span></div>
-      <div><b>$875M/yr</b><span class="ru">поток держателям HYPE (70.1× FDV)</span><span class="en">HYPE holder flow (70.1× FDV)</span></div>
-      <div><b>+57.2%</b><span class="ru">рост объёма COW MoM ($0 держателю)</span><span class="en">COW volume MoM ($0 to holders)</span></div>
-      <div><b>1 of 6</b><span class="ru">прошёл фильтр сейчас: UNI (staged)</span><span class="en">passes filter today: UNI (staged)</span></div>
+      <div><b>14.12%</b><span class="ru">Spot DEX / (DEX+CEX) · $8.03B/д vs $48.85B</span><span class="en">Spot DEX / (DEX+CEX) · $8.03B/d vs $48.85B</span></div>
+      <div><b>$875M/yr</b><span class="ru">поток держателям HYPE (69.9× FDV)</span><span class="en">HYPE holder flow (69.9× FDV)</span></div>
+      <div><b>12.5× / 2.9×</b><span class="ru">FDV/HRev у CAKE (F/M 1.04) и GMX (1.00)</span><span class="en">FDV/HRev on CAKE (F/M 1.04) &amp; GMX (1.00)</span></div>
+      <div><b>12 DEXs</b><span class="ru">50.8% Spot TAM без двойного счёта</span><span class="en">50.8% Spot TAM, zero double-counting</span></div>
     </div>
   </div>
 </header>
@@ -207,8 +207,8 @@ def build_html() -> None:
   </section>
 
   <section style="margin-bottom:36px">
-    <h2 class="ru">2. Сравнительная матрица 6 DEX по 10 метрикам</h2>
-    <h2 class="en">2. Six-DEX Comparative Matrix (10 Metrics)</h2>
+    <h2 class="ru">2. Сравнительная матрица 12 DEX по 10 метрикам</h2>
+    <h2 class="en">2. Twelve-DEX Comparative Matrix (10 Metrics)</h2>
     <div class="chart" style="margin:18px 0"><img src="assets/dex_landscape_take_rate.svg" alt="DEX Investment Landscape: Annualized Revenue vs Holder Capture and Take Rate Structure" loading="lazy"></div>
     <div class="table-wrap">
       <table>
@@ -282,13 +282,79 @@ def build_html() -> None:
           <tr>
             <td><b>AERO</b><br><span class="tiny dim">Base ve(3,3)</span></td>
             <td class="num-r">$26.27B<br><span class="tiny dim">+51.8%</span></td>
-            <td class="num-r">10.91%<br><span class="tiny dim">Spot DEX</span></td>
+            <td class="num-r">10.91%<br><span class="tiny dim">Spot AMM</span></td>
             <td class="num-r">$127.0M</td>
             <td class="num-r">$125.6M*<br><span class="tiny dim">veAERO only</span></td>
             <td class="num-r">3.8 / 3.2 / 3.1*</td>
             <td class="num-r">8.92×</td>
             <td class="num-r">6.0×*</td>
             <td><span class="badge def">AVOID (SPOT)</span></td>
+          </tr>
+          <tr>
+            <td><b>CAKE</b><br><span class="tiny dim">Multi-chain AMM</span></td>
+            <td class="num-r">$23.36B<br><span class="tiny dim">BNB + Multi</span></td>
+            <td class="num-r">9.70%<br><span class="tiny dim">Spot AMM</span></td>
+            <td class="num-r">$60.4M</td>
+            <td class="num-r">$40.1M<br><span class="tiny dim">90/90d</span></td>
+            <td class="num-r">7.1 / 2.2 / 1.5</td>
+            <td class="num-r">1.04×</td>
+            <td class="num-r">12.5×</td>
+            <td><span class="badge wait">DEEP DIVE</span></td>
+          </tr>
+          <tr>
+            <td><b>ORCA</b><br><span class="tiny dim">Solana CLMM</span></td>
+            <td class="num-r">$6.08B<br><span class="tiny dim">Solana</span></td>
+            <td class="num-r">2.52%<br><span class="tiny dim">Spot AMM</span></td>
+            <td class="num-r">$11.8M</td>
+            <td class="num-r">$3.6M<br><span class="tiny dim">90/90d</span></td>
+            <td class="num-r">12.6 / 1.6 / 0.5</td>
+            <td class="num-r">1.23×</td>
+            <td class="num-r">25.5×</td>
+            <td><span class="badge wait">WATCH</span></td>
+          </tr>
+          <tr>
+            <td><b>MET</b><br><span class="tiny dim">Solana DLMM</span></td>
+            <td class="num-r">$4.13B<br><span class="tiny dim">Solana</span></td>
+            <td class="num-r">1.71%<br><span class="tiny dim">Spot AMM</span></td>
+            <td class="num-r">$50.9M</td>
+            <td class="num-r">$6.8M<br><span class="tiny dim">81/90d</span></td>
+            <td class="num-r">31.4 / 10.2 / 1.4</td>
+            <td class="num-r">1.75×</td>
+            <td class="num-r">23.8×</td>
+            <td><span class="badge wait">WATCH</span></td>
+          </tr>
+          <tr>
+            <td><b>CRV</b><br><span class="tiny dim">Stableswap AMM</span></td>
+            <td class="num-r">$3.64B<br><span class="tiny dim">ETH + L2s</span></td>
+            <td class="num-r">1.51%<br><span class="tiny dim">Spot AMM</span></td>
+            <td class="num-r">$18.4M</td>
+            <td class="num-r">$17.8M*<br><span class="tiny dim">veCRV</span></td>
+            <td class="num-r">4.1 / 4.2 / 4.0*</td>
+            <td class="num-r">1.53×</td>
+            <td class="num-r">23.2×</td>
+            <td><span class="badge wait">WAIT</span></td>
+          </tr>
+          <tr>
+            <td><b>GMX</b><br><span class="tiny dim">Perp Pool DEX</span></td>
+            <td class="num-r">API 402<br><span class="tiny dim">Perp DEX</span></td>
+            <td class="num-r">—<br><span class="tiny dim">Arbitrum</span></td>
+            <td class="num-r">$37.4M</td>
+            <td class="num-r">$31.8M<br><span class="tiny dim">90/90d</span></td>
+            <td class="num-r">—</td>
+            <td class="num-r">1.00×</td>
+            <td class="num-r">2.9×</td>
+            <td><span class="badge wait">DEEP DIVE</span></td>
+          </tr>
+          <tr>
+            <td><b>DYDX</b><br><span class="tiny dim">Perp Orderbook L1</span></td>
+            <td class="num-r">API 402<br><span class="tiny dim">Perp DEX</span></td>
+            <td class="num-r">—<br><span class="tiny dim">Cosmos L1</span></td>
+            <td class="num-r">$2.9M</td>
+            <td class="num-r">$2.9M<br><span class="tiny dim">90/90d</span></td>
+            <td class="num-r">—</td>
+            <td class="num-r">1.13×</td>
+            <td class="num-r">23.2×</td>
+            <td><span class="badge def">AVOID</span></td>
           </tr>
         </tbody>
       </table>
