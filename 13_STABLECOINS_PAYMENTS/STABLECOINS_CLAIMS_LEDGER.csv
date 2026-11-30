@@ -1,0 +1,9 @@
+claim_id,entity,claim,value,as_of,source,status
+STB-001,SECTOR,Total USD-pegged stablecoin circulating supply,$281.37B (357 assets),2026-11-30,DefiLlama /stablecoins,verified_aggregator
+STB-002,USDT,Tether circulating supply and market share,$173.46B (61.65%; -3.57% MoM),2026-11-30,DefiLlama /stablecoins,verified_aggregator
+STB-003,USDC,Circle USDC circulating supply and market share,$69.05B (24.54%; -3.96% MoM),2026-11-30,DefiLlama /stablecoins,verified_aggregator
+STB-004,SKY,Sky Protocol combined DAI + USDS supply,$6.81B ($3.71B DAI + $3.10B USDS = 2.42%),2026-11-30,DefiLlama /stablecoins,verified_aggregator
+STB-005,ETHENA,Ethena USDe circulating supply and 30d growth,$4.92B (1.75%; +8.92% MoM),2026-11-30,DefiLlama /stablecoins,verified_aggregator
+STB-006,CHAINS,Ethereum and Tron combined share of stablecoin supply,79.10% (Ethereum $126.94B / 45.75% + Tron $92.54B / 33.35%),2026-11-30,DefiLlama /stablecoinchains,verified_aggregator
+STB-007,CHAINS,Solana and Base stablecoin supply,Solana $12.43B (4.48%) / Base $4.75B (1.71%),2026-11-30,DefiLlama /stablecoinchains,verified_aggregator
+STB-008,PAYMENTS,Adjusted payment volume vs raw transfer volume,Requires entity-labelled filtering (ex-CEX/arb/bridges); raw transfer volume excluded,2026-11-30,Methodology limitation,not_available
