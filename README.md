@@ -8,6 +8,7 @@
 ## Start here
 
 - **Live bilingual portfolio (RU/EN):** https://rebeeva979-cell.github.io/investment-research-portfolio/
+- **Venture & Sector Research #01 (DEX Landscape):** [`docs/dex-landscape.html`](docs/dex-landscape.html) · [full memo](12_DEX_LANDSCAPE/DEX_INVESTMENT_LANDSCAPE_2026-11-30.md)
 - **Cross-asset & DeFi screening matrix:** [`docs/screen.html`](docs/screen.html)
 - **Lead on-chain case (ETHFI):** [`docs/ethfi.html`](docs/ethfi.html) · [verification report](04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_2026-11-20.md)
 - **Method & evidence taxonomy:** [`docs/method.html`](docs/method.html)
