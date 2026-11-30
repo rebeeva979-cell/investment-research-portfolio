@@ -1,5 +1,5 @@
 claim_id,metric,value,unit,as_of,source_url,raw_or_input,method,status,note
-LTC-001,market_series_coverage_end,2026-11-19,date,2026-11-28,local Yahoo-derived LTC_MARKET_DAILY.csv,01_LTC/LTC_MARKET_DAILY.csv,max date in market series,stale,source lag is visible; do not label current
+LTC-001,market_series_coverage_end,2026-11-30,date,2026-11-30,https://query1.finance.yahoo.com/v8/finance/chart/LTC-USD,01_LTC/LTC_MARKET_DAILY.csv,max date in market series,verified,refreshed through 2026-11-30
 LTC-002,onchain_series_coverage_end,2026-11-27,date,2026-11-28,Coin Metrics Community API v4,01_LTC/LTC_ONCHAIN_DAILY.csv,max date in on-chain series,verified,current available on-chain snapshot
 LTC-003,latest_onchain_price,44.8616226894464,USD,2026-11-27,https://community.coinmetrics.io/,01_LTC/LTC_ONCHAIN_DAILY.csv,PriceUSD latest row,verified,not substituted into market OHLC series
 LTC-004,supply_mined_pct,92.70993944878472,percent,2026-11-27,https://community.coinmetrics.io/,01_LTC/LTC_ONCHAIN_DAILY.csv,supply model latest row,verified,source licensing needs review for commercial use
