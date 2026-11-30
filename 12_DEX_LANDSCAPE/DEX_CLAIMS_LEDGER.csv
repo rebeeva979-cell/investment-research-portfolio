@@ -1,0 +1,12 @@
+claim_id,protocol,claim,value,as_of,source,status
+DEX-001,SECTOR,Global Spot DEX 30d and 365d trading volume (TAM),$240.83B (30d) / $3.21T (1y),2026-11-30,DefiLlama /overview/dexs,verified_aggregator
+DEX-002,SECTOR,Global Perp DEX TAM endpoint availability,HTTP 402 Payment Required (Pro-only),2026-11-30,DefiLlama /overview/derivatives,blocked_pro_api
+DEX-003,UNI,Uniswap 30d spot volume and market share,$55.28B (22.95% Spot DEX; -15.0% MoM),2026-11-30,DefiLlama /summary/dexs/uniswap,verified_aggregator
+DEX-004,UNI,Uniswap 90d on-chain burn to 0xdead,"4,814,001 UNI (Sep 2.48M, Oct 1.16M, Nov 1.17M)",2026-11-30,Ethereum Archive RPC (mevblocker.io),verified_rpc
+DEX-005,HYPE,Hyperliquid 24h perp volume and Open Interest,$6.17B 24h (~$185.1B 30d run-rate) / $6.28B OI / 235 mkts,2026-11-30,Hyperliquid Official API /info (metaAndAssetCtxs),verified_api
+DEX-006,HYPE,Hyperliquid annualized holder revenue and FDV multiple,$875.19M/yr (90/90d) at $61.36B FDV (70.1x; F/M 4.00x),2026-11-30,DefiLlama /summary/fees/hyperliquid + CoinGecko,verified_aggregator
+DEX-007,JUP,Jupiter 30d spot aggregator volume and annualized holder revenue,$11.05B spot (-18.8% MoM); $32.8M/yr HRev (88/90d; 50.1x FDV),2026-11-30,DefiLlama /summary/aggregators/jupiter-aggregator + fees + CoinGecko,verified_aggregator
+DEX-008,AERO,Aerodrome 30d volume growth and capital turnover,$26.27B (+51.8% MoM; 10.91% Spot DEX; 96.0x vol/TVL; F/M 8.92x),2026-11-30,DefiLlama /summary/dexs/aerodrome + TVL + CoinGecko,verified_aggregator
+DEX-009,RAY,Raydium 30d fees and annualized holder revenue,$10.59M fees (23.7 bps gross); $29.59M/yr HRev (90/90d; 24.4x FDV),2026-11-30,DefiLlama /summary/fees/raydium + CoinGecko,verified_aggregator
+DEX-010,COW,CoW Protocol 30d volume growth and revenue vs holder yield,$4.90B (+57.2% MoM); $17.19M/yr rev (5.5x FDV/Rev); $0 HRev,2026-11-30,DefiLlama /summary/aggregators/cowswap + /summary/fees/cowswap + CoinGecko,verified_aggregator
+DEX-011,SECTOR,Wallet-level D30/D90 user cohort retention across all 6 DEXs,Not available without custom Dune SQL; proxy used (90d active rev days + vol/TVL),2026-11-30,Methodology limitation,not_available
