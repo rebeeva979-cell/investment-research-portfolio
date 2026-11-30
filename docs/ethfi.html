@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ETHFI — buyback is real, holder yield is not | Marina Rebeeva</title>
-<meta name="description" content="On-chain verification of ether.fi: 2.54M ETHFI traced through CoW, the funding Safe and LayerZero; supply reconciliation, holder concentration, DEX depth and a decision card.">
+<meta name="description" content="On-chain verification of ether.fi: 3.11M ETHFI traced through CoW, the funding Safe and LayerZero; supply reconciliation, holder concentration, DEX depth and a decision card.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -30,19 +30,19 @@
     <p class="tiny dim" style="margin:0 0 18px"><a href="index.html#work">← <span class="ru">Все кейсы</span><span class="en">All work</span></a> &nbsp;/&nbsp; Case 04</p>
     <div class="meta">
       <span class="ticker" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(110,231,200,.3);padding:3px 7px;border-radius:5px">ETHFI</span>
-      <span class="badge wait">WAIT · 0–2%</span>
-      <span class="mono dim">Ethereum · as of 20.11.2026</span>
+      <span class="badge wait">WAIT</span>
+      <span class="mono dim">Ethereum · as of 24.11.2026</span>
       <span class="mono dim">12 min read</span>
     </div>
     <h1 class="ru">Buyback есть. Holder yield — нет.</h1>
     <h1 class="en">The buyback is real. Holder yield is not.</h1>
-    <p class="dek ru">Я проследила 2.54M ETHFI через CoW, funding Safe и LayerZero. Покупка подтверждена транзакциями; выплата держателям — нет. Протокол тратит 17.3% revenue на buyback вместо 30% по политике (60% с cashback, который не подтверждён), а TVL упал на 71% от пика.</p>
-    <p class="dek en">I traced 2.54M ETHFI through CoW, the funding Safe and LayerZero. The purchase is verified by transactions; the distribution to holders is not. The protocol spends 17.3% of revenue on buybacks versus a 30% policy allocation (60% including cashback, unverified), while TVL is 71% below its peak.</p>
+    <p class="dek ru">Я проследила 3.11M ETHFI через CoW, funding Safe и LayerZero. Покупка подтверждена транзакциями; выплата держателям — нет. Протокол тратит 19.8% revenue на buyback вместо 30% по политике (60% с cashback, который не подтверждён), а TVL упал на 71% от пика.</p>
+    <p class="dek en">I traced 3.11M ETHFI through CoW, the funding Safe and LayerZero. The purchase is verified by transactions; the distribution to holders is not. The protocol spends 19.8% of revenue on buybacks versus a 30% policy allocation (60% including cashback, unverified), while TVL is 71% below its peak.</p>
     <div class="kpi">
       <div><b>$0.466</b><span class="ru">цена · 20.11.2026</span><span class="en">price · 20 Nov 2026</span></div>
       <div><b>$465.7M</b><span class="ru">market cap / FDV</span><span class="en">market cap / FDV</span></div>
       <div><b>$3.73B</b><span class="ru">TVL · −70.9% от пика</span><span class="en">TVL · −70.9% from peak</span></div>
-      <div class="warn"><b>WAIT</b><span class="ru">решение · 0–2%</span><span class="en">decision · 0–2%</span></div>
+      <div class="warn"><b>WAIT</b><span class="ru">решение · модельный cap 0–2%</span><span class="en">decision · illustrative cap 0–2%</span></div>
     </div>
   </div>
 </header>
@@ -71,8 +71,8 @@
       <p class="en">My data question: <strong>does the buyback reach the holder</strong>, or does it stay inside the protocol’s structures? The answer changes the asset type: “a token with a working bid” and “a token with real yield” are different investments with different valuations.</p>
 
       <div class="callout amber">
-        <p class="ru" style="margin:0"><b>Короткий ответ.</b> Покупка реальна: 566 сделок, 2.54M ETHFI, $1.65M. Выплата — нет: ни один ETHFI с buyback Safe не ушёл в sETHFI, holder revenue равен нулю с 1 апреля 2026. Токены уходят на EOA и в LayerZero для кэшбэка на Optimism. Это не то же самое, что yield держателям Ethereum.</p>
-        <p class="en" style="margin:0"><b>Short answer.</b> The purchase is real: 566 trades, 2.54M ETHFI, $1.65M. The payout is not: no ETHFI left the buyback Safe for sETHFI, and holder revenue has been zero since 1 April 2026. Tokens route to an EOA and to LayerZero for cashback on Optimism. That is not the same as yield to Ethereum holders.</p>
+        <p class="ru" style="margin:0"><b>Короткий ответ.</b> Покупка реальна: 667 сделок, 3.11M ETHFI, $1.98M. Выплата — нет: ни один ETHFI с buyback Safe не ушёл в sETHFI, holder revenue равен нулю с 1 апреля 2026. Токены уходят на EOA и в LayerZero для кэшбэка на Optimism. Это не то же самое, что yield держателям Ethereum.</p>
+        <p class="en" style="margin:0"><b>Short answer.</b> The purchase is real: 667 trades, 3.11M ETHFI, $1.98M. The payout is not: no ETHFI left the buyback Safe for sETHFI, and holder revenue has been zero since 1 April 2026. Tokens route to an EOA and to LayerZero for cashback on Optimism. That is not the same as yield to Ethereum holders.</p>
       </div>
 
       <div id="mechanics" class="anchor"></div>
@@ -206,7 +206,7 @@
         <div class="panel-head"><span class="mono">Value chain · Ethereum</span><span class="status">VERIFIED → INFERRED</span></div>
         <div class="flow">
           <div class="node"><span class="dot"></span><div><b>Funding Safe</b><span>0xf40bcc…f7021 · GnosisSafeProxy</span></div><span class="amt">$7.90M in / $7.60M out</span></div>
-          <div class="node"><span class="dot"></span><div><b>CoW Settlement</b><span>0x9008D1…0ab41 · 566 matched orders</span></div><span class="amt">2.54M ETHFI · $1.65M</span></div>
+          <div class="node"><span class="dot"></span><div><b>CoW Settlement</b><span>0x9008D1…0ab41 · 667 matched orders</span></div><span class="amt">3.11M ETHFI · $1.98M</span></div>
           <div class="node"><span class="dot"></span><div><b>Buyback Safe</b><span>0x43f4ca…6408c · SafeProxy</span></div><span class="amt">2.95M ETHFI out</span></div>
           <div class="node"><span class="dot"></span><div><b>Ops EOA</b><span>0x9eaC71…843f</span></div><span class="amt">2.05M ETHFI</span></div>
           <div class="node"><span class="dot inferred"></span><div><b>LZMultiCall → Optimism</b><span>0xAcdDAC…c05f1 · LayerZero</span></div><span class="amt">894k ETHFI · cashback</span></div>
@@ -215,23 +215,23 @@
       </div>
 
       <div class="chart"><img src="assets/ethfi_buyback.svg" alt="Daily ETHFI buybacks and cumulative purchases, September–November 2026" loading="lazy"></div>
-      <p class="caption ru">Ежедневные покупки ETHFI через CoW и накопленный объём. 58 активных дней, средний темп 47,921 ETHFI/день. Источник: CoW Settlement + Buyback Safe transfers.</p>
-      <p class="caption en">Daily ETHFI purchases through CoW and cumulative volume. 58 active days, average 47,921 ETHFI/day. Source: CoW Settlement + Buyback Safe transfers.</p>
+      <p class="caption ru">Ежедневные покупки ETHFI через CoW и накопленный объём. 69 активных дней (8 сент. – 24 нояб. 2026), средний темп 45,001 ETHFI/день. Источник: CoW Settlement + Buyback Safe transfers.</p>
+      <p class="caption en">Daily ETHFI purchases through CoW and cumulative volume. 69 active days (8 Sep – 24 Nov 2026), average 45,001 ETHFI/day. Source: CoW Settlement + Buyback Safe transfers.</p>
 
       <h3 class="ru">Что подтверждено</h3>
       <h3 class="en">What is verified</h3>
       <ul class="ru">
         <li>Funding Safe получил $7.90M и отправил $2.2M на buyback Safe; ещё $3.73M ушли на адрес <code>0x4ECF…D643</code> (назначение не подтверждено).</li>
-        <li>Buyback Safe получил 581 перевод на 2,779,410 ETHFI; 2,603,293 пришли напрямую от CoW.</li>
-        <li>566 совпавших ордеров: 2,542,499 ETHFI за $1,645,541, средняя цена $0.6472; диапазон $0.4643–$0.7898.</li>
-        <li>За последние 30 дней куплено 1,155,696 ETHFI на $663,000.</li>
+        <li>Buyback Safe получил 581 перевод на 2,779,410 ETHFI; 2,603,293 пришли напрямую от CoW (на срез 20.11.2026).</li>
+        <li>667 совпавших ордеров CoW (8 сент. – 24 нояб. 2026): 3,105,084 ETHFI за $1,975,784, средняя цена $0.6363.</li>
+        <li>За последние 30 дней куплено 1,346,986 ETHFI на $756,000.</li>
         <li>С buyback Safe не было ни одного перевода в sETHFI. sETHFI-потоки — это пользовательские <code>deposit</code> и <code>boringRedeemSolve</code>, не buyback.</li>
       </ul>
       <ul class="en">
         <li>The funding Safe received $7.90M and sent $2.2M to the buyback Safe; another $3.73M went to <code>0x4ECF…D643</code> (purpose unconfirmed).</li>
-        <li>The buyback Safe received 581 transfers totalling 2,779,410 ETHFI; 2,603,293 came directly from CoW.</li>
-        <li>566 matched orders: 2,542,499 ETHFI for $1,645,541, average $0.6472; range $0.4643–$0.7898.</li>
-        <li>The last 30 days: 1,155,696 ETHFI for $663,000.</li>
+        <li>The buyback Safe received 581 transfers totalling 2,779,410 ETHFI; 2,603,293 came directly from CoW (20 Nov 2026 snapshot).</li>
+        <li>667 matched CoW orders (8 Sep – 24 Nov 2026): 3,105,084 ETHFI for $1,975,784, average $0.6363.</li>
+        <li>The last 30 days: 1,346,986 ETHFI for $756,000.</li>
         <li>No transfer from the buyback Safe to sETHFI. sETHFI flows are user <code>deposit</code> and <code>boringRedeemSolve</code>, not buybacks.</li>
       </ul>
 
@@ -240,16 +240,16 @@
       <ul class="ru">
         <li>Конечная выплата кэшбэка пользователям на Optimism. Путь до LZMultiCall виден, дальнейшее распределение — нет.</li>
         <li>Кто стоит за funding Safe и адресом <code>0x4ECF…D643</code>; это может быть операционный резерв или партнёрский расчёт.</li>
-        <li>Что buyback продолжится: наблюдаемый период — только с 17 сентября 2026, 58 активных дней.</li>
+        <li>Что buyback продолжится: наблюдаемый период — только с 8 сентября 2026, 69 активных дней.</li>
       </ul>
       <ul class="en">
         <li>The final cashback payout to users on Optimism. The path to LZMultiCall is visible; the distribution after that is not.</li>
         <li>Who controls the funding Safe and <code>0x4ECF…D643</code>; it could be an operating reserve or a partner settlement.</li>
-        <li>That the buyback continues: the observed period starts 17 September 2026 and covers 58 active days.</li>
+        <li>That the buyback continues: the observed period starts 8 September 2026 and covers 69 active days.</li>
       </ul>
 
-      <p class="ru">Теперь сравним политику и поток. За 30 дней buyback / revenue = <strong>17.3%</strong>, а не 30% на buyback; заявленные 60% включают cashback, который не подтверждён. В годовом выражении это $7.96M, или <strong>1.71% market cap</strong>. Покупки покрывают около <strong>26%</strong> запланированных разлоков (1.02M ETHFI/неделя). Средняя цена покупки $0.647 против спота $0.466 — позиция отмечена на −28%; это не «умный buyback», это механика.</p>
-      <p class="en">Now compare policy and flow. Over 30 days, buyback / revenue = <strong>17.3%</strong>, not the 30% buyback allocation; the stated 60% includes cashback, which is unverified. Annualised, that is $7.96M, or <strong>1.71% of market cap</strong>. Purchases cover about <strong>26%</strong> of scheduled unlocks (1.02M ETHFI/week). The average purchase price is $0.647 versus a $0.466 spot — the position is marked −28%. That is not a “smart buyback”; it is mechanics.</p>
+      <p class="ru">Теперь сравним политику и поток. За 30 дней buyback / revenue = <strong>19.8%</strong>, а не 30% на buyback; заявленные 60% включают cashback, который не подтверждён. В годовом выражении это $9.07M, или <strong>1.95% market cap</strong>. Покупки покрывают около <strong>30.8%</strong> запланированных разлоков (1.02M ETHFI/неделя). Средняя цена покупки $0.636 против спота $0.466 — позиция отмечена на −26.7%; это не «умный buyback», это механика.</p>
+      <p class="en">Now compare policy and flow. Over 30 days, buyback / revenue = <strong>19.8%</strong>, not the 30% buyback allocation; the stated 60% includes cashback, which is unverified. Annualised, that is $9.07M, or <strong>1.95% of market cap</strong>. Purchases cover about <strong>30.8%</strong> of scheduled unlocks (1.02M ETHFI/week). The average purchase price is $0.636 versus a $0.466 spot — the position is marked −26.7%. That is not a “smart buyback”; it is mechanics.</p>
 
       <div class="callout red">
         <p class="ru" style="margin:0"><b>Главный вывод кейса.</b> Buyback — реальный bid, но не holder yield. Он поддерживает цену, пока funded, и не создаёт права на выручку. Если funding остановится, у токена не останется механического покупателя; если кэшбэк на Optimism реален, держатель Ethereum всё равно его не получает.</p>

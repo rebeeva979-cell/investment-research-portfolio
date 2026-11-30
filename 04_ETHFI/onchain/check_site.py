@@ -149,10 +149,10 @@ def main() -> int:
         "tvl": (metrics.get("tvl", 0.0) / 1e9, "$3.73B", "TVL"),
         "drawdown": (abs(metrics.get("tvl_drawdown_from_peak", 0.0)), "70.9%", "drawdown"),
         "top10": (metrics.get("top10_holder_share", 0.0), "62.19%", "top-10 share"),
-        "buyback": (metrics.get("buyback_ethfi", 0.0) / 1e6, "2.54M", "buyback"),
+        "buyback": (metrics.get("buyback_ethfi", 0.0) / 1e6, "3.11M", "buyback"),
         "mcap_rev": (metrics.get("mcap_revenue", 0.0), "10.73×", "mcap/revenue"),
-        "buyback_pct": (metrics.get("buyback_30d_pct_revenue", 0.0), "17.3%", "buyback/revenue"),
-        "mark": (metrics.get("buyback_mark_vs_spot_pct", 0.0), "−28%", "mark vs spot"),
+        "buyback_pct": (metrics.get("buyback_30d_pct_revenue", 0.0), "19.8%", "buyback/revenue"),
+        "mark": (metrics.get("buyback_mark_vs_spot_pct", 0.0), "−26.7%", "mark vs spot"),
         "dex": (metrics.get("dex_liquidity", 0.0) / 1e6, "$1.23M", "DEX depth"),
         "burn": (metrics.get("burned_supply", 0.0), "1,464,001", "burned supply"),
     }
@@ -164,7 +164,7 @@ def main() -> int:
                     errors.append(f"{page.relative_to(ROOT)}: {label} {needle!r} not found")
     report_needles = {
         "tvl": "$3.728B",
-        "buyback": "2,542,499",
+        "buyback": "3,105,084",
         "dex": "$1.228M",
     }
     if REPORT.exists():
@@ -183,6 +183,11 @@ def main() -> int:
             errors.append(f"missing site copy {dst.relative_to(ROOT)}")
         elif sha256(src) != sha256(dst):
             errors.append(f"CSV drift: {csv_name} differs between build and docs")
+
+    assets_metrics = DOCS / "assets" / "ethfi_metrics.csv"
+    build_metrics = ONCHAIN / "data" / "ethfi_metrics.csv"
+    if assets_metrics.exists() and build_metrics.exists() and sha256(assets_metrics) != sha256(build_metrics):
+        errors.append("CSV drift: docs/assets/ethfi_metrics.csv differs from build output")
 
     if errors:
         print("CHECK FAILED")
