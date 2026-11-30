@@ -62,6 +62,39 @@ ROWS = [
      "$3.2M/yr revenue, $0 to holders; DAO funds V4/RWA with no fee switch"),
 ]
 
+MACRO_ROWS = [
+    ("SGOV", "0–3m US T-Bills", "$100.71", "0.0%*", "0.0%", "1.0%", "live", "CORE CASH",
+     "Долларовая подушка под ~3.8–4.0% годовых с минимальной волатильностью",
+     "USD cash parking at ~3.8–4.0% annualized with minimal volatility"),
+    ("VOO", "S&P 500 ETF", "$669.79", "+6.6%", "−6.5%", "14.9%", "live", "CORE DCA",
+     "Базовый якорь акций США на горизонт 10 лет",
+     "Broad US equity core anchor for a 10-year horizon"),
+    ("SCHD", "US Dividend ETF", "$35.67", "+29.3%", "−1.5%", "12.1%", "live", "ADD · STAGED",
+     "Защитный денежный поток с низкой волатильностью",
+     "Defensive dividend cash flow with low realized volatility"),
+    ("GLD", "Gold ETF (SPDR)", "$334.40", "−13.8%", "−32.6%", "29.9%", "live", "ADD · STAGED",
+     "Глубокая коррекция −33% от 52w пика; защита от долгов и инфляции",
+     "Deep −33% pullback from 52w high; sovereign debt and inflation hedge"),
+    ("MOO", "Agribusiness ETF", "$81.01", "+10.8%", "−8.8%", "15.3%", "live", "ADD · STAGED",
+     "Реальный сектор (удобрения, техника, еда), низкая волатильность",
+     "Real-economy agribusiness (fertilizers, equipment, food), low volatility"),
+    ("NTR", "Nutrien (Potash)", "$67.90", "+16.7%", "−19.1%", "32.9%", "wait", "WATCH / SMALL",
+     "Мировой лидер удобрений; откат −19% от пика при сильном годовом тренде",
+     "Global potash leader; −19% off high within a positive 1y trend"),
+    ("COPX", "Copper Miners ETF", "$61.34", "−4.6%", "−36.4%", "50.1%", "wait", "WATCH / SMALL",
+     "Ставка на электрификацию и ИИ-инфраструктуру после −36% от пика",
+     "Electrification and AI-grid demand thesis after a −36% pullback"),
+    ("IEF", "7–10y US Treasury", "$91.66", "−6.0%", "−6.5%", "5.4%", "wait", "WATCH / SMALL",
+     "Доходность ~4.9% в USD, хедж от рецессии",
+     "~4.9% USD yield, recession hedge"),
+    ("OFZ-PD", "RU Govt Bonds (LEAD)", "RGBI ~110.8", "16.7–17.1% YTM", "—", "—", "wait", "RUB SLEEVE",
+     "Премия +3 п.п. к ключевой ставке ЦБ РФ 14.0%, но валютный риск RUB/USD",
+     "+3pp over the 14.0% CBR key rate, but carries RUB/USD currency risk"),
+    ("SLV / URA", "Silver / Uranium", "$39.4 / $29.2", "−23% / −36%", "−63% / −53%", "67% / 52%", "wait", "WAIT",
+     "Волатильность на уровне крипты; только малые сателлитные доли после базы",
+     "Crypto-level volatility; satellite weights only after base formation"),
+]
+
 
 def bi(ru: str, en: str) -> str:
     return f'<span class="ru">{ru}</span><span class="en">{en}</span>'
@@ -74,6 +107,13 @@ def main() -> None:
         tr.append(
             f'<tr><td>{name}</td><td class="num-r">{mcap}</td><td class="num-r">{fm}</td>'
             f'<td class="num-r">{hold}</td><td class="num-r">{mult}</td>'
+            f'<td><span class="badge {bcls}">{st}</span></td><td>{bi(nru, nen)}</td></tr>'
+        )
+    mtr = []
+    for tk, name, px, y1, dd, vol, bcls, st, nru, nen in MACRO_ROWS:
+        mtr.append(
+            f'<tr><td><b>{tk}</b><br><span class="tiny dim">{name}</span></td><td class="num-r">{px}</td>'
+            f'<td class="num-r">{y1}</td><td class="num-r">{dd}</td><td class="num-r">{vol}</td>'
             f'<td><span class="badge {bcls}">{st}</span></td><td>{bi(nru, nen)}</td></tr>'
         )
     html = f"""<!doctype html>
@@ -121,6 +161,23 @@ def main() -> None:
   </table></div>
   <p class="caption ru">* UNI: аннуализирован по текущему темпу окт–ноя 1.17M UNI/мес × $4.77 (Archive RPC). AERO: комиссии распределяются только среди 4-летних держателей veAERO. SNX: 236.5M SNX на Safe не включены в свободное обращение, но создают навес 40.7%. Не индивидуальная инвестиционная рекомендация.</p>
   <p class="caption en">* UNI: annualized from the Oct–Nov pace of 1.17M UNI/mo × $4.77 (Archive RPC). AERO: fees accrue only to 4-year veAERO lockers. SNX: 236.5M SNX in the Safe create a 40.7% overhang. Not individual investment advice.</p>
+
+  <h2 class="ru" style="margin-top:44px">2. Кросс-активный контекст: металлы, облигации, ОФЗ, агробизнес и ETF</h2>
+  <h2 class="en" style="margin-top:44px">2. Cross-asset context: metals, bonds, OFZ, agriculture &amp; broad ETFs</h2>
+  <p class="dek ru" style="margin-bottom:18px">Сравнение волатильности (252 торговых дня) и просадки от 52-недельного максимума для диверсификации за пределами крипты. Источник: Yahoo Chart API (30.11.2026); ОФЗ РФ — открытые источники (`LEAD`).</p>
+  <p class="dek en" style="margin-bottom:18px">Realized volatility (252 trading days) and drawdown from 52-week highs for diversification outside crypto. Source: Yahoo Chart API (30 Nov 2026); Russian OFZ — public sources (`LEAD`).</p>
+  <div class="table-wrap"><table>
+    <thead><tr>
+      <th>{bi('Инструмент', 'Instrument')}</th>
+      <th class="num-r">{bi('Цена', 'Price')}</th>
+      <th class="num-r">1Y</th>
+      <th class="num-r">{bi('От 52w пика', 'vs 52w high')}</th>
+      <th class="num-r">{bi('Вол-ть', 'Vol (252d)')}</th>
+      <th>{bi('Роль', 'Role')}</th>
+      <th>{bi('Комментарий', 'Note')}</th>
+    </tr></thead>
+    <tbody>{''.join(mtr)}</tbody>
+  </table></div>
 </main>
 <footer class="footer"><div class="wrap"><span>© Marina Rebeeva · independent research</span><span class="mono">SCREEN · 30.11.2026</span></div></footer>
 <script src="assets/app.js"></script>
