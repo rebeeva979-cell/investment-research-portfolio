@@ -52,6 +52,10 @@ def page(c: dict) -> str:
         sections.append(s["html"])
         n += 1
     sources = "".join(f'<li><a href="{GH}{p}" target="_blank" rel="noopener">{label}</a></li>' for label, p in c["sources"])
+    chart_html = (
+        f'<figure style="margin:0 0 28px"><img src="assets/{c["chart"]}" alt="{c["chart_alt"]}" style="width:100%;height:auto;border-radius:10px" loading="lazy"></figure>'
+        if c.get("chart") else ""
+    )
     return f"""<!doctype html>
 <html lang="ru" data-lang="ru">
 <head>
@@ -84,6 +88,7 @@ def page(c: dict) -> str:
 </div></header>
 
 <main class="wrap" style="padding-top:38px"><div class="report-grid"><article class="report-body">
+  {chart_html}
   {''.join(sections)}
   <h2 class="ru">{n}. Источники и ограничения</h2><h2 class="en">{n}. Sources and limits</h2>
   <p class="ru">{c['limits_ru']}</p>
@@ -99,7 +104,8 @@ def page(c: dict) -> str:
 
 CASES = [
     {
-        "file": "uni.html", "ticker": "UNI", "name": "Uniswap", "case_no": "04", "as_of": "28.11.2026", "read": 6,
+        "file": "uni.html", "ticker": "UNI", "name": "Uniswap", "case_no": "04", "as_of": "30.11.2026", "read": 6,
+        "chart": "uni_burn_scenarios.svg", "chart_alt": "UNI monthly on-chain burns and volume stress scenarios",
         "badge": "ADD · STAGED ≤10%", "badge_cls": "live",
         "title_en": "fee switch and on-chain burn",
         "desc": "Uniswap UNI research: supply reconciliation, on-chain burn at 0xdead, holder concentration and holder revenue over 90 days.",
@@ -150,6 +156,7 @@ CASES = [
     },
     {
         "file": "sky.html", "ticker": "SKY", "name": "Sky Protocol (ex-MakerDAO)", "case_no": "05", "as_of": "30.11.2026", "read": 6,
+        "chart": "sky_onchain_90d.svg", "chart_alt": "SKY 90-day supply deflation and DSPauseProxy buyback sink",
         "badge": "ADD · STAGED ≤6%", "badge_cls": "live",
         "title_en": "cash flow to holders at 12.8× FDV",
         "desc": "Sky Protocol SKY research: RPC supply reconciliation, staking concentration, holder revenue over 90 days and rate risk.",
@@ -200,6 +207,7 @@ CASES = [
     },
     {
         "file": "lyft.html", "ticker": "LYFT", "name": "Lyft, Inc.", "case_no": "06", "as_of": "28.11.2026", "read": 6,
+        "chart": "lyft_fcf_bridge.svg", "chart_alt": "LYFT 9M 2026 cash flow bridge from OCF to ultra-clean FCF",
         "badge": "ADD · ≤3%", "badge_cls": "live",
         "title_en": "clean free cash flow bridge",
         "desc": "Lyft equity research: FCF bridge from the Q3 2026 10-Q net of capex, stock-based compensation and insurance reserves.",
@@ -290,6 +298,46 @@ CASES = [
         "limits_ru": "Холдеры на Base не собраны (Blockscout 403). Точный график вестинга требует документации Morpho: DefiLlama /emission закрыт платным API.",
         "limits_en": "Base holders were not collected (Blockscout 403). The exact vesting schedule needs Morpho documentation: DefiLlama /emission is behind a paid API.",
         "sources": [("MORPHO Decision Card", "08_MORPHO/MORPHO_DECISION_CARD_2026-11-28.md"), ("MORPHO claims ledger", "08_MORPHO/MORPHO_CLAIMS_LEDGER.csv"), ("MORPHO verification note", "08_MORPHO/MORPHO_VERIFICATION_NOTE_2026-11-27.md")],
+    },
+    {
+        "file": "snx.html", "ticker": "SNX", "name": "Synthetix", "case_no": "02", "as_of": "28.11.2026", "read": 5,
+        "badge": "DEFENSIVE · 0%", "badge_cls": "def",
+        "title_en": "SIP-423 supply overhang and Safe custody",
+        "desc": "Synthetix SNX research: SIP-423 mint of 236.46M SNX, Safe 3-of-5 custody verification, protocol revenue vs $10M hurdle.",
+        "h1_ru": "Lock — это не burn.",
+        "h1_en": "A lock is not a burn.",
+        "dek_ru": "SIP-423 выпустил 236.46M SNX (+68.6% к предложению) на мультисиг Safe 3-of-5. Исходящих переводов нет, но это обещание custody, а не on-chain вестинг — при выручке протокола $33k/год против порога $10M.",
+        "dek_en": "SIP-423 minted 236.46M SNX (+68.6% to supply) into a 3-of-5 Safe multisig. No outflows as of 28 Nov 2026, but it is a custody promise rather than immutable vesting — while protocol revenue is $33k/yr against a $10M hurdle.",
+        "kpi": [
+            {"v": "236.5M", "ru": "SNX на Safe (RPC)", "en": "SNX in Safe (RPC)"},
+            {"v": "40.7%", "ru": "от post-mint supply", "en": "of post-mint supply"},
+            {"v": "303×", "ru": "разрыв до hurdle $10M", "en": "gap to $10M hurdle"},
+            {"v": "DEFENSIVE", "ru": "решение · 0%", "en": "decision · 0%", "warn": True},
+        ],
+        "sections": [
+            {"ru": "Вопрос: снимает ли SIP-423 риск навеса предложения?", "en": "The question: does SIP-423 remove the supply overhang?",
+             "html": '<p class="ru">На Ethereum RPC баланс Safe <code>0x3265…cf6d</code> (версия 1.4.1, порог 3-of-5, без модулей и guard) на 28.11.2026 составляет ровно <strong>236,464,356.00 SNX</strong> из 581.40M totalSupply. Исходящих переводов не было с 06.07.2026.</p><p class="en">On Ethereum RPC, Safe <code>0x3265…cf6d</code> (v1.4.1, 3-of-5 threshold, no modules or guard) holds exactly <strong>236,464,356.00 SNX</strong> out of 581.40M totalSupply as of 28 Nov 2026, with zero outflows since 6 Jul 2026.</p>'
+                     '<div class="callout amber"><p class="ru" style="margin:0"><b>Короткий ответ.</b> Нет: Safe без модулей и receipt-контракта — это политика владения, а не неизменяемый вестинг. При выручке $33k/год условие $10M практически недостижимо (разрыв 303×).</p><p class="en" style="margin:0"><b>Short answer.</b> No: a plain Safe without modules or a receipt contract is a custody policy, not trustless vesting. At $33k/yr revenue, the $10M hurdle is 303× away.</p></div>'},
+            {"ru": "Срез данных", "en": "Data snapshot",
+             "html": table([
+                 ("RPC totalSupply()", "581,404,224 SNX", "Ethereum mainnet", "Ethereum mainnet"),
+                 ("Safe balance (RPC)", "236,464,356 SNX", "40.67% выпуска, 0 оттоков", "40.67% of supply, 0 outflows"),
+                 ("Protocol TVL", "$858k", "−99% г/г (DefiLlama)", "−99% YoY (DefiLlama)"),
+                 ("Protocol revenue, 1y", "$33k", "Mcap/Rev ≈ 2,538×", "Mcap/Rev ≈ 2,538×"),
+                 ("SIP-423 revenue hurdle", "$10.0M", "разрыв 303× к текущему темпу", "303× above current run-rate"),
+             ])},
+            {"ru": "Decision Card", "en": "Decision Card",
+             "html": decision([
+                 ("Статус", "Status", "defensive / 0% новых покупок", "defensive / 0% new buys"),
+                 ("Уверенность", "Confidence", "high в балансе Safe и разрыве выручки", "high on Safe balance and revenue gap"),
+                 ("Главный риск", "Main risk", "размытие 40.7% предложения при слабой ликвидности и отсутствии выручки", "40.7% supply overhang with weak liquidity and near-zero revenue"),
+                 ("Триггер пересмотра", "Re-rating trigger", "развёртывание неизменяемого receipt-контракта и рост выручки >$5M/год", "deployment of an immutable receipt contract and revenue >$5M/yr"),
+                 ("Пересмотр", "Review", "ежемесячно или при любом исходящем переводе из Safe", "monthly or on any Safe outflow"),
+             ])},
+        ],
+        "limits_ru": "Конфигурация Safe проверялась на 23–28.11.2026 и может быть изменена подписантами 3-of-5. Отсутствие текущих оттоков не доказывает невозможность перевода в будущем.",
+        "limits_en": "Safe configuration was verified on 23–28 Nov 2026 and can be changed by 3-of-5 signers. Absence of current outflows does not prove immutability.",
+        "sources": [("SNX verification report (28.11)", "02_SNX/SNX_VERIFICATION_REPORT_2026-11-28.md"), ("SNX claims ledger", "02_SNX/SNX_CLAIMS_LEDGER.csv"), ("SNX Safe JSON", "02_SNX/SNX_SAFE_VERIFICATION_2026-11-23.json"), ("SNX full report PDF", "docs/assets/SNX_SIP423_Report.pdf")],
     },
 ]
 
