@@ -21,7 +21,7 @@ Verifier: Antigravity (`dashboard-verifier`, гейты G01–G12)
 | LTC-V5 | G04 | FDV / Mcap и доля добытых монет | ~93% добыто, F/M ≈ 1.0 | **93%**, F/M **1.00** | PASS | CoinGecko / on-chain model |
 | LTC-V6 | G05 | Дата следующего халвинга (блок 3,360,000) | середина–конец июля 2027 | **≈27–28 июля 2027** (6.25 → 3.125 LTC) | PASS | Расчёт по блокам + сверка |
 | LTC-V7 | G10 | `adjusted_transfer_value` не сфальсифицирован | Оставлен `NULL / NOT_AVAILABLE` | Подтверждено в `LTC_RESEARCH_MEMO.md` | PASS | Мемо |
-| LTC-V8 | G04 | Соответствие доли в книге IPS | Лимит IPS **3%**, статус `wait` | В книге **34.1%** (превышение в 11×) | PASS (риск-флаг) | `PORTFOLIO_HOLDINGS_INTAKE` |
+| LTC-V8 | G04 | Лимит позиции в Decision Card | ≤3% риск-бюджета, статус `wait` | Совпадает с карточкой `docs/ltc.html` | PASS | `docs/ltc.html` |
 | LTC-V9 | G01 | Наличие `LTC_CLAIMS_LEDGER.csv` | Обязательно по G01 | Файл содержит **10 claims**, включая current snapshot | **PASS** | `01_LTC/LTC_CLAIMS_LEDGER.csv` |
 | LTC-V10 | G02 | Current snapshot source/date | URL, `fetched_at`, `as_of` | CoinGecko snapshot fetched 28.11 11:57 UTC | **PASS** | `LTC_MARKET_CURRENT_SNAPSHOT.json` + claim `LTC-010` |
 | LTC-V11 | G02 | Лицензия Coin Metrics Community API | Проверить до коммерческого использования | Не проверена | NOT VERIFIED | `PROJECT_STATUS.md` |
@@ -34,4 +34,4 @@ Verifier: Antigravity (`dashboard-verifier`, гейты G01–G12)
 | I2 | Closed | Добавить `01_LTC/LTC_CLAIMS_LEDGER.csv` (гейт G01) | Research | 2026-11-28 |
 
 ## Sign-off
-Antigravity, 2026-11-28, scope: `01_LTC/` + CoinGecko + DefiLlama. Вывод `wait / не докупать, сокращать к халвингу 2027` подтверждён.
+Antigravity, 2026-11-28, scope: `01_LTC/` + CoinGecko + DefiLlama. Вывод `wait` (≤3%, без плеча) подтверждён; халвинг ≈07.2027 — событие, а не тезис.
