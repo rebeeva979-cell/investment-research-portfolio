@@ -1,0 +1,6268 @@
+{
+ "items": [
+  {
+   "block_hash": "0x0085ef4c5f76db3a30685fb4f6eb1658773d0d3928f5f4ea6277d204c7e79ae6",
+   "block_number": 26236030,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 277,
+   "method": "0x6a761202",
+   "timestamp": "2026-10-20T19:57:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0xa7b1d3a045fE9566513f3ECc858469640C88BE29",
+    "implementations": [
+     {
+      "address_hash": "0x7B6d3735852a1fE5f93d559e712fae167337226F",
+      "name": "EthfiBuyback"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "ERC1967Proxy",
+    "private_tags": [],
+    "proxy_type": "eip1967",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "60000000000"
+   },
+   "transaction_hash": "0xb980ac4720ec6a8a42c292da89411387832e2a8d9f5485367de53c12ebf398c4",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x16687a8022b6bfd18f56cd67d4a21c0d1ebbf0baf80b2755b81b9a4578c769bd",
+   "block_number": 26236006,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 87,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-20T19:52:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x955100f8d9b02747b3808a37f43fa8e6437240eac932ed46ef3d8e563c5a6a33",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf41a957c768dde98d729236b059a514265560010fea73501184403d5febb2919",
+   "block_number": 26235288,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 188,
+   "method": "0x6d7b7040",
+   "timestamp": "2026-10-20T17:28:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x0445e6032c9ea959430ceda2f72043ede4ba10c5c55df73f5538c6c93f217f0f",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb2f9d21b89b39f6ae3e5d6fe3a02644c05043fa4883cd63ae2aec61dd591c529",
+   "block_number": 26234850,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 63,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-20T15:59:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x93c43760e52e689170332ca597f51b974495966bdeac7c1dc99d00fd363c1f34",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf6a72d85446cf69e38a18fe91c94cd1c69fab275ec4c0ed98672108d1a7df95d",
+   "block_number": 26234573,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 74,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-20T15:04:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xda9dcec6389baf3bf465c562e17aa3d91ccd680d68c4873c40abe2036f31ada6",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x0255f9905f28d67e553a91c5fd36e65bfd6cd936fc6a25e907e9b46f83b75f5c",
+   "block_number": 26234134,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 376,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-20T13:35:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xa94a856afcadcefd904693a6b641909451086c6786a3c6d1f85119aca3f1d515",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9e0763ccaf8d60df0448d17df5015ad9bb2232f70bd9664a33eeced1fb38e418",
+   "block_number": 26233856,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 196,
+   "method": "0x6d7b7040",
+   "timestamp": "2026-10-20T12:40:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xe7c81e4dd6639244da905a17b2c0a479bb8ccbf54852265f6cd4eb1cc62a5381",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb938079d437fc568a79cfd0866b8c1ecef922f0f13ffdc1155ed55b59705c86f",
+   "block_number": 26233414,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 206,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-20T11:11:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xa700442477436220f1c5c9f34751b9c485591326fa7cf76b1b79f7c04222668d",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xc613fa013a09a7cb5a8309932fbf3cebc16c34090228a09ef37d15288ab351a6",
+   "block_number": 26232695,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 59,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-20T08:47:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x42955c7a76023755976ce8ccdf26d4fd90dfeb8215d88931ef710e264c5c31ff",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x6f92d06dd7dea8a7be2bb52c32ac6ff300e168b9ad71ad07388ea96f45250b29",
+   "block_number": 26231982,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 138,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-20T06:23:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x2b6a7ba79b0edc2efd3cc14ceb31768bf8a32fe393abf6cbd8cd67b3def02a65",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x3ea6874dae3ac0f4ec77a6c1fc95a14f786ee405b0cf4f253ff32cc5ee073464",
+   "block_number": 26231269,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 134,
+   "method": "0x6d7b7040",
+   "timestamp": "2026-10-20T04:00:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xc64167f151edefb98f0b6a491de41aae6290d08bfda54ef120b15607bfebc825",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x7d2c91b5d867707c552f1124ec6e513b0f62d914598bf7a7e4305eb4fddf9103",
+   "block_number": 26230543,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 177,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-20T01:35:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x168e1dbab959e513891023d9e63d6ffb080a6bab98fb7aebce0df7acdc7136fc",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x531cbd3e69b62113bf7db645c06108edba88f2361e069c3de7342eaa65c4c2b1",
+   "block_number": 26229824,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 238,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-19T23:11:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x64bec817d2b147f89e4b6d2e8a4c1ecfdfdf6fb7dfd031837e066b0bb7daee16",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf7057fc57bee1639d285e5b2444099edbb95222ae9ee2f70436271398953b26e",
+   "block_number": 26229106,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 256,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-19T20:47:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x4860d4c5a7ecaf134bf79d02559496b9ab9a187bbf1abef17f38cd38e0153731",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x3c89903b5c476e5ca29f61cd49d25235e17f5ab8f95d5eee62b0d21ef358f439",
+   "block_number": 26228394,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 410,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-19T18:23:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x60613915292c3907133bbb55012f576f169c46a83df3a99e0f27aa5fe1d445b9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xd7184b4ed86d17f2d539e370d65eceebd9842669b928b68335a14e2ec63c93ab",
+   "block_number": 26228384,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0xf40bcc0845528873784F36e5C105E62a93ff7021",
+    "implementations": [
+     {
+      "address_hash": "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552",
+      "name": "GnosisSafe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {},
+       "name": "GnosisSafeProxy",
+       "ordinal": 10,
+       "slug": "gnosissafeproxy",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "Smart Account by Safe",
+       "ordinal": 0,
+       "slug": "smart-account-by-safe",
+       "tagType": "generic"
+      }
+     ]
+    },
+    "name": "GnosisSafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 785,
+   "method": "0x6a761202",
+   "timestamp": "2026-10-19T18:21:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "225000000000"
+   },
+   "transaction_hash": "0xcc1376ed64748710f0208900a012b617decc157bc818f4f3991fec9fa848684d",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x08b26eb9280a341595fa86e8a7e5158e021d6a26b2e5b866e8c95d1e8a661a35",
+   "block_number": 26222170,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 553,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T21:34:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0xe81df8ea57b8aa59273af3eddfe349619e99f1d146af55c5f69f67d2a4a53021",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x51e34885270d1bb5542c9342e4684a2df637d55f3a382433cbc94326861f118a",
+   "block_number": 26221810,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 82,
+   "method": "0x6d7b7040",
+   "timestamp": "2026-10-18T20:22:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0x0d9d4f9823d74bb1e13f4c30e1de511d2bb35ebc96b6f06c9ae0d6a1a380ab85",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9de8428fa5aab61cae1c740992a5f5d06c5421f2120fd612afabd4d0f7cf3e30",
+   "block_number": 26221450,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 124,
+   "method": "0xef4d7b75",
+   "timestamp": "2026-10-18T19:10:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0x7c0ea2d13d0d3f907503f0b13a80fa261ae1d7e140ce162564d33beb603b886f",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xa79467cb96e5a8199eca8e20875c3864cd74204abc9c9ae686e002ac45dca86d",
+   "block_number": 26221091,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 269,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T17:58:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0x41003bd83036c85aa08bf31ba3af87f102582397be8b77e74b1fa5f2721dca4a",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x4d2c6b07c48613055bdab07193110cab68b82c5c0ffa0be4163eab66e30b165b",
+   "block_number": 26220733,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1683,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T16:46:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0x8a60904cf4b11023101ac5f2517ec38ed5d0312407d3ee3511a69b98c2dc8ac5",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x47e6ddc4aa93478bc878f7ed5f7aa112bf2d1690a01069d6689334a265289a7b",
+   "block_number": 26220375,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 869,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T15:34:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0x5c5ca2e1720ed3f9d813c4457a6ad903d3a461da7cf8b41260c2314e819358cb",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x4647b42ab9bbc1e971e1791048c0700a8d1f6c44b6620614c2a57491cce161d2",
+   "block_number": 26220015,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 37,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T14:22:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0x70bd76351b23c77a42f27d03fe51a773a1966ef9bc26da9bf6688d8da0f8ecc9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x7fc36c4d9467c832ab615cacd584eda35fdd2b23df278a69672ad2967dfe8abb",
+   "block_number": 26219953,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 187,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T14:09:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0x2cdeb6d1cb693d4b135233e2cacc79899fec67840dd6df22b876acd6263cd723",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x6c94d6835dba63a42561888e07ff1b2af1aead0004c173b62aef87365682615c",
+   "block_number": 26219659,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 38,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T13:10:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0x3ae7aa0d871355c4e21ce1b1cbcd1d62d46f03b3e9db104696576ee976a624f8",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xd8ac292b1907d3fca60cae3856c236a7fea0a5bcb98de2df5b19bbdf39ca38f0",
+   "block_number": 26219299,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 3601,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T11:58:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3350000000"
+   },
+   "transaction_hash": "0x4a93036de225a551b223d8b83529daa0ace1d18b8ef63e992d5f7f3fc00f9097",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x28417f2086a5683f097a6f53bef2197bee3c2e55c8256b505aec75694222d5ec",
+   "block_number": 26219237,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 74,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T11:45:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0x18b458006656df86eb6ea54bdfa43d6a961d76e3bf201af28c6c101b31a481b4",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x8ed5d730d3d87afc7d86ced9d6acc7e3da740a3bfb3b8eee16c80cbcc27e3e77",
+   "block_number": 26218521,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 139,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T09:22:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0x4d48a8cc0d59cf833d925b569988f49957f775a390ac6613a539445eec5a99b8",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x5c54216ee84dff95fc760937ab428cdca5a9ddfcba2810f301c71665a168d22b",
+   "block_number": 26217801,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 32,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T06:57:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0xae82ee0fc4a93dade5ebe4945ceab2a8f68d8625d72dd8982f66f1361a2a782c",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x7d8b2f06389a936a4b9af36c7514c414b7879ea8c75f41ef8015943ed3f76798",
+   "block_number": 26217086,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 91,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T04:33:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0x56a0e681e1b0b1b916540d4515929912467b94ef38b0fe8554dcf930eadc8419",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x70a8cd8e4d36d58935a40dd7393f2b4b561371f46fdc6cb4bfe63433a6a4cc7a",
+   "block_number": 26216369,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 75,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T02:09:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0xc347337a64df1a6ae41aa5704c4ee946962fba401d6d09cd25f612b032a615b9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xa177e1d5bf0c944f3fbe4035f6930628008973d0a6edd21da2a575e304000e04",
+   "block_number": 26215651,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 51,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T23:45:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0xdc8d14b1d7b0218d857dac68f1a23cac356a17e1f8ca0d84d541d5c6ded7a48a",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x86d0b20164e830453dca55ef3cd8a4111666c467a8646d3791a2b1ee661f20e3",
+   "block_number": 26214932,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 90,
+   "method": "0x9008d19f",
+   "timestamp": "2026-10-17T21:21:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0x5e8a052a6dc213f50d9d8760f11b530c116365ad02f8f90c18472f32d9f79812",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x76448b6b74317e43520ec1d8489837d708389289eb44e66fd59ad8d1bbb43d75",
+   "block_number": 26214219,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 210,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T18:58:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0x0f275d4c6b22e717f1facac19ddba37526dda1afcba237baddc2915ad3b7055e",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xbd18b6291e6c4a694177060355831436eddbaad1109b324fc0826c545a33e10a",
+   "block_number": 26213499,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 254,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T16:33:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3500000000"
+   },
+   "transaction_hash": "0x3a47b94f050a2804625759b71f490315333db59204aae309f56dd84e215d957e",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x3681ea001edb4c0a157f46cb729fbb03bc14eb76a65bde4b734780c8f30923af",
+   "block_number": 26212712,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 228,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T13:56:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x1b1c9600c3e6dcca14415abff56326bc194438c95d32ef54b96c0c4905f3e48b",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf138553b24628ef0bb00dd89bbe868d121afcc4327eecc5382e1dc248a33286d",
+   "block_number": 26211994,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 32,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-17T11:32:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x2682b9af74adae57bd916a72ef65b38f4a4e51cc7644ccd4a42aa5c3fe486269",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb5e2e7f9d13f79760a3006810a3224201c36a6a5540881b2e9a5f1964e5fa130",
+   "block_number": 26211282,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 509,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T09:08:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x8e73a7ee0d3ad07a488a47e16167ad453e5bcef1bc09a826a045e15e2f6fa699",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x72e09ec05f3debb68b567d5e822bbd7c8e25225f607cf424ca7c857a29bafec1",
+   "block_number": 26210560,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 62,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-17T06:44:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xada38aa018802db11039f61c4a661ee4f53a014bf60ab8e1112268cf66431395",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xbcc30d9663298d94c91712c02484f99da5116b9263b7e60928117afe3faab848",
+   "block_number": 26209843,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-17T04:20:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x901e85915605dbf76c0f795b9064edd4928f9f1bf4c8463a27f07b840b82e8b4",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x21a8f4400cd14111e027628e931838fc06fc45f0122df2f718cb1ac74156aca2",
+   "block_number": 26209127,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 187,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T01:56:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xc516e9e53c9dd7bc57dfdc1ddbac2f09ac05cf85c82223e07b79991af379cbd4",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x038f109909f8d5550c990fa79cd377acf0671d9470a53b41157c7b9f325735e2",
+   "block_number": 26208409,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 134,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T23:32:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x5afad57f79ac3af60913c494f94d142aebe2deb160248241062709847d4fac5e",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x5e802f19d646548b00b6a7c5105b87fd0471199b7a577f163d20312d61ce3dc6",
+   "block_number": 26207906,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 382,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T21:51:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xaeeb9821cd015e7eebdd2d8c1c64ffd76e19634fd396bf8a6e470a3c472f5566",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x839c3810dfe46417ab289c12eefe563be5cfb14c2ecad67e2849bec664a78425",
+   "block_number": 26207690,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 32,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-16T21:08:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xa1a01e1f58344b02bf798defe88bb91ed88fd2d89115e935305ed2b6b7da25d9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x8cdf93f3999a2712c50ec9638bffdb0c31fd964d160c4a7b030525724988a1ed",
+   "block_number": 26207189,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-16T19:27:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x6783963e39072228ed0149909aa95d5460e9124e030e99dcd5a203dc9c2160f8",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x8ad4909c34d5e048350b6b98e9df2b6da29789900c3e3215b4e3ccf6cdd56654",
+   "block_number": 26206973,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1712,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T18:44:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xc849f5bb4cfacccddfdf4525fbe5bdf29e824fabe5fa6903fbba7321110894c8",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x783d7d51c7b66818a5eff6c3b91a23cf6568c3ebe7d53405430c02ea14338660",
+   "block_number": 26206470,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 326,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T17:03:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x914f666da4f7a20ef0bb58bb7e8d793ded94c48eec2e867b14c26b98716690ac",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x3b8de22604badb06054f14095afd57dc4f46d9abd523fbe644ffa85ae8f0ef48",
+   "block_number": 26206259,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 485,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T16:21:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x3bbc7f693019ebd249ca8fd0db508a56ef6333de2e9789e72d61fbed205cc969",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xdd4145d89308643aa7b99b91054f9c3d5e02bc69443d1c56dedc7f515409d9c8",
+   "block_number": 26205752,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 365,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T14:39:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0xd51639c2cc5f64ad35b50c8bf0ccc1a0c57e2a62a885a8aff6879c7acdb70612",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x1be3fad7fa5576d7f0a7a2729c56c994e446ee9e4d2fa4b2f946618cd4553792",
+   "block_number": 26205031,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 184,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T12:15:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "circulating_market_cap": "69180681569",
+    "circulating_supply": "69209427562.7097",
+    "decimals": "6",
+    "exchange_rate": "0.999601",
+    "holders_count": "9629128",
+    "icon_url": "https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg",
+    "name": "USDC",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "USDC",
+    "total_supply": "44500756887428744",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "17152160647"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "6",
+    "ui_multiplier": null,
+    "value": "3000000000"
+   },
+   "transaction_hash": "0x6e0030dc2de23969531d6e568b6a0c60506fc67ff966372c2062b21548e57603",
+   "type": "token_transfer"
+  }
+ ],
+ "next_page_params": {
+  "index": 184,
+  "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "block_number": 26205031
+ }
+}

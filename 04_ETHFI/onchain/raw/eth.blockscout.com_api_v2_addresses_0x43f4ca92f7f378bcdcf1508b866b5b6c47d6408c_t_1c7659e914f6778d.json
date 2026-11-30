@@ -1,0 +1,6241 @@
+{
+ "items": [
+  {
+   "block_hash": "0xa79467cb96e5a8199eca8e20875c3864cd74204abc9c9ae686e002ac45dca86d",
+   "block_number": 26221091,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 290,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T17:58:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5130889758264769620335"
+   },
+   "transaction_hash": "0x41003bd83036c85aa08bf31ba3af87f102582397be8b77e74b1fa5f2721dca4a",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x4d2c6b07c48613055bdab07193110cab68b82c5c0ffa0be4163eab66e30b165b",
+   "block_number": 26220733,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1688,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T16:46:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5187221221586115575824"
+   },
+   "transaction_hash": "0x8a60904cf4b11023101ac5f2517ec38ed5d0312407d3ee3511a69b98c2dc8ac5",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x47e6ddc4aa93478bc878f7ed5f7aa112bf2d1690a01069d6689334a265289a7b",
+   "block_number": 26220375,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 882,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T15:34:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5217497661503324364821"
+   },
+   "transaction_hash": "0x5c5ca2e1720ed3f9d813c4457a6ad903d3a461da7cf8b41260c2314e819358cb",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x4647b42ab9bbc1e971e1791048c0700a8d1f6c44b6620614c2a57491cce161d2",
+   "block_number": 26220015,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 68,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T14:22:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5149739195869690059672"
+   },
+   "transaction_hash": "0x70bd76351b23c77a42f27d03fe51a773a1966ef9bc26da9bf6688d8da0f8ecc9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x7fc36c4d9467c832ab615cacd584eda35fdd2b23df278a69672ad2967dfe8abb",
+   "block_number": 26219953,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 192,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T14:09:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5388297604659301036032"
+   },
+   "transaction_hash": "0x2cdeb6d1cb693d4b135233e2cacc79899fec67840dd6df22b876acd6263cd723",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x6c94d6835dba63a42561888e07ff1b2af1aead0004c173b62aef87365682615c",
+   "block_number": 26219659,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 43,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T13:10:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5044397632390525222912"
+   },
+   "transaction_hash": "0x3ae7aa0d871355c4e21ce1b1cbcd1d62d46f03b3e9db104696576ee976a624f8",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x15d83240b3ef02d3710f10217dee5337400fe154fb70c9851af3ee31aea8174a",
+   "block_number": 26219302,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 190,
+   "method": "0x6a761202",
+   "timestamp": "2026-10-18T11:58:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9eaC7114D1a1EaBc4732A886795cFD9E6E35843f",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "173819370770340307344624"
+   },
+   "transaction_hash": "0xf1eeb318bc63e601dda06b559994cbac8d95666930f3aff80ea61b467be8fc1e",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xd8ac292b1907d3fca60cae3856c236a7fea0a5bcb98de2df5b19bbdf39ca38f0",
+   "block_number": 26219299,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 3619,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T11:58:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5035744581835703067304"
+   },
+   "transaction_hash": "0x4a93036de225a551b223d8b83529daa0ace1d18b8ef63e992d5f7f3fc00f9097",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x28417f2086a5683f097a6f53bef2197bee3c2e55c8256b505aec75694222d5ec",
+   "block_number": 26219237,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 86,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T11:45:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5266846436149478553826"
+   },
+   "transaction_hash": "0x18b458006656df86eb6ea54bdfa43d6a961d76e3bf201af28c6c101b31a481b4",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x8ed5d730d3d87afc7d86ced9d6acc7e3da740a3bfb3b8eee16c80cbcc27e3e77",
+   "block_number": 26218521,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 174,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-18T09:22:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5127066503746810866195"
+   },
+   "transaction_hash": "0x4d48a8cc0d59cf833d925b569988f49957f775a390ac6613a539445eec5a99b8",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x5c54216ee84dff95fc760937ab428cdca5a9ddfcba2810f301c71665a168d22b",
+   "block_number": 26217801,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 37,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T06:57:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5166252042510484600832"
+   },
+   "transaction_hash": "0xae82ee0fc4a93dade5ebe4945ceab2a8f68d8625d72dd8982f66f1361a2a782c",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x7d8b2f06389a936a4b9af36c7514c414b7879ea8c75f41ef8015943ed3f76798",
+   "block_number": 26217086,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 96,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T04:33:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5159302308524433830912"
+   },
+   "transaction_hash": "0x56a0e681e1b0b1b916540d4515929912467b94ef38b0fe8554dcf930eadc8419",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x70a8cd8e4d36d58935a40dd7393f2b4b561371f46fdc6cb4bfe63433a6a4cc7a",
+   "block_number": 26216369,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 80,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-18T02:09:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5167826944146420692992"
+   },
+   "transaction_hash": "0xc347337a64df1a6ae41aa5704c4ee946962fba401d6d09cd25f612b032a615b9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xa177e1d5bf0c944f3fbe4035f6930628008973d0a6edd21da2a575e304000e04",
+   "block_number": 26215651,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 65,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T23:45:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5160165966024237307178"
+   },
+   "transaction_hash": "0xdc8d14b1d7b0218d857dac68f1a23cac356a17e1f8ca0d84d541d5c6ded7a48a",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x86d0b20164e830453dca55ef3cd8a4111666c467a8646d3791a2b1ee661f20e3",
+   "block_number": 26214932,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 114,
+   "method": "0x9008d19f",
+   "timestamp": "2026-10-17T21:21:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5100638767302328705688"
+   },
+   "transaction_hash": "0x5e8a052a6dc213f50d9d8760f11b530c116365ad02f8f90c18472f32d9f79812",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x76448b6b74317e43520ec1d8489837d708389289eb44e66fd59ad8d1bbb43d75",
+   "block_number": 26214219,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 232,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T18:58:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5155286797269633511915"
+   },
+   "transaction_hash": "0x0f275d4c6b22e717f1facac19ddba37526dda1afcba237baddc2915ad3b7055e",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xbd18b6291e6c4a694177060355831436eddbaad1109b324fc0826c545a33e10a",
+   "block_number": 26213499,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 264,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T16:33:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "5232298226315533227967"
+   },
+   "transaction_hash": "0x3a47b94f050a2804625759b71f490315333db59204aae309f56dd84e215d957e",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x3681ea001edb4c0a157f46cb729fbb03bc14eb76a65bde4b734780c8f30923af",
+   "block_number": 26212712,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 238,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T13:56:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4430342753610920794795"
+   },
+   "transaction_hash": "0x1b1c9600c3e6dcca14415abff56326bc194438c95d32ef54b96c0c4905f3e48b",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xf138553b24628ef0bb00dd89bbe868d121afcc4327eecc5382e1dc248a33286d",
+   "block_number": 26211994,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 37,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-17T11:32:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4380295083734214935552"
+   },
+   "transaction_hash": "0x2682b9af74adae57bd916a72ef65b38f4a4e51cc7644ccd4a42aa5c3fe486269",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xb5e2e7f9d13f79760a3006810a3224201c36a6a5540881b2e9a5f1964e5fa130",
+   "block_number": 26211282,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 543,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T09:08:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4343136293062794609476"
+   },
+   "transaction_hash": "0x8e73a7ee0d3ad07a488a47e16167ad453e5bcef1bc09a826a045e15e2f6fa699",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x72e09ec05f3debb68b567d5e822bbd7c8e25225f607cf424ca7c857a29bafec1",
+   "block_number": 26210560,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 67,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-17T06:44:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4341706014878971069440"
+   },
+   "transaction_hash": "0xada38aa018802db11039f61c4a661ee4f53a014bf60ab8e1112268cf66431395",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xbcc30d9663298d94c91712c02484f99da5116b9263b7e60928117afe3faab848",
+   "block_number": 26209843,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 6,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-17T04:20:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4327457827867445570560"
+   },
+   "transaction_hash": "0x901e85915605dbf76c0f795b9064edd4928f9f1bf4c8463a27f07b840b82e8b4",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x21a8f4400cd14111e027628e931838fc06fc45f0122df2f718cb1ac74156aca2",
+   "block_number": 26209127,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 201,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-17T01:56:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4361334838774519940871"
+   },
+   "transaction_hash": "0xc516e9e53c9dd7bc57dfdc1ddbac2f09ac05cf85c82223e07b79991af379cbd4",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x038f109909f8d5550c990fa79cd377acf0671d9470a53b41157c7b9f325735e2",
+   "block_number": 26208409,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 164,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T23:32:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4386841539817620660715"
+   },
+   "transaction_hash": "0x5afad57f79ac3af60913c494f94d142aebe2deb160248241062709847d4fac5e",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x5e802f19d646548b00b6a7c5105b87fd0471199b7a577f163d20312d61ce3dc6",
+   "block_number": 26207906,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 396,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T21:51:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4398871625684888287850"
+   },
+   "transaction_hash": "0xaeeb9821cd015e7eebdd2d8c1c64ffd76e19634fd396bf8a6e470a3c472f5566",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x839c3810dfe46417ab289c12eefe563be5cfb14c2ecad67e2849bec664a78425",
+   "block_number": 26207690,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 37,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-16T21:08:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4416363151737975616512"
+   },
+   "transaction_hash": "0xa1a01e1f58344b02bf798defe88bb91ed88fd2d89115e935305ed2b6b7da25d9",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x8cdf93f3999a2712c50ec9638bffdb0c31fd964d160c4a7b030525724988a1ed",
+   "block_number": 26207189,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 6,
+   "method": "0x4a7cf362",
+   "timestamp": "2026-10-16T19:27:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4408870029656449177600"
+   },
+   "transaction_hash": "0x6783963e39072228ed0149909aa95d5460e9124e030e99dcd5a203dc9c2160f8",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x8ad4909c34d5e048350b6b98e9df2b6da29789900c3e3215b4e3ccf6cdd56654",
+   "block_number": 26206973,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1725,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T18:44:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4432507898777219590315"
+   },
+   "transaction_hash": "0xc849f5bb4cfacccddfdf4525fbe5bdf29e824fabe5fa6903fbba7321110894c8",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x783d7d51c7b66818a5eff6c3b91a23cf6568c3ebe7d53405430c02ea14338660",
+   "block_number": 26206470,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 336,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T17:03:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4358499168079078648055"
+   },
+   "transaction_hash": "0x914f666da4f7a20ef0bb58bb7e8d793ded94c48eec2e867b14c26b98716690ac",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x3b8de22604badb06054f14095afd57dc4f46d9abd523fbe644ffa85ae8f0ef48",
+   "block_number": 26206259,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 505,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T16:21:23.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4315034526145141728463"
+   },
+   "transaction_hash": "0x3bbc7f693019ebd249ca8fd0db508a56ef6333de2e9789e72d61fbed205cc969",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xdd4145d89308643aa7b99b91054f9c3d5e02bc69443d1c56dedc7f515409d9c8",
+   "block_number": 26205752,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 380,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T14:39:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4286187213264649023563"
+   },
+   "transaction_hash": "0xd51639c2cc5f64ad35b50c8bf0ccc1a0c57e2a62a885a8aff6879c7acdb70612",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x1be3fad7fa5576d7f0a7a2729c56c994e446ee9e4d2fa4b2f946618cd4553792",
+   "block_number": 26205031,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 200,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T12:15:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4267247289767824455431"
+   },
+   "transaction_hash": "0x6e0030dc2de23969531d6e568b6a0c60506fc67ff966372c2062b21548e57603",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xad83796f50c8964259618b95539f42fa96db441804b31dc9fc2d81c109bedd9e",
+   "block_number": 26204313,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 98,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T09:51:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4246502703022032768046"
+   },
+   "transaction_hash": "0x9d6caf19ff1545783613c5a00015aa3587e9c03da0255c51d3b86c60e87077ab",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x6632b44c237694407b84c9a3584ce0ef73dc94ab32229f999fb3d9fb24b0febe",
+   "block_number": 26203594,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 121,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T07:27:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4257991735076533015055"
+   },
+   "transaction_hash": "0xa98736b00eaadbe2fbef1921d90a8f268eb83359395de7ad91b44959f62c40c1",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x0bcc2547ad5f01858e35699fdb4d440e053112d863b89fe2bbbb258bfe51edf2",
+   "block_number": 26202876,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 254,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T05:03:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4367293508765470379990"
+   },
+   "transaction_hash": "0x008094e740f52cfb3920c698e384b258ebad23136a9a03cc3cf78f9895f6098e",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x94511e8efb3a9d99e5e477a95896b969f6c28747230ccb98eb7e044d656ae00d",
+   "block_number": 26202158,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 126,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-16T02:39:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4470937291870697525230"
+   },
+   "transaction_hash": "0x1b63d12848446ad38f6ac54209224b64bfd140c8a7173dc3c4040282f00abb4c",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x0041fae5e58b91c234e038a2ea932d71dcffb71e16d843b4b377d85d06942928",
+   "block_number": 26201442,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 201,
+   "method": "0xef4d7b75",
+   "timestamp": "2026-10-16T00:15:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4417458387900408592555"
+   },
+   "transaction_hash": "0xd0b120611d590d0c313d17ae04fef78b02d7c80c63b30be8ec126e6387cc78bf",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x99fae3d5af919d7a90cd5ee0da86d3b4d104a51e3f672b7761cb2bd7db2d8745",
+   "block_number": 26191420,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 167,
+   "method": "0x9008d19f",
+   "timestamp": "2026-10-14T14:44:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4745443665060612799826"
+   },
+   "transaction_hash": "0x2bdfac73483e5d3da6854b2532540237a11591f3d655aa246a4bc59eeae698f7",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xeb40191af5e406d74568561d92a80f288150279a7bc4f852cfd3e3e2e3f38757",
+   "block_number": 26190700,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 78,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-14T12:20:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4459244496538584668993"
+   },
+   "transaction_hash": "0x2f1ba70714feafdb44ba41dfe93e00561cc7042cf007ade2d26ba8442250a2e5",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x26400cd844d3bbb070d67265592f526640415495dbcfae0298e8a216f1f98515",
+   "block_number": 26189984,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 279,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-14T09:56:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4504356013528647118140"
+   },
+   "transaction_hash": "0xd984b0fbc3ed2c703eaea03ced7bd3428c63a6d44930b71ca00377366c441740",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x7947f440fea0745c5f928a7b891749b483105c78372214a948f9407fd34c9e81",
+   "block_number": 26189265,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 662,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-14T07:32:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4392294134142560324098"
+   },
+   "transaction_hash": "0xfca1da68a0d188c360b18896514b6e1a13435168bdceebde4e7753f81ac6048a",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x37aaa1f051aa64473752177c90172bd3079579e9cd77ac46f85f41f4c8ff5270",
+   "block_number": 26188550,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 450,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-14T05:08:47.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4380925188303801008760"
+   },
+   "transaction_hash": "0xa49902c4c7122515bf0756ffceae5b2fba8cfc9535c5f5aad662ca790ffd6964",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x299f6d623275279aa8a283a03f9c77b6b6c2563d84742a0108538b4c571718ad",
+   "block_number": 26187833,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 346,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-14T02:44:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4377173069274241530029"
+   },
+   "transaction_hash": "0x47f90fcc27123450131b53c15ebbeddf6b8e096d775c5053a3a310d61f266cea",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x6626969d4983a40e3585484a701df1dfeb642c7079dbe7c5ad1de11c1356f6d7",
+   "block_number": 26187117,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 134,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-14T00:20:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4408671824960245772968"
+   },
+   "transaction_hash": "0xc738330c5e1289f7b74ca31ba2fffa022fdd53db1732060415bd724d791f5f53",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xcb423dd963a1470bb21e0444dcd7c8440df8de3db577666ec35c6eb6c41f98a3",
+   "block_number": 26186402,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 68,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-13T21:56:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4393879870466705822904"
+   },
+   "transaction_hash": "0x09e8b29c8446814f90d3d9adc6f3cf133515d438e7de06d1b7ec599b532398fb",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x9bce716406b6042c7e0bc622b7b5b354051065d861ec4bf85f926a7e0bc74085",
+   "block_number": 26185683,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 391,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-13T19:32:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4406819634580690611327"
+   },
+   "transaction_hash": "0x57e7294cbd8b78baa5f5ab5c938a4e1b9938685cb879778dc0a981213869ad7c",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x6f5ceb82229633c1ec1ed99670a395b3cfd6fb72ce6788d1803659c798a22cc6",
+   "block_number": 26185035,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 1206,
+   "method": "0x6a761202",
+   "timestamp": "2026-10-13T17:22:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x9eaC7114D1a1EaBc4732A886795cFD9E6E35843f",
+    "implementations": [],
+    "is_contract": false,
+    "is_scam": false,
+    "is_verified": false,
+    "metadata": null,
+    "name": null,
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "126445665351970768425236"
+   },
+   "transaction_hash": "0xcd86fc01ef9ac0dcc5fae0a4e88e8f2e51fa5ae2445ba16e4af0e577aadb33b2",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0x209acc5e52e1a96d72beaccae6f80ad36e87f33565c6603db6c907fb07fb3abd",
+   "block_number": 26184968,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 91,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-13T17:08:59.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4379618379301078584712"
+   },
+   "transaction_hash": "0x08f0e1d597532ad56331aa4ffbdb4ac40cf5cdfc506028ed64affd03ca8006b3",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xac1641d170241205f89e0c5dfb2f658a1eafc8f41f00970ca9f8d903754b62b6",
+   "block_number": 26184249,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 163,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-13T14:44:35.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4294383767647611826505"
+   },
+   "transaction_hash": "0xbaee536d11094a896d363decb60867060967db1aab1919a523fb6cd5749a1134",
+   "type": "token_transfer"
+  },
+  {
+   "block_hash": "0xc04b941649f327228f260073a18d91e7a9dee5b6da97e08e6b62b1f04d887307",
+   "block_number": 26184003,
+   "from": {
+    "ens_domain_name": null,
+    "hash": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": {
+     "tags": [
+      {
+       "meta": {
+        "projectName": "CoW Protocol",
+        "tagIcon ": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tagUrl": "https://scout-app.kleros.io/single-tags/0x3370d2d146360737876986ca06e966ed74c55b5702395e672919b96d7f303cc3",
+        "textColor": "#C163D4",
+        "tooltipAttribution": "https://www.openlabelsinitiative.org?utm_source=blockscout",
+        "tooltipAttributionIcon": "https://blockscout-icons.s3.us-east-1.amazonaws.com/OLI_tag_logo.svg",
+        "tooltipDescription": "Contract of CoW's Protocol Gnosis Protocol V2 Settlement",
+        "tooltipUrl": "https://cowswap.exchange/",
+        "verifiedDomains": [
+         "app.ploutos.money",
+         "app.shapeshift.com",
+         "private.shapeshift.com",
+         "houdiniswap.com",
+         "v4.houdiniswap.com",
+         "swap.cow.fi",
+         "app.aave.com",
+         "oku.trade"
+        ]
+       },
+       "name": "GP V2 Settlement",
+       "ordinal": 10,
+       "slug": "gp-v2-settlement-1",
+       "tagType": "name"
+      },
+      {
+       "meta": {},
+       "name": "DEX",
+       "ordinal": 0,
+       "slug": "dex",
+       "tagType": "generic"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap"
+       },
+       "name": "CoW Protocol",
+       "ordinal": 0,
+       "slug": "cow-protocol",
+       "tagType": "protocol"
+      },
+      {
+       "meta": {
+        "appActionButtonText": "CoW Swap",
+        "appID": "cow-swap",
+        "appLogoURL": "https://blockscout-content.s3.amazonaws.com/cow-action-btn.svg",
+        "bgColor": "#052B65",
+        "textColor": "#FFFFFF"
+       },
+       "name": "CoW Swap",
+       "ordinal": 0,
+       "slug": "cow-swap",
+       "tagType": "protocol"
+      }
+     ]
+    },
+    "name": "GPv2Settlement",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "log_index": 352,
+   "method": "0x13d79a0b",
+   "timestamp": "2026-10-13T13:55:11.000000Z",
+   "to": {
+    "ens_domain_name": null,
+    "hash": "0x43F4cA92F7F378bCdcF1508b866b5B6c47D6408C",
+    "implementations": [
+     {
+      "address_hash": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "name": "Safe"
+     }
+    ],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "SafeProxy",
+    "private_tags": [],
+    "proxy_type": "master_copy",
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "token": {
+    "address_hash": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+    "circulating_market_cap": "490016764",
+    "circulating_supply": "998535999.0",
+    "decimals": "18",
+    "exchange_rate": "0.490644",
+    "holders_count": "93422",
+    "icon_url": "https://assets.coingecko.com/coins/images/35958/small/etherfi.jpeg?1710254562",
+    "name": "Ether.fi",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "ETHFI",
+    "total_supply": "998535999000000000000000000",
+    "type": "ERC-20",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": "27313911"
+   },
+   "token_type": "ERC-20",
+   "total": {
+    "decimals": "18",
+    "ui_multiplier": null,
+    "value": "4308773894544500414059"
+   },
+   "transaction_hash": "0x7480ea9f36bc42f0825ce2c31d488e3a730aee1b9645a2e4073ff094737da4e7",
+   "type": "token_transfer"
+  }
+ ],
+ "next_page_params": {
+  "index": 352,
+  "token": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB",
+  "block_number": 26184003
+ }
+}

@@ -1,0 +1,1651 @@
+{
+  "source_url": "https://api.dexscreener.com/latest/dex/tokens/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+  "fetched_at": "2026-11-26T13:39:21.218962+00:00",
+  "payload": {
+    "schemaVersion": "1.0.0",
+    "pairs": [
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0xfaa318479b7755b2dbfdd34dc306cb28b420ad12",
+        "pairAddress": "0xfaA318479b7755b2dBfDD34dC306cb28B420Ad12",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002769",
+        "priceUsd": "4.72",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 14,
+            "sells": 19
+          },
+          "h6": {
+            "buys": 150,
+            "sells": 195
+          },
+          "h24": {
+            "buys": 849,
+            "sells": 933
+          }
+        },
+        "volume": {
+          "h24": 1670036.44,
+          "h6": 204283.81,
+          "h1": 25708.06
+        },
+        "priceChange": {
+          "h1": -0.31,
+          "h6": 0.26,
+          "h24": 5.52
+        },
+        "liquidity": {
+          "base": 268896,
+          "quote": 101.9654,
+          "usd": 1443636.63
+        },
+        "fdv": 4180835464,
+        "marketCap": 2950900202,
+        "pairCreatedAt": 1620243088000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x9a5c1d2f4a7a7962a63259de6fcc1afb1d0aa1abdf5d19c23d22fd78953c5167",
+        "pairAddress": "0x9a5c1d2f4a7a7962a63259de6fcc1afb1d0aa1abdf5d19c23d22fd78953c5167",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "4.7306",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 2,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 33,
+            "sells": 22
+          },
+          "h24": {
+            "buys": 220,
+            "sells": 210
+          }
+        },
+        "volume": {
+          "h24": 618668.75,
+          "h6": 44099.62,
+          "h1": 4350.22
+        },
+        "priceChange": {
+          "h1": 0.17,
+          "h6": 0.65,
+          "h24": 5.69
+        },
+        "liquidity": {
+          "base": 325516,
+          "quote": 851643,
+          "usd": 2391557.64
+        },
+        "fdv": 4188747484,
+        "marketCap": 2956177444,
+        "pairCreatedAt": 1738173491000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x3470447f3cecffac709d3e783a307790b0208d60",
+        "pairAddress": "0x3470447f3CecfFAc709D3e783A307790b0208d60",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "name": "Tether USD",
+          "symbol": "USDT"
+        },
+        "priceNative": "4.7321",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 4,
+            "sells": 2
+          },
+          "h6": {
+            "buys": 29,
+            "sells": 21
+          },
+          "h24": {
+            "buys": 221,
+            "sells": 204
+          }
+        },
+        "volume": {
+          "h24": 232674.06,
+          "h6": 16372.19,
+          "h1": 2701.06
+        },
+        "priceChange": {
+          "h1": 0.08,
+          "h6": 0.52,
+          "h24": 5.79
+        },
+        "liquidity": {
+          "base": 185725,
+          "quote": 105578,
+          "usd": 984459.39
+        },
+        "fdv": 4189606874,
+        "marketCap": 2957091202,
+        "pairCreatedAt": 1620278221000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x1d42064fc4beb5f8aaf85f4617ae8b3b5b8bd801",
+        "pairAddress": "0x1d42064Fc4Beb5F8aAF85F4617AE8b3b5B8Bd801",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002774",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 1,
+            "sells": 5
+          },
+          "h6": {
+            "buys": 26,
+            "sells": 34
+          },
+          "h24": {
+            "buys": 134,
+            "sells": 150
+          }
+        },
+        "volume": {
+          "h24": 981083.8,
+          "h6": 133646.78,
+          "h1": 11921.6
+        },
+        "priceChange": {
+          "h1": 0.18,
+          "h6": 0.67,
+          "h24": 6.16
+        },
+        "liquidity": {
+          "base": 1788613,
+          "quote": 1231.5968,
+          "usd": 10575903.64
+        },
+        "fdv": 4194050044,
+        "marketCap": 2960227262,
+        "pairCreatedAt": 1620157956000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "aero",
+        "url": "https://dexscreener.com/ethereum/0x1281c215bd70bef88430d2000da193cab5e7f87a",
+        "pairAddress": "0x1281c215BD70BEf88430d2000DA193CAb5e7f87a",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002773",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 2
+          },
+          "h6": {
+            "buys": 24,
+            "sells": 30
+          },
+          "h24": {
+            "buys": 131,
+            "sells": 139
+          }
+        },
+        "volume": {
+          "h24": 504186.14,
+          "h6": 77697.44,
+          "h1": 7377.21
+        },
+        "priceChange": {
+          "h1": 0.18,
+          "h6": 0.68,
+          "h24": 6.14
+        },
+        "liquidity": {
+          "base": 23430,
+          "quote": 20.6131,
+          "usd": 146176.06
+        },
+        "fdv": 4193448309,
+        "marketCap": 2959802548
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x053f6a47ccba79e7d5d623173ed6dd5a31cf19c28bae0fb8276f4506295f90da",
+        "pairAddress": "0x053f6a47ccba79e7d5d623173ed6dd5a31cf19c28bae0fb8276f4506295f90da",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x0000000000000000000000000000000000000000",
+          "name": "Ether",
+          "symbol": "ETH"
+        },
+        "priceNative": "0.002776",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 2
+          },
+          "h6": {
+            "buys": 25,
+            "sells": 31
+          },
+          "h24": {
+            "buys": 123,
+            "sells": 128
+          }
+        },
+        "volume": {
+          "h24": 688561.93,
+          "h6": 103659.7,
+          "h1": 8369.25
+        },
+        "priceChange": {
+          "h1": 0.17,
+          "h6": 1.03,
+          "h24": 5.84
+        },
+        "liquidity": {
+          "base": 696823,
+          "quote": 1169.7273,
+          "usd": 5298135.57
+        },
+        "fdv": 4195539190,
+        "marketCap": 2960970640,
+        "pairCreatedAt": 1738173059000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "metric",
+        "url": "https://dexscreener.com/ethereum/0xb86f8e45e12bff145fa4e23fa173a1f09dcd1351",
+        "pairAddress": "0xb86F8e45E12bFf145FA4e23fA173A1f09dcd1351",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "name": "USDC",
+          "symbol": "USDC"
+        },
+        "priceNative": "4.7155",
+        "priceUsd": "4.71",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h1": {
+            "buys": 5,
+            "sells": 4
+          },
+          "h6": {
+            "buys": 24,
+            "sells": 19
+          },
+          "h24": {
+            "buys": 116,
+            "sells": 123
+          }
+        },
+        "volume": {
+          "h24": 393065.51,
+          "h6": 35462.45,
+          "h1": 2984.51,
+          "m5": 365.54
+        },
+        "priceChange": {
+          "m5": -0.13,
+          "h1": 0.13,
+          "h6": 0.71,
+          "h24": 5.74
+        },
+        "liquidity": {
+          "base": 21864,
+          "quote": 120267,
+          "usd": 223370.7
+        },
+        "fdv": 4715558544,
+        "marketCap": 2946726233,
+        "pairCreatedAt": 1793008631000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0xd3d2e2692501a5c9ca623199d38826e513033a17",
+        "pairAddress": "0xd3d2E2692501A5c9Ca623199D38826e513033a17",
+        "labels": [
+          "v2"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002774",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 3
+          },
+          "h6": {
+            "buys": 16,
+            "sells": 27
+          },
+          "h24": {
+            "buys": 92,
+            "sells": 112
+          }
+        },
+        "volume": {
+          "h24": 68895.67,
+          "h6": 9554.89,
+          "h1": 706.23
+        },
+        "priceChange": {
+          "h1": 0.19,
+          "h6": 0.77,
+          "h24": 6.16
+        },
+        "liquidity": {
+          "base": 271627,
+          "quote": 753.7515,
+          "usd": 2574058.21
+        },
+        "fdv": 4194978642,
+        "marketCap": 2960882682,
+        "pairCreatedAt": 1600302037000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x8f0cb37cdff37e004e0088f563e5fe39e05ccc5b",
+        "pairAddress": "0x8F0CB37cdFF37E004E0088f563E5fe39E05CCC5B",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+          "name": "Wrapped BTC",
+          "symbol": "WBTC"
+        },
+        "priceNative": "0.00007765",
+        "priceUsd": "4.74",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 2
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 5
+          },
+          "h6": {
+            "buys": 12,
+            "sells": 7
+          },
+          "h24": {
+            "buys": 67,
+            "sells": 70
+          }
+        },
+        "volume": {
+          "h24": 32520.81,
+          "h6": 2323.52,
+          "h1": 708.53,
+          "m5": 395.22
+        },
+        "priceChange": {
+          "m5": -0.12,
+          "h1": -0.14,
+          "h6": 1.08,
+          "h24": 6.37
+        },
+        "liquidity": {
+          "base": 17572,
+          "quote": 3.3579,
+          "usd": 288591.25
+        },
+        "fdv": 4201476232,
+        "marketCap": 2965468784,
+        "pairCreatedAt": 1620382281000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0xd0fc8ba7e267f2bc56044a7715a489d851dc6d78",
+        "pairAddress": "0xD0fC8bA7E267f2bc56044A7715A489d851dC6D78",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "4.7240",
+        "priceUsd": "4.72",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 6,
+            "sells": 5
+          },
+          "h24": {
+            "buys": 49,
+            "sells": 52
+          }
+        },
+        "volume": {
+          "h24": 3123.1,
+          "h6": 188.56
+        },
+        "priceChange": {
+          "h6": 0.48,
+          "h24": 5.86
+        },
+        "liquidity": {
+          "base": 104407,
+          "quote": 10288,
+          "usd": 503519.08
+        },
+        "fdv": 4182472841,
+        "marketCap": 2952055888,
+        "pairCreatedAt": 1620273020000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x360b9726186c0f62cc719450685ce70280774dc8",
+        "pairAddress": "0x360b9726186C0F62cc719450685ce70280774Dc8",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002790",
+        "priceUsd": "4.70",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 3,
+            "sells": 1
+          }
+        },
+        "volume": {
+          "h24": 57.55
+        },
+        "priceChange": {
+          "h24": 4.67
+        },
+        "liquidity": {
+          "base": 604999,
+          "quote": 17.1127,
+          "usd": 2877152.04
+        },
+        "fdv": 4168145547,
+        "marketCap": 2941943456,
+        "pairCreatedAt": 1620245030000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x9f178e86e42ddf2379cb3d2acf9ed67a1ed2550a",
+        "pairAddress": "0x9f178e86E42DDF2379CB3D2AcF9Ed67A1eD2550a",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+          "name": "ChainLink Token",
+          "symbol": "LINK"
+        },
+        "priceNative": "0.5116",
+        "priceUsd": "4.72",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 7,
+            "sells": 8
+          },
+          "h24": {
+            "buys": 26,
+            "sells": 44
+          }
+        },
+        "volume": {
+          "h24": 6821.33,
+          "h6": 931.58
+        },
+        "priceChange": {
+          "h6": 0.24,
+          "h24": 6.05
+        },
+        "liquidity": {
+          "base": 8756.5218,
+          "quote": 3430.2365,
+          "usd": 73065.41
+        },
+        "fdv": 4183938332,
+        "marketCap": 2953090255,
+        "pairCreatedAt": 1620278229000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x0f5238e3bd9dfd37b6e4f12fbad883c175e5899ccce56ad0f90976a79b5b0b7f",
+        "pairAddress": "0x0f5238e3bd9dfd37b6e4f12fbad883c175e5899ccce56ad0f90976a79b5b0b7f",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x0000000000000000000000000000000000000000",
+          "name": "Ether",
+          "symbol": "ETH"
+        },
+        "priceNative": "0.002775",
+        "priceUsd": "4.74",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 11,
+            "sells": 13
+          },
+          "h24": {
+            "buys": 66,
+            "sells": 62
+          }
+        },
+        "volume": {
+          "h24": 19086.38,
+          "h6": 2848.64,
+          "h1": 226.32
+        },
+        "priceChange": {
+          "h1": 0.21,
+          "h6": 0.76,
+          "h24": 6.03
+        },
+        "liquidity": {
+          "base": 6173.0196,
+          "quote": 11.9649,
+          "usd": 49706.92
+        },
+        "fdv": 4198144577,
+        "marketCap": 2962809372,
+        "pairCreatedAt": 1773493319000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "shibaswap",
+        "url": "https://dexscreener.com/ethereum/0x9d406c4067a53f65de1a8a9273d55bfea5870a75",
+        "pairAddress": "0x9d406c4067A53f65DE1A8A9273D55bfEA5870a75",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002776",
+        "priceUsd": "4.74",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 4,
+            "sells": 5
+          },
+          "h24": {
+            "buys": 21,
+            "sells": 24
+          }
+        },
+        "volume": {
+          "h24": 1199.41,
+          "h6": 172.26,
+          "h1": 26.36
+        },
+        "priceChange": {
+          "h1": -0.14,
+          "h6": 1.04,
+          "h24": 6.32
+        },
+        "liquidity": {
+          "base": 5765.19,
+          "quote": 16.0058,
+          "usd": 54659.74
+        },
+        "fdv": 4197001755,
+        "marketCap": 2962310627,
+        "pairCreatedAt": 1625545329000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "aero",
+        "url": "https://dexscreener.com/ethereum/0x051e2d816c1de909209c105e0318f07c04dc2213",
+        "pairAddress": "0x051E2d816C1dE909209c105e0318f07C04Dc2213",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "name": "Tether USD",
+          "symbol": "USDT"
+        },
+        "priceNative": "4.7308",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 2,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 12,
+            "sells": 8
+          },
+          "h24": {
+            "buys": 77,
+            "sells": 68
+          }
+        },
+        "volume": {
+          "h24": 24760.07,
+          "h6": 3008.89,
+          "h1": 1249.23
+        },
+        "priceChange": {
+          "h1": 0.04,
+          "h6": 0.52,
+          "h24": 5.82
+        },
+        "liquidity": {
+          "base": 1633.1724,
+          "quote": 3521.4433,
+          "usd": 11247.81
+        },
+        "fdv": 4188503025,
+        "marketCap": 2956312088
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0xd6993e525fadb23971a20bbb057af9841eae076f",
+        "pairAddress": "0xD6993E525FAdB23971a20bBb057Af9841eAE076F",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+          "name": "Dai Stablecoin",
+          "symbol": "DAI"
+        },
+        "priceNative": "4.7151",
+        "priceUsd": "4.71",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 25,
+            "sells": 20
+          }
+        },
+        "volume": {
+          "h24": 4888.4
+        },
+        "priceChange": {
+          "h24": 4.97
+        },
+        "liquidity": {
+          "base": 6182.9114,
+          "quote": 17522,
+          "usd": 46676.25
+        },
+        "fdv": 4174573689,
+        "marketCap": 2946480541,
+        "pairCreatedAt": 1660801256000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0xa20defd792341526615afff100c79c27a635e8693d0cb13c8864a3e04180175a",
+        "pairAddress": "0xa20defd792341526615afff100c79c27a635e8693d0cb13c8864a3e04180175a",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "name": "Tether USD",
+          "symbol": "USDT"
+        },
+        "priceNative": "4.7361",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 2,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 7,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 34,
+            "sells": 28
+          }
+        },
+        "volume": {
+          "h24": 1343.95,
+          "h6": 92.07,
+          "h1": 3.92
+        },
+        "priceChange": {
+          "h1": 0.07,
+          "h6": 0.69,
+          "h24": 6.02
+        },
+        "liquidity": {
+          "base": 5692.2387,
+          "quote": 2937.2226,
+          "usd": 29896.38
+        },
+        "fdv": 4193566973,
+        "marketCap": 2959578763,
+        "pairCreatedAt": 1738725347000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "sushiswap",
+        "url": "https://dexscreener.com/ethereum/0xdafd66636e2561b0284edde37e42d192f2844d40",
+        "pairAddress": "0xDafd66636E2561b0284EDdE37e42d192F2844D40",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002782",
+        "priceUsd": "4.74",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 3,
+            "sells": 7
+          },
+          "h24": {
+            "buys": 16,
+            "sells": 22
+          }
+        },
+        "volume": {
+          "h24": 481.65,
+          "h6": 65.14,
+          "h1": 0.01
+        },
+        "priceChange": {
+          "h1": -0.1,
+          "h6": 1.1,
+          "h24": 6.44
+        },
+        "liquidity": {
+          "base": 2508.2298,
+          "quote": 6.9799,
+          "usd": 23810.52
+        },
+        "fdv": 4202297103,
+        "marketCap": 2966048168,
+        "pairCreatedAt": 1600308164000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0xcfc9c3b4098b280fc395195f0ebbc59c3e4db88e30e3ddec03eb9008585fc8fa",
+        "pairAddress": "0xcfc9c3b4098b280fc395195f0ebbc59c3e4db88e30e3ddec03eb9008585fc8fa",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+          "name": "ChainLink Token",
+          "symbol": "LINK"
+        },
+        "priceNative": "0.5116",
+        "priceUsd": "4.74",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 3,
+            "sells": 4
+          },
+          "h24": {
+            "buys": 10,
+            "sells": 21
+          }
+        },
+        "volume": {
+          "h24": 869.07,
+          "h6": 149.87
+        },
+        "priceChange": {
+          "h6": 0.98,
+          "h24": 5.71
+        },
+        "liquidity": {
+          "base": 2965.7309,
+          "quote": 919.2872,
+          "usd": 22593.48
+        },
+        "fdv": 4200732353,
+        "marketCap": 2964635676,
+        "pairCreatedAt": 1738712987000
+      },
+      {
+        "chainId": "pulsechain",
+        "dexId": "pulsex",
+        "url": "https://dexscreener.com/pulsechain/0xa9889269c6d42d91303539b6588637d42677e716",
+        "pairAddress": "0xA9889269c6D42D91303539B6588637d42677e716",
+        "labels": [
+          "v1"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xA1077a294dDE1B09bB078844df40758a5D0f9a27",
+          "name": "Wrapped Pulse",
+          "symbol": "WPLS"
+        },
+        "priceNative": "395.009067",
+        "priceUsd": "0.001786",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 3,
+            "sells": 14
+          },
+          "h24": {
+            "buys": 12,
+            "sells": 16
+          }
+        },
+        "volume": {
+          "h24": 36.09,
+          "h6": 28.92
+        },
+        "priceChange": {
+          "h6": 0.53,
+          "h24": 3.29
+        },
+        "liquidity": {
+          "base": 206930,
+          "quote": 81739385,
+          "usd": 739.49
+        },
+        "fdv": 1786717,
+        "marketCap": 1786717,
+        "pairCreatedAt": 1683944295000
+      },
+      {
+        "chainId": "pulsechain",
+        "dexId": "pulsex",
+        "url": "https://dexscreener.com/pulsechain/0x29205ea8e9b8222fb036bdd731ec103511573724",
+        "pairAddress": "0x29205EA8e9B8222fb036Bdd731ec103511573724",
+        "labels": [
+          "v2"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "3.7978",
+        "priceUsd": "0.001781",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 2,
+            "sells": 1
+          },
+          "h24": {
+            "buys": 2,
+            "sells": 4
+          }
+        },
+        "volume": {
+          "h24": 5.53,
+          "h6": 3.48
+        },
+        "priceChange": {
+          "h6": 1.11,
+          "h24": -3.34
+        },
+        "liquidity": {
+          "base": 250221,
+          "quote": 950316,
+          "usd": 891.32
+        },
+        "fdv": 1780975,
+        "marketCap": 1780975,
+        "pairCreatedAt": 1720778615000
+      },
+      {
+        "chainId": "pulsechain",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/pulsechain/0xd0fc8ba7e267f2bc56044a7715a489d851dc6d78",
+        "pairAddress": "0xD0fC8bA7E267f2bc56044A7715A489d851dC6D78",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "3.7884",
+        "priceUsd": "0.001776",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 1,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 1,
+            "sells": 10
+          }
+        },
+        "volume": {
+          "h24": 9.87,
+          "h6": 6.05
+        },
+        "priceChange": {
+          "h6": 0.87,
+          "h24": 0.14
+        },
+        "liquidity": {
+          "base": 224542,
+          "quote": 248111,
+          "usd": 515.28
+        },
+        "fdv": 1776521,
+        "marketCap": 1776521,
+        "pairCreatedAt": 1683956095000
+      },
+      {
+        "chainId": "pulsechain",
+        "dexId": "pulsex",
+        "url": "https://dexscreener.com/pulsechain/0xfe45d2b748ca95113e912be1d476b8372ab18d1f",
+        "pairAddress": "0xFE45D2B748ca95113E912BE1d476b8372aB18d1F",
+        "labels": [
+          "v2"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xA1077a294dDE1B09bB078844df40758a5D0f9a27",
+          "name": "Wrapped Pulse",
+          "symbol": "WPLS"
+        },
+        "priceNative": "395.1270",
+        "priceUsd": "0.001787",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 2,
+            "sells": 8
+          },
+          "h24": {
+            "buys": 10,
+            "sells": 10
+          }
+        },
+        "volume": {
+          "h24": 6.31,
+          "h6": 2.21
+        },
+        "priceChange": {
+          "h6": 0.53,
+          "h24": 4.48
+        },
+        "liquidity": {
+          "base": 88195,
+          "quote": 34848515,
+          "usd": 315.24
+        },
+        "fdv": 1787113,
+        "marketCap": 1787113,
+        "pairCreatedAt": 1685661715000
+      },
+      {
+        "chainId": "pulsechain",
+        "dexId": "pulsex",
+        "url": "https://dexscreener.com/pulsechain/0xa1ad2ff34391246adf61e09713d0d546f1b46ca0",
+        "pairAddress": "0xA1ad2ff34391246Adf61E09713d0D546F1b46ca0",
+        "labels": [
+          "v2"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x42D37fd40147E97C8fEdC60763577291De110c94",
+          "name": "FEDeX",
+          "symbol": "FEDeX"
+        },
+        "priceNative": "1.2584",
+        "priceUsd": "0.001794",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 0,
+            "sells": 1
+          }
+        },
+        "volume": {
+          "h24": 0.63
+        },
+        "priceChange": {},
+        "liquidity": {
+          "base": 104183,
+          "quote": 131114,
+          "usd": 373.83
+        },
+        "fdv": 1794012,
+        "marketCap": 1794012,
+        "pairCreatedAt": 1739064115000
+      },
+      {
+        "chainId": "pulsechain",
+        "dexId": "pulsex",
+        "url": "https://dexscreener.com/pulsechain/0x09169bc0e6bca9b4ddbbd0b709ac2e192fe2c187",
+        "pairAddress": "0x09169Bc0e6Bca9B4DDbBd0b709AC2E192fe2C187",
+        "labels": [
+          "v2"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x95B303987A60C71504D99Aa1b13B4DA07b0790ab",
+          "name": "PulseX",
+          "symbol": "PLSX"
+        },
+        "priceNative": "587.2712",
+        "priceUsd": "0.001770",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 1,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 6,
+            "sells": 2
+          }
+        },
+        "volume": {
+          "h24": 2.44,
+          "h6": 0.42
+        },
+        "priceChange": {
+          "h6": 1.48,
+          "h24": 0.73
+        },
+        "liquidity": {
+          "base": 25841,
+          "quote": 15175801,
+          "usd": 91.48
+        },
+        "fdv": 1770040,
+        "marketCap": 1770040,
+        "pairCreatedAt": 1685653615000
+      },
+      {
+        "chainId": "pulsechain",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/pulsechain/0x3470447f3cecffac709d3e783a307790b0208d60",
+        "pairAddress": "0x3470447f3CecfFAc709D3e783A307790b0208d60",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "name": "Tether USD",
+          "symbol": "USDT"
+        },
+        "priceNative": "3.8800",
+        "priceUsd": "0.001776",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h24": {
+            "buys": 0,
+            "sells": 1
+          }
+        },
+        "volume": {
+          "h24": 0.03,
+          "h6": 0.03
+        },
+        "priceChange": {},
+        "liquidity": {
+          "base": 65586,
+          "quote": 37236,
+          "usd": 133.54
+        },
+        "fdv": 1776205,
+        "marketCap": 1776205,
+        "pairCreatedAt": 1683983785000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0x9b2662dc8b80b0fe79310ad316b943cb5bb15e8b",
+        "pairAddress": "0x9b2662DC8b80B0fE79310AD316b943CB5Bb15e8b",
+        "labels": [
+          "v2"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+          "name": "ChainLink Token",
+          "symbol": "LINK"
+        },
+        "priceNative": "0.5114",
+        "priceUsd": "4.74",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 2,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 5,
+            "sells": 11
+          }
+        },
+        "volume": {
+          "h24": 133.28,
+          "h6": 28.8
+        },
+        "priceChange": {
+          "h6": 1.01,
+          "h24": 6.57
+        },
+        "liquidity": {
+          "base": 988.5519,
+          "quote": 505.5867,
+          "usd": 9373.52
+        },
+        "fdv": 4197480114,
+        "marketCap": 2962648260,
+        "pairCreatedAt": 1600395259000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/ethereum/0xebfb684dd2b01e698ca6c14f10e4f289934a54d6",
+        "pairAddress": "0xEBFb684dD2b01E698ca6c14F10e4f289934a54D6",
+        "labels": [
+          "v2"
+        ],
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "4.7339",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 4,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 17,
+            "sells": 13
+          }
+        },
+        "volume": {
+          "h24": 232.04,
+          "h6": 12.16
+        },
+        "priceChange": {
+          "h6": 0.75,
+          "h24": 6.76
+        },
+        "liquidity": {
+          "base": 689.3705,
+          "quote": 3263.4242,
+          "usd": 6526.84
+        },
+        "fdv": 4191176873,
+        "marketCap": 2958199333,
+        "pairCreatedAt": 1600303988000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "0xF14421F0BCf9401d8930872C2d44d8e67e40529a",
+        "url": "https://dexscreener.com/ethereum/0x0a15b638b313b8e3077e8e5d496e7be653a4d691",
+        "pairAddress": "0x0A15B638B313b8E3077E8e5d496e7BE653A4d691",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002782",
+        "priceUsd": "4.74",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 1,
+            "sells": 1
+          },
+          "h24": {
+            "buys": 6,
+            "sells": 6
+          }
+        },
+        "volume": {
+          "h24": 130.48,
+          "h6": 15.75
+        },
+        "priceChange": {
+          "h6": 1.11,
+          "h24": 6.71
+        },
+        "liquidity": {
+          "base": 851.5948,
+          "quote": 2.3693,
+          "usd": 8086.83
+        },
+        "fdv": 4203689022,
+        "marketCap": 2967030607,
+        "pairCreatedAt": 1601283932000
+      },
+      {
+        "chainId": "ethereum",
+        "dexId": "defiswap",
+        "url": "https://dexscreener.com/ethereum/0xd360131b77ead72f1f23fb185b4896fe01dc8cb5",
+        "pairAddress": "0xd360131B77EAD72F1f23fB185b4896fE01dC8cB5",
+        "baseToken": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "quoteToken": {
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.002780",
+        "priceUsd": "4.73",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 1,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 10,
+            "sells": 7
+          }
+        },
+        "volume": {
+          "h24": 77.43,
+          "h6": 11.33
+        },
+        "priceChange": {
+          "h6": 0.8,
+          "h24": 5.51
+        },
+        "liquidity": {
+          "base": 660.9532,
+          "quote": 1.838,
+          "usd": 6257.33
+        },
+        "fdv": 4190865491,
+        "marketCap": 2957979554,
+        "pairCreatedAt": 1600334104000
+      }
+    ]
+  }
+}

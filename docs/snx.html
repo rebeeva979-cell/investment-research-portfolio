@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNX — SIP-423 supply overhang and Safe custody | Marina Rebeeva</title>
+<meta name="description" content="Synthetix SNX research: SIP-423 mint of 236.46M SNX, Safe 3-of-5 custody verification, protocol revenue vs $10M hurdle.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="monogram">MR</span><span>Marina Rebeeva<small>on-chain research</small></span></a>
+  <div class="navlinks">
+    <a href="index.html#work"><span class="ru">Кейсы</span><span class="en">Work</span></a>
+    <a href="screen.html"><span class="ru">Скрининг</span><span class="en">Screen</span></a>
+    <a href="method.html"><span class="ru">Методика</span><span class="en">Method</span></a>
+    <a class="keep" href="cv.html">CV</a>
+    <a href="index.html#contact"><span class="ru">Контакты</span><span class="en">Contact</span></a>
+    <div class="lang"><button type="button" data-setlang="ru" aria-pressed="true">RU</button><button type="button" data-setlang="en" aria-pressed="false">EN</button></div>
+  </div>
+</div></nav>
+
+<header class="report-hero"><div class="wrap">
+  <p class="tiny dim" style="margin:0 0 18px"><a href="index.html#work">← <span class="ru">Все кейсы</span><span class="en">All work</span></a> &nbsp;/&nbsp; Case 02</p>
+  <div class="meta"><span class="ticker" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(110,231,200,.3);padding:3px 7px;border-radius:5px">SNX</span><span class="badge def">DEFENSIVE · 0%</span><span class="mono dim">Synthetix · as of 28.11.2026</span><span class="mono dim">5 min read</span></div>
+  <h1 class="ru">Lock — это не burn.</h1>
+  <h1 class="en">A lock is not a burn.</h1>
+  <p class="dek ru">SIP-423 выпустил 236.46M SNX (+68.6% к предложению) на мультисиг Safe 3-of-5. Исходящих переводов нет, но это обещание custody, а не on-chain вестинг — при выручке протокола $33k/год против порога $10M.</p>
+  <p class="dek en">SIP-423 minted 236.46M SNX (+68.6% to supply) into a 3-of-5 Safe multisig. No outflows as of 28 Nov 2026, but it is a custody promise rather than immutable vesting — while protocol revenue is $33k/yr against a $10M hurdle.</p>
+  <div class="kpi"><div><b>236.5M</b><span class="ru">SNX на Safe (RPC)</span><span class="en">SNX in Safe (RPC)</span></div><div><b>40.7%</b><span class="ru">от post-mint supply</span><span class="en">of post-mint supply</span></div><div><b>303×</b><span class="ru">разрыв до hurdle $10M</span><span class="en">gap to $10M hurdle</span></div><div class="warn"><b>DEFENSIVE</b><span class="ru">решение · 0%</span><span class="en">decision · 0%</span></div></div>
+</div></header>
+
+<main class="wrap" style="padding-top:38px"><div class="report-grid"><article class="report-body">
+  
+  <h2 class="ru">1. Вопрос: снимает ли SIP-423 риск навеса предложения?</h2><h2 class="en">1. The question: does SIP-423 remove the supply overhang?</h2><p class="ru">На Ethereum RPC баланс Safe <code>0x3265…cf6d</code> (версия 1.4.1, порог 3-of-5, без модулей и guard) на 28.11.2026 составляет ровно <strong>236,464,356.00 SNX</strong> из 581.40M totalSupply. Исходящих переводов не было с 06.07.2026.</p><p class="en">On Ethereum RPC, Safe <code>0x3265…cf6d</code> (v1.4.1, 3-of-5 threshold, no modules or guard) holds exactly <strong>236,464,356.00 SNX</strong> out of 581.40M totalSupply as of 28 Nov 2026, with zero outflows since 6 Jul 2026.</p><div class="callout amber"><p class="ru" style="margin:0"><b>Короткий ответ.</b> Нет: Safe без модулей и receipt-контракта — это политика владения, а не неизменяемый вестинг. При выручке $33k/год условие $10M практически недостижимо (разрыв 303×).</p><p class="en" style="margin:0"><b>Short answer.</b> No: a plain Safe without modules or a receipt contract is a custody policy, not trustless vesting. At $33k/yr revenue, the $10M hurdle is 303× away.</p></div><h2 class="ru">2. Срез данных</h2><h2 class="en">2. Data snapshot</h2><div class="table-wrap"><table><thead><tr><th><span class="ru">Метрика</span><span class="en">Metric</span></th><th class="num-r"><span class="ru">Значение</span><span class="en">Value</span></th><th><span class="ru">Как читать</span><span class="en">Interpretation</span></th></tr></thead><tbody><tr><td>RPC totalSupply()</td><td class="num-r">581,404,224 SNX</td><td><span class="ru">Ethereum mainnet</span><span class="en">Ethereum mainnet</span></td></tr><tr><td>Safe balance (RPC)</td><td class="num-r">236,464,356 SNX</td><td><span class="ru">40.67% выпуска, 0 оттоков</span><span class="en">40.67% of supply, 0 outflows</span></td></tr><tr><td>Protocol TVL</td><td class="num-r">$858k</td><td><span class="ru">−99% г/г (DefiLlama)</span><span class="en">−99% YoY (DefiLlama)</span></td></tr><tr><td>Protocol revenue, 1y</td><td class="num-r">$33k</td><td><span class="ru">Mcap/Rev ≈ 2,538×</span><span class="en">Mcap/Rev ≈ 2,538×</span></td></tr><tr><td>SIP-423 revenue hurdle</td><td class="num-r">$10.0M</td><td><span class="ru">разрыв 303× к текущему темпу</span><span class="en">303× above current run-rate</span></td></tr></tbody></table></div><h2 class="ru">3. Decision Card</h2><h2 class="en">3. Decision Card</h2><div class="table-wrap"><table><tbody><tr><th><span class="ru">Статус</span><span class="en">Status</span></th><td><span class="ru">defensive / 0% новых покупок</span><span class="en">defensive / 0% new buys</span></td></tr><tr><th><span class="ru">Уверенность</span><span class="en">Confidence</span></th><td><span class="ru">high в балансе Safe и разрыве выручки</span><span class="en">high on Safe balance and revenue gap</span></td></tr><tr><th><span class="ru">Главный риск</span><span class="en">Main risk</span></th><td><span class="ru">размытие 40.7% предложения при слабой ликвидности и отсутствии выручки</span><span class="en">40.7% supply overhang with weak liquidity and near-zero revenue</span></td></tr><tr><th><span class="ru">Триггер пересмотра</span><span class="en">Re-rating trigger</span></th><td><span class="ru">развёртывание неизменяемого receipt-контракта и рост выручки >$5M/год</span><span class="en">deployment of an immutable receipt contract and revenue >$5M/yr</span></td></tr><tr><th><span class="ru">Пересмотр</span><span class="en">Review</span></th><td><span class="ru">ежемесячно или при любом исходящем переводе из Safe</span><span class="en">monthly or on any Safe outflow</span></td></tr></tbody></table></div>
+  <h2 class="ru">4. Источники и ограничения</h2><h2 class="en">4. Sources and limits</h2>
+  <p class="ru">Конфигурация Safe проверялась на 23–28.11.2026 и может быть изменена подписантами 3-of-5. Отсутствие текущих оттоков не доказывает невозможность перевода в будущем.</p>
+  <p class="en">Safe configuration was verified on 23–28 Nov 2026 and can be changed by 3-of-5 signers. Absence of current outflows does not prove immutability.</p>
+  <ul><li><a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/02_SNX/SNX_VERIFICATION_REPORT_2026-11-28.md" target="_blank" rel="noopener">SNX verification report (28.11)</a></li><li><a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/02_SNX/SNX_CLAIMS_LEDGER.csv" target="_blank" rel="noopener">SNX claims ledger</a></li><li><a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/02_SNX/SNX_SAFE_VERIFICATION_2026-11-23.json" target="_blank" rel="noopener">SNX Safe JSON</a></li><li><a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/docs/assets/SNX_SIP423_Report.pdf" target="_blank" rel="noopener">SNX full report PDF</a></li></ul>
+  <div class="callout"><p class="ru" style="margin:0">Это исследовательский кейс на дату среза, а не индивидуальная инвестиционная рекомендация. Размер позиции указан как доля риск-бюджета в рамках единого стандарта Decision Card.</p><p class="en" style="margin:0">This is point-in-time research, not individual investment advice. Position size is expressed as a share of a risk budget under the common Decision Card standard.</p></div>
+</article></div></main>
+<footer class="footer"><div class="wrap"><span>© Marina Rebeeva · independent research</span><span class="mono">SNX · 28.11.2026</span></div></footer>
+<script src="assets/app.js"></script>
+</body></html>

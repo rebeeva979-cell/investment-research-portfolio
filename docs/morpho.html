@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MORPHO — strong protocol, no token cash flow | Marina Rebeeva</title>
+<meta name="description" content="Morpho research: multi-chain supply reconciliation, fees vs protocol revenue, fee switch status and decision card.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="monogram">MR</span><span>Marina Rebeeva<small>on-chain research</small></span></a>
+  <div class="navlinks">
+    <a href="index.html#work"><span class="ru">Кейсы</span><span class="en">Work</span></a>
+    <a href="screen.html"><span class="ru">Скрининг</span><span class="en">Screen</span></a>
+    <a href="method.html"><span class="ru">Методика</span><span class="en">Method</span></a>
+    <a class="keep" href="cv.html">CV</a>
+    <a href="index.html#contact"><span class="ru">Контакты</span><span class="en">Contact</span></a>
+    <div class="lang"><button type="button" data-setlang="ru" aria-pressed="true">RU</button><button type="button" data-setlang="en" aria-pressed="false">EN</button></div>
+  </div>
+</div></nav>
+
+<header class="report-hero"><div class="wrap">
+  <p class="tiny dim" style="margin:0 0 18px"><a href="index.html#work">← <span class="ru">Все кейсы</span><span class="en">All work</span></a> &nbsp;/&nbsp; Case 07</p>
+  <div class="meta"><span class="ticker" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(110,231,200,.3);padding:3px 7px;border-radius:5px">MORPHO</span><span class="badge wait">WAIT · 0%</span><span class="mono dim">Morpho · as of 30.11.2026</span><span class="mono dim">5 min read</span></div>
+  <h1 class="ru">Сильный кредитный протокол, токену пока не достаётся ничего.</h1>
+  <h1 class="en">A strong lending protocol whose token still gets nothing.</h1>
+  <p class="dek ru">TVL $9.59B и $219M комиссий в год — но выручка протокола и держателя равна нулю: fee switch выключен. Конфликт предложения между Ethereum и Base сведён.</p>
+  <p class="dek en">$9.59B TVL and $219M of annual fees — but protocol and holder revenue are zero: the fee switch is off. The Ethereum vs Base supply conflict is reconciled.</p>
+  <div class="kpi"><div><b>$9.59B</b><span class="ru">TVL</span><span class="en">TVL</span></div><div><b>$219M</b><span class="ru">комиссии за год</span><span class="en">fees, 1y</span></div><div><b>$0</b><span class="ru">держателям за 90д</span><span class="en">to holders, 90d</span></div><div class="warn"><b>WAIT</b><span class="ru">решение · 0%</span><span class="en">decision · 0%</span></div></div>
+</div></header>
+
+<main class="wrap" style="padding-top:38px"><div class="report-grid"><article class="report-body">
+  
+  <h2 class="ru">1. Вопрос: что получает держатель MORPHO?</h2><h2 class="en">1. The question: what does the MORPHO holder receive?</h2><p class="ru">Комиссии заёмщиков уходят кредиторам и кураторам. Архитектура позволяет DAO включить долю протокола до 25% процентов, но голосования нет.</p><p class="en">Borrower fees go to lenders and curators. The architecture lets the DAO switch on a protocol share of up to 25% of interest, but no vote has passed.</p><div class="callout amber"><p class="ru" style="margin:0"><b>Короткий ответ.</b> Пока ничего: $0 выручки протокола за 30, 90 и 365 дней. Это governance-опцион с разлоками, а не поток.</p><p class="en" style="margin:0"><b>Short answer.</b> Nothing yet: $0 protocol revenue over 30, 90 and 365 days. It is a governance option with unlocks, not a cash flow.</p></div><h2 class="ru">2. Сверка предложения</h2><h2 class="en">2. Supply reconciliation</h2><div class="table-wrap"><table><thead><tr><th><span class="ru">Метрика</span><span class="en">Metric</span></th><th class="num-r"><span class="ru">Значение</span><span class="en">Value</span></th><th><span class="ru">Как читать</span><span class="en">Interpretation</span></th></tr></thead><tbody><tr><td>Ethereum RPC totalSupply()</td><td class="num-r">999,999,999.80</td><td><span class="ru">канонический токен</span><span class="en">canonical token</span></td></tr><tr><td>Base RPC totalSupply()</td><td class="num-r">26,092,570.64</td><td><span class="ru">часть, переведённая мостом</span><span class="en">bridged subset</span></td></tr><tr><td>Circulating (CoinGecko)</td><td class="num-r">≈706M</td><td><span class="ru">совпадает с Ethereum 1.0B total</span><span class="en">consistent with 1.0B on Ethereum</span></td></tr><tr><td>Mcap / FDV</td><td class="num-r">$1,093M / $1,547M</td><td><span class="ru">F/M 1.42 — впереди разлоки</span><span class="en">F/M 1.42 — unlocks ahead</span></td></tr></tbody></table></div><p class="ru">Флаг <code>SUPPLY_SCOPE_CONFLICT</code> в v0-дашборде возник из-за сравнения подмножества на Base с полным выпуском. Знаменатель оценки корректен.</p><p class="en">The <code>SUPPLY_SCOPE_CONFLICT</code> flag in the v0 dashboard came from comparing the Base subset with total issuance. The valuation denominator is correct.</p><h2 class="ru">3. Decision Card</h2><h2 class="en">3. Decision Card</h2><div class="table-wrap"><table><tbody><tr><th><span class="ru">Статус</span><span class="en">Status</span></th><td>wait</td></tr><tr><th><span class="ru">Уверенность</span><span class="en">Confidence</span></th><td><span class="ru">high в росте протокола; low в сроках fee switch</span><span class="en">high on protocol growth; low on fee-switch timing</span></td></tr><tr><th><span class="ru">Оценка</span><span class="en">Valuation</span></th><td><span class="ru">∞ сейчас; ~74× FDV даже при доле 10% комиссий</span><span class="en">∞ today; ~74× FDV even at a 10% fee share</span></td></tr><tr><th><span class="ru">Максимальная доля</span><span class="en">Maximum weight</span></th><td><span class="ru">0% до включения fee switch</span><span class="en">0% until the fee switch is on</span></td></tr><tr><th><span class="ru">Главный риск</span><span class="en">Main risk</span></th><td><span class="ru">governance-токен без потока под давлением разлоков</span><span class="en">governance token without cash flow under unlock pressure</span></td></tr><tr><th><span class="ru">Триггер пересмотра</span><span class="en">Re-rating trigger</span></th><td><span class="ru">принятое предложение о fee switch и FDV &lt;$800M</span><span class="en">an approved fee-switch proposal and FDV &lt;$800M</span></td></tr><tr><th><span class="ru">Пересмотр</span><span class="en">Review</span></th><td>30.12.2026</td></tr></tbody></table></div>
+  <h2 class="ru">4. Источники и ограничения</h2><h2 class="en">4. Sources and limits</h2>
+  <p class="ru">Холдеры на Base не собраны (Blockscout 403). Точный график вестинга требует документации Morpho: DefiLlama /emission закрыт платным API.</p>
+  <p class="en">Base holders were not collected (Blockscout 403). The exact vesting schedule needs Morpho documentation: DefiLlama /emission is behind a paid API.</p>
+  <ul><li><a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/08_MORPHO/MORPHO_DECISION_CARD_2026-11-28.md" target="_blank" rel="noopener">MORPHO Decision Card</a></li><li><a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/08_MORPHO/MORPHO_CLAIMS_LEDGER.csv" target="_blank" rel="noopener">MORPHO claims ledger</a></li><li><a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/08_MORPHO/MORPHO_VERIFICATION_NOTE_2026-11-27.md" target="_blank" rel="noopener">MORPHO verification note</a></li></ul>
+  <div class="callout"><p class="ru" style="margin:0">Это исследовательский кейс на дату среза, а не индивидуальная инвестиционная рекомендация. Размер позиции указан как доля риск-бюджета в рамках единого стандарта Decision Card.</p><p class="en" style="margin:0">This is point-in-time research, not individual investment advice. Position size is expressed as a share of a risk budget under the common Decision Card standard.</p></div>
+</article></div></main>
+<footer class="footer"><div class="wrap"><span>© Marina Rebeeva · independent research</span><span class="mono">MORPHO · 30.11.2026</span></div></footer>
+<script src="assets/app.js"></script>
+</body></html>

@@ -1,0 +1,59 @@
+{
+ "asset": "SKY",
+ "as_of": "2026-11-30T05:31:27.191004+00:00",
+ "contract_ethereum": "0x56072C95FAA701256059aa122697B133aDEd9279",
+ "rpc_total_supply": 23444661704.60597,
+ "top_holders_share_pct": {
+  "Chief": 40.25,
+  "LockstakeEngine": 33.73,
+  "MkrSky": 8.63,
+  "largest_external": 1.62
+ },
+ "sky_official_api": {
+  "url": "https://info-sky.blockanalitica.com/api/v1/overall/",
+  "ecosystem_tvl_usd": 10421576911.53,
+  "ssr_apy": 0.038,
+  "sky_staking_apy": 0.04891523
+ },
+ "market_and_flows": {
+  "price": 0.04781769,
+  "mcap": 1112759217,
+  "fdv": 1121069596,
+  "circ": 23270868722.59622,
+  "tot": 23462665147.3,
+  "vol24": 17026284,
+  "chg30d": -29.1091,
+  "chg1y": -14.1328,
+  "dailyFees": {
+   "slug": "sky",
+   "sum_30d": 26233747,
+   "sum_90d": 81804469,
+   "total1y": 379781838,
+   "nz90": 90,
+   "last_nz": "2026-11-30"
+  },
+  "dailyRevenue": {
+   "slug": "sky",
+   "sum_30d": 13707030,
+   "sum_90d": 40516243,
+   "total1y": 185558849,
+   "nz90": 89,
+   "last_nz": "2026-11-29"
+  },
+  "dailyHoldersRevenue": {
+   "slug": "sky",
+   "sum_30d": 10841034,
+   "sum_90d": 21617940,
+   "total1y": 58146796,
+   "nz90": 89,
+   "last_nz": "2026-11-29"
+  },
+  "tvl": 3196936237.298949
+ },
+ "sources": [
+  "CoinGecko /coins/markets",
+  "DefiLlama /summary/fees/sky",
+  "Ethereum RPC totalSupply()",
+  "Blockscout token holders"
+ ]
+}

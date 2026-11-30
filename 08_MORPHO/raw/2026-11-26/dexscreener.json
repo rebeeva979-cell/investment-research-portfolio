@@ -1,0 +1,1465 @@
+{
+  "source_url": "https://api.dexscreener.com/latest/dex/tokens/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842",
+  "fetched_at": "2026-11-26T13:39:13.702504+00:00",
+  "payload": {
+    "schemaVersion": "1.0.0",
+    "pairs": [
+      {
+        "chainId": "base",
+        "dexId": "aerodrome",
+        "url": "https://dexscreener.com/base/0xb5f0b4ae66c14f7efaa9aa1468e8fc536a3e288c",
+        "pairAddress": "0xB5F0b4aE66C14F7EFaA9aA1468E8FC536A3E288c",
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009582",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 41
+          },
+          "h6": {
+            "buys": 193,
+            "sells": 43
+          },
+          "h24": {
+            "buys": 634,
+            "sells": 139
+          }
+        },
+        "volume": {
+          "h24": 167066.36,
+          "h6": 43082.4,
+          "h1": 8294.24
+        },
+        "priceChange": {
+          "h1": 0.04,
+          "h6": 2.48,
+          "h24": 7.89
+        },
+        "liquidity": {
+          "base": 150356,
+          "quote": 90.2991,
+          "usd": 399738.8
+        },
+        "fdv": 42643801,
+        "marketCap": 1154252228,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0x2f42df4af5312b492e9d7f7b2110d9c7bf2d9e4f",
+        "pairAddress": "0x2F42Df4aF5312B492E9d7F7b2110D9c7bf2D9e4F",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009582",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 1,
+            "sells": 67
+          },
+          "h6": {
+            "buys": 129,
+            "sells": 70
+          },
+          "h24": {
+            "buys": 620,
+            "sells": 211
+          }
+        },
+        "volume": {
+          "h24": 298207.75,
+          "h6": 82302,
+          "h1": 15930.6
+        },
+        "priceChange": {
+          "h1": -0.13,
+          "h6": 2.07,
+          "h24": 7.67
+        },
+        "liquidity": {
+          "base": 280069,
+          "quote": 178.4234,
+          "usd": 760707.47
+        },
+        "fdv": 42570362,
+        "marketCap": 1152264414,
+        "pairCreatedAt": 1731367701000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "aero",
+        "url": "https://dexscreener.com/base/0x3626a7c07cf4a7edef2ec5d5d4b25bc8ab2c03f2",
+        "pairAddress": "0x3626a7c07CF4a7EdEF2eC5d5d4B25bc8ab2C03F2",
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009582",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 3,
+            "sells": 34
+          },
+          "h6": {
+            "buys": 81,
+            "sells": 73
+          },
+          "h24": {
+            "buys": 366,
+            "sells": 235
+          }
+        },
+        "volume": {
+          "h24": 382967.95,
+          "h6": 105604.79,
+          "h1": 40782
+        },
+        "priceChange": {
+          "h1": -0.03,
+          "h6": 2.17,
+          "h24": 7.93
+        },
+        "liquidity": {
+          "base": 263222,
+          "quote": 218.1683,
+          "usd": 802026.94
+        },
+        "fdv": 42629974,
+        "marketCap": 1153877952,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0x2043b296ffc6b2d3bf4a3f3167d2afb3b0fbdbee",
+        "pairAddress": "0x2043B296fFC6b2d3bf4A3F3167d2Afb3B0FBdbEE",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "1.6295",
+        "priceUsd": "1.62",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 65,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 199,
+            "sells": 35
+          }
+        },
+        "volume": {
+          "h24": 15581.86,
+          "h6": 3609.33,
+          "h1": 0.01
+        },
+        "priceChange": {
+          "h6": 1.89,
+          "h24": 6.94
+        },
+        "liquidity": {
+          "base": 167994,
+          "quote": 33356,
+          "usd": 307120.29
+        },
+        "fdv": 42520377,
+        "marketCap": 1150911476,
+        "pairCreatedAt": 1732166857000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0xda64775242297b31ec4d81472b94ee1069814cd05d748e1d24095813e93603cf",
+        "pairAddress": "0xda64775242297b31ec4d81472b94ee1069814cd05d748e1d24095813e93603cf",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "1.6337",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 3,
+            "sells": 6
+          },
+          "h6": {
+            "buys": 87,
+            "sells": 13
+          },
+          "h24": {
+            "buys": 419,
+            "sells": 150
+          }
+        },
+        "volume": {
+          "h24": 5006.89,
+          "h6": 725.54,
+          "h1": 96.01
+        },
+        "priceChange": {
+          "h1": -0.13,
+          "h6": 2.06,
+          "h24": 7.6
+        },
+        "liquidity": {
+          "base": 6051.4351,
+          "quote": 3944.4764,
+          "usd": 13830.96
+        },
+        "fdv": 42628555,
+        "marketCap": 1153839555,
+        "pairCreatedAt": 1791323379000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0x3444bf60b93bd30f701601356ac136ad6a9b7a79",
+        "pairAddress": "0x3444bF60B93BD30f701601356Ac136aD6a9b7A79",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009548",
+        "priceUsd": "1.62",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 1,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 34,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 67,
+            "sells": 10
+          }
+        },
+        "volume": {
+          "h24": 995.94,
+          "h6": 413.88,
+          "h1": 4.97
+        },
+        "priceChange": {
+          "h1": 0.3,
+          "h6": 2.42,
+          "h24": 6.93
+        },
+        "liquidity": {
+          "base": 5079.7895,
+          "quote": 5.4374,
+          "usd": 17524.06
+        },
+        "fdv": 42437483,
+        "marketCap": 1148667742,
+        "pairCreatedAt": 1732170561000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0x9eaaabe267a8b3c1ba081a2866fa9ea22f84680d",
+        "pairAddress": "0x9EaaaBE267A8B3c1bA081A2866Fa9Ea22F84680d",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009592",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 2,
+            "sells": 3
+          },
+          "h1": {
+            "buys": 17,
+            "sells": 22
+          },
+          "h6": {
+            "buys": 165,
+            "sells": 239
+          },
+          "h24": {
+            "buys": 660,
+            "sells": 833
+          }
+        },
+        "volume": {
+          "h24": 3765.41,
+          "h6": 918.79,
+          "h1": 79.99,
+          "m5": 7.3
+        },
+        "priceChange": {
+          "m5": 0.05,
+          "h1": -0.12,
+          "h6": 2.15,
+          "h24": 7.63
+        },
+        "liquidity": {
+          "base": 250.5892,
+          "quote": 0.6317,
+          "usd": 1485.78
+        },
+        "fdv": 42642611,
+        "marketCap": 1154219999,
+        "pairCreatedAt": 1752810879000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "aero",
+        "url": "https://dexscreener.com/base/0x17e81a9f161109ac3c304c6283df17deba02f896",
+        "pairAddress": "0x17e81a9f161109aC3c304C6283dF17DEbA02F896",
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "1.6253",
+        "priceUsd": "1.62",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 11,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 41,
+            "sells": 4
+          }
+        },
+        "volume": {
+          "h24": 153.25,
+          "h6": 69.32
+        },
+        "priceChange": {
+          "h6": 1.7,
+          "h24": 6.55
+        },
+        "liquidity": {
+          "base": 4659.7193,
+          "quote": 88.977,
+          "usd": 7662.47
+        },
+        "fdv": 42408554,
+        "marketCap": 1147884725,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "quickswap",
+        "url": "https://dexscreener.com/base/0xf76b2ba2dac24244b9cd3c05da75cfd834f08259",
+        "pairAddress": "0xf76b2BA2dac24244B9cd3C05Da75cFd834f08259",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009563",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 2
+          },
+          "h6": {
+            "buys": 14,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 33,
+            "sells": 6
+          }
+        },
+        "volume": {
+          "h24": 82.14,
+          "h6": 31.4,
+          "h1": 4.15
+        },
+        "priceChange": {
+          "h1": -0.42,
+          "h6": 1.92,
+          "h24": 7.78
+        },
+        "liquidity": {
+          "base": 516.9625,
+          "quote": 1.1211,
+          "usd": 2756.83
+        },
+        "fdv": 45506580,
+        "marketCap": 1152641046,
+        "pairCreatedAt": 1755174053000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "aerodrome",
+        "url": "https://dexscreener.com/base/0xd433b339c5c801228e1343c678dc26213a7b8aac",
+        "pairAddress": "0xd433B339c5C801228E1343C678Dc26213A7B8Aac",
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
+          "name": "Aerodrome",
+          "symbol": "AERO"
+        },
+        "priceNative": "4.07261",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 1,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 1,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 8,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 29,
+            "sells": 14
+          }
+        },
+        "volume": {
+          "h24": 61.14,
+          "h6": 13.18,
+          "h1": 1.5,
+          "m5": 1.5
+        },
+        "priceChange": {
+          "m5": -0.19,
+          "h1": -0.19,
+          "h6": 2.19,
+          "h24": 8.16
+        },
+        "liquidity": {
+          "base": 827.1489,
+          "quote": 3368.6561,
+          "usd": 2699.04
+        },
+        "fdv": 42570888,
+        "marketCap": 1152278648,
+        "pairCreatedAt": 1732962831000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "equalizer",
+        "url": "https://dexscreener.com/base/0x7a50044b4d479891a0ca2eb3794fdf9dd3e15fff",
+        "pairAddress": "0x7A50044B4d479891a0ca2eB3794Fdf9Dd3e15ffF",
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009554",
+        "priceUsd": "1.62",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 10,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 19,
+            "sells": 6
+          }
+        },
+        "volume": {
+          "h24": 112.96,
+          "h6": 49.16
+        },
+        "priceChange": {
+          "h6": 2.39,
+          "h24": 6.68
+        },
+        "liquidity": {
+          "base": 303.8941,
+          "quote": 1.2941,
+          "usd": 2691.44
+        },
+        "fdv": 42346805,
+        "marketCap": 1146213340,
+        "pairCreatedAt": 1731946833000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "aerodrome",
+        "url": "https://dexscreener.com/base/0x120e68764b6efdbc7fb537e81b11851805a190c6",
+        "pairAddress": "0x120E68764b6eFdBC7fb537e81B11851805a190C6",
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "1.6323",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 1,
+            "sells": 3
+          },
+          "h6": {
+            "buys": 21,
+            "sells": 10
+          },
+          "h24": {
+            "buys": 76,
+            "sells": 70
+          }
+        },
+        "volume": {
+          "h24": 100.37,
+          "h6": 13.44,
+          "h1": 2
+        },
+        "priceChange": {
+          "h1": -0.3,
+          "h6": 2.13,
+          "h24": 7.75
+        },
+        "liquidity": {
+          "base": 185.04007,
+          "quote": 134.5663,
+          "usd": 436.62
+        },
+        "fdv": 42593228,
+        "marketCap": 1152883351,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0x0b5801d76420450270ae80476bb57091a23969ef4c05f4f9441547d09e96c83b",
+        "pairAddress": "0x0b5801d76420450270ae80476bb57091a23969ef4c05f4f9441547d09e96c83b",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "1.6235",
+        "priceUsd": "1.62",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 8,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 27,
+            "sells": 8
+          }
+        },
+        "volume": {
+          "h24": 47.59,
+          "h6": 10.06
+        },
+        "priceChange": {
+          "h6": 1.81,
+          "h24": 6.06
+        },
+        "liquidity": {
+          "base": 652.8692,
+          "quote": 153.2999,
+          "usd": 1213.27
+        },
+        "fdv": 42362906,
+        "marketCap": 1146649146,
+        "pairCreatedAt": 1740770387000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "aerodrome",
+        "url": "https://dexscreener.com/base/0x274e24a53aa2aaf704c1ea0013be91fdef533f50",
+        "pairAddress": "0x274e24a53Aa2aAF704C1EA0013bE91fDeF533F50",
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009588",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 3
+          },
+          "h6": {
+            "buys": 12,
+            "sells": 3
+          },
+          "h24": {
+            "buys": 33,
+            "sells": 6
+          }
+        },
+        "volume": {
+          "h24": 219.35,
+          "h6": 76.47,
+          "h1": 10.44
+        },
+        "priceChange": {
+          "h1": 0.14,
+          "h6": 2.43,
+          "h24": 8.24
+        },
+        "liquidity": {
+          "base": 254.2683,
+          "quote": 0.2406,
+          "usd": 825.96
+        },
+        "fdv": 42659038,
+        "marketCap": 1154664650,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0xc1c26771c32ebbd6985d4f35798454efd3641edab9e8f47e9847dfb050ec7b12",
+        "pairAddress": "0xc1c26771c32ebbd6985d4f35798454efd3641edab9e8f47e9847dfb050ec7b12",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x0000000000000000000000000000000000000000",
+          "name": "Ether",
+          "symbol": "ETH"
+        },
+        "priceNative": "0.0009510",
+        "priceUsd": "1.61",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 5,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 8,
+            "sells": 4
+          }
+        },
+        "volume": {
+          "h24": 8.27,
+          "h6": 4.31
+        },
+        "priceChange": {
+          "h6": 1.61,
+          "h24": 5.41
+        },
+        "liquidity": {
+          "base": 80.2876,
+          "quote": 0.1707,
+          "usd": 420.1
+        },
+        "fdv": 42196447,
+        "marketCap": 1142143564,
+        "pairCreatedAt": 1738254141000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0x59c0084451ad7761804a8d34153f79267d890f12c3f0ab1376ae55d416b5a73f",
+        "pairAddress": "0x59c0084451ad7761804a8d34153f79267d890f12c3f0ab1376ae55d416b5a73f",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x6985884C4392D348587B19cb9eAAf157F13271cd",
+          "name": "LayerZero",
+          "symbol": "ZRO"
+        },
+        "priceNative": "1.4800",
+        "priceUsd": "1.63",
+        "txns": {
+          "m5": {
+            "buys": 1,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 1,
+            "sells": 2
+          },
+          "h6": {
+            "buys": 4,
+            "sells": 6
+          },
+          "h24": {
+            "buys": 14,
+            "sells": 22
+          }
+        },
+        "volume": {
+          "h24": 19.32,
+          "h6": 4.55,
+          "h1": 1.57,
+          "m5": 0.5
+        },
+        "priceChange": {
+          "m5": 0.78,
+          "h1": -0.26,
+          "h6": 3.11,
+          "h24": -16.47
+        },
+        "liquidity": {
+          "base": 17.7516,
+          "quote": 41.9567,
+          "usd": 75.33
+        },
+        "fdv": 42641468,
+        "marketCap": 1154189074,
+        "pairCreatedAt": 1791589707000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0x7c8aab70194c66fa0cca71dd70a6590421bc2031ba3ceedb14c034b23e53f9ba",
+        "pairAddress": "0x7c8aab70194c66fa0cca71dd70a6590421bc2031ba3ceedb14c034b23e53f9ba",
+        "labels": [
+          "v4"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "1.6049",
+        "priceUsd": "1.60",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 2,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 6,
+            "sells": 2
+          }
+        },
+        "volume": {
+          "h24": 3.89,
+          "h6": 1.07
+        },
+        "priceChange": {
+          "h6": 1.61,
+          "h24": 3.79
+        },
+        "liquidity": {
+          "base": 72.3479,
+          "quote": 57.7504,
+          "usd": 173.86
+        },
+        "fdv": 41877503,
+        "marketCap": 1133510593,
+        "pairCreatedAt": 1741111847000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "hydrex",
+        "url": "https://dexscreener.com/base/0x77001b2d57cb4f2b05e9fbab31c593794a289760",
+        "pairAddress": "0x77001B2d57cb4F2b05E9FBAB31c593794A289760",
+        "labels": [
+          "CLAMM"
+        ],
+        "baseToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "quoteToken": {
+          "address": "0x4200000000000000000000000000000000000006",
+          "name": "Wrapped Ether",
+          "symbol": "WETH"
+        },
+        "priceNative": "0.0009507",
+        "priceUsd": "1.60",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 1,
+            "sells": 0
+          },
+          "h24": {
+            "buys": 2,
+            "sells": 1
+          }
+        },
+        "volume": {
+          "h24": 1.33,
+          "h6": 0.5
+        },
+        "priceChange": {
+          "h6": 1.59,
+          "h24": 3.66
+        },
+        "liquidity": {
+          "base": 2.6254,
+          "quote": 0.006535,
+          "usd": 15.27
+        },
+        "fdv": 39426087,
+        "marketCap": 1135419689,
+        "pairCreatedAt": 1763482597000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/dSgTsXssY5yKvOyQ?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/PE77kwR8rzCfVAfl?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://morpho.org/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/morpho",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "uniswap",
+        "url": "https://dexscreener.com/base/0xe1f9e291c9d7f0d871e0f093087dbce8c30c6c1a",
+        "pairAddress": "0xe1F9e291c9D7F0d871e0F093087DbCe8c30c6C1A",
+        "labels": [
+          "v3"
+        ],
+        "baseToken": {
+          "address": "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
+          "name": "Aerodrome",
+          "symbol": "AERO"
+        },
+        "quoteToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "priceNative": "0.2475",
+        "priceUsd": "0.4045",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 6
+          },
+          "h24": {
+            "buys": 5,
+            "sells": 15
+          }
+        },
+        "volume": {
+          "h24": 14.36,
+          "h6": 3.25,
+          "h1": 0.5,
+          "m5": 0.5
+        },
+        "priceChange": {
+          "m5": 0.59,
+          "h1": 0.59,
+          "h6": 0.99,
+          "h24": 3.71
+        },
+        "liquidity": {
+          "base": 1140.09508,
+          "quote": 282.8556,
+          "usd": 923.32
+        },
+        "fdv": 812582010,
+        "marketCap": 91503081,
+        "pairCreatedAt": 1786942387000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/f950c4e0a9ded4f6b5c811cf33570a65c6f7ea8630d937cd69065269e9dc3a03?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/c16c2e02ffddde41226e2f5aeea4ac76f3e0a6234c362fef88572f5169772504?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0x940181a94a35a4569e4529a3cdfb74e38fd98631?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://aerodrome.finance/docs",
+              "label": "Website"
+            },
+            {
+              "url": "https://aerodrome.finance/docs",
+              "label": "Docs"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/aerodromefi",
+              "type": "twitter"
+            },
+            {
+              "url": "https://discord.gg/aerodrome",
+              "type": "discord"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "base",
+        "dexId": "aerodrome",
+        "url": "https://dexscreener.com/base/0xbffa750df75cec7014a84a2b7e7156b43db8af35",
+        "pairAddress": "0xBfFA750dF75cEC7014a84a2b7e7156b43DB8Af35",
+        "baseToken": {
+          "address": "0x8eA57c4D7a6A88C90bcF038d37939FAE61305A88",
+          "name": "EVRGROW",
+          "symbol": "EVRGROW"
+        },
+        "quoteToken": {
+          "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+          "name": "Morpho Token",
+          "symbol": "MORPHO"
+        },
+        "priceNative": "0.00002393",
+        "priceUsd": "0.00003891",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 5
+          },
+          "h24": {
+            "buys": 2,
+            "sells": 12
+          }
+        },
+        "volume": {
+          "h24": 11.07,
+          "h6": 3.13
+        },
+        "priceChange": {
+          "h6": 0.06,
+          "h24": 4.28
+        },
+        "liquidity": {
+          "base": 11656451,
+          "quote": 278.9461,
+          "usd": 907.21
+        },
+        "fdv": 17941,
+        "marketCap": 17941,
+        "pairCreatedAt": 1784567027000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/63587b6aedb640d2b9d349ea3ac4fb51a6bcda0e795804967b89e286730fd407?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/909b00120a27f850042f2a9d65a5f52c6a20dbbe70d3078f6e6ed98f7ff5f16f?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/base/0x8ea57c4d7a6a88c90bcf038d37939fae61305a88?timestamp=1795700100000",
+          "websites": [
+            {
+              "url": "https://www.evrgrow.net",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/evrgrow",
+              "type": "twitter"
+            },
+            {
+              "url": "https://t.me/evrgrow",
+              "type": "telegram"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
