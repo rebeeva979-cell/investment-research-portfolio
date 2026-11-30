@@ -455,7 +455,7 @@ def build_html() -> None:
         </tr></thead>
         <tbody>
           <tr><td>01</td><td><b>DEX Investment Landscape</b></td><td>Uniswap, Hyperliquid, Jupiter, Aerodrome, Raydium, CoW Protocol</td><td><span class="badge live">PUBLISHED</span></td></tr>
-          <tr><td>02</td><td><b>Stablecoins &amp; Payments</b></td><td>Circle, Tether, Bridge, BVNK, M0</td><td><span class="badge wait">PLANNED</span></td></tr>
+          <tr><td>02</td><td><a href="stablecoins.html"><b>Stablecoins &amp; Payments</b></a></td><td>Circle, Tether, Bridge, BVNK, M0 + Brazil/Pix</td><td><span class="badge live">PUBLISHED</span></td></tr>
           <tr><td>03</td><td><b>Tokenization &amp; RWA</b></td><td>Ondo, Centrifuge, Securitize, Maple</td><td><span class="badge wait">PLANNED</span></td></tr>
           <tr><td>04</td><td><b>Crypto Lending</b></td><td>Aave, Morpho, Euler, Spark</td><td><span class="badge wait">PLANNED</span></td></tr>
           <tr><td>05</td><td><b>FinTech LATAM</b></td><td>Nubank, Mercado Pago, Bitso</td><td><span class="badge wait">PLANNED</span></td></tr>
