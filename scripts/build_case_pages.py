@@ -70,6 +70,7 @@ def page(c: dict) -> str:
   <a class="brand" href="index.html"><span class="monogram">MR</span><span>Marina Rebeeva<small>on-chain research</small></span></a>
   <div class="navlinks">
     <a href="index.html#work">{bi('Кейсы', 'Work')}</a>
+    <a href="screen.html">{bi('Скрининг', 'Screen')}</a>
     <a href="method.html">{bi('Методика', 'Method')}</a>
     <a class="keep" href="cv.html">CV</a>
     <a href="index.html#contact">{bi('Контакты', 'Contact')}</a>
