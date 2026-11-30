@@ -111,9 +111,8 @@ Funding Safe 0xf40bcc…f7021
 
 - The Funding Safe received **$7.90M** and sent **$2.2M** to the buyback Safe; another **$3.728M** went to `0x4ECF024b92f36C27F487dcb88cF109A6704ED643` (purpose not confirmed).
 - The buyback Safe received **581 ETHFI transfers totalling 2,779,410**; **2,603,293** came directly from CoW.
-- **566 matched CoW orders** bought **2,542,499 ETHFI for $1,645,541**, average **$0.6472**, range **$0.4643–$0.7898**.
-- The last 30 days account for **1,155,696 ETHFI / $663,000**.
-- The program is observed **17 September–20 November 2026**, 58 active days, average **47,921 ETHFI/day**.
+- **667 matched CoW orders** bought **3,105,084 ETHFI for $1,975,784**, average **$0.6363** (8 September – 24 November 2026, 69 active days, average **45,001 ETHFI/day**).
+- The last 30 days account for **1,346,986 ETHFI / $756,000**.
 - **No ETHFI left the buyback Safe for sETHFI.** sETHFI flows are user `deposit` / `boringRedeemSolve`, not buybacks.
 - The buyback Safe sent **2,948,324 ETHFI** out: **2,054,374** to ops EOA `0x9eaC7114D1a1EaBc4732A886795cFD9E6E35843f` and **893,950** to LZMultiCall `0xAcdDAC6C77318B615f7F6fB9bb67c6833e9c05f1`. The EOA forwards to LZMultiCall with method `0x571d3dc7`.
 
@@ -127,10 +126,10 @@ Funding Safe 0xf40bcc…f7021
 
 | Measure | Value | Interpretation |
 |---|---:|---|
-| Buyback / revenue, last 30d | **17.3%** | Policy allocates 30% to buyback + 30% to cashback; the buyback line is 17.3% vs 30% |
-| Annualised buyback | **$7.96M** | 1.71% of $465.7M market cap |
-| Monthly buyback | **1.156M ETHFI** | ~26% of scheduled unlocks (~4.43M/month) |
-| Average purchase price | **$0.647** | Spot $0.466 → position marked **−28%** |
+| Buyback / revenue, last 30d | **19.8%** | Policy allocates 30% to buyback + 30% to cashback; the buyback line is 19.8% vs 30% |
+| Annualised buyback | **$9.07M** | 1.95% of $465.7M market cap |
+| Monthly buyback | **1.347M ETHFI** | ~30.8% of scheduled unlocks (~4.43M/month) |
+| Average purchase price | **$0.636** | Spot $0.466 → position marked **−26.7%** |
 
 The buyback is real. The holder yield is not. The tokens are used to buy customer cashback and to bridge to Optimism, not to pay ETHFI holders on Ethereum. That may be a rational growth strategy; it is not the dividend-like value accrual the policy language implies.
 

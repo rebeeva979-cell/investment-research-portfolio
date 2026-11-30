@@ -107,7 +107,7 @@ CASES = [
     {
         "file": "uni.html", "ticker": "UNI", "name": "Uniswap", "case_no": "04", "as_of": "30.11.2026", "read": 6,
         "chart": "uni_burn_scenarios.svg", "chart_alt": "UNI monthly on-chain burns and volume stress scenarios",
-        "badge": "ADD · STAGED ≤10%", "badge_cls": "live",
+        "badge": "ADD · STAGED", "badge_cls": "live",
         "title_en": "fee switch and on-chain burn",
         "desc": "Uniswap UNI research: supply reconciliation, on-chain burn at 0xdead, holder concentration and holder revenue over 90 days.",
         "h1_ru": "Комиссии наконец доходят до держателя — через сжигание.",
@@ -118,7 +118,7 @@ CASES = [
             {"v": "114.69M", "ru": "UNI сожжено (RPC)", "en": "UNI burned (RPC)"},
             {"v": "$31.0M", "ru": "держателям за 90д", "en": "to holders, 90d"},
             {"v": "23×", "ru": "mcap / темп burn", "en": "mcap / burn run-rate"},
-            {"v": "ADD", "ru": "частями · ≤10%", "en": "staged · ≤10%"},
+            {"v": "ADD", "ru": "прошёл фильтр · частями", "en": "passed filter · staged"},
         ],
         "sections": [
             {"ru": "Вопрос: получает ли держатель UNI что-то от комиссий?", "en": "The question: does the UNI holder get anything from fees?",
@@ -145,7 +145,7 @@ CASES = [
              "html": decision([
                  ("Статус", "Status", "add — частями", "add — staged"),
                  ("Уверенность", "Confidence", "high в supply и burn; medium в устойчивости комиссий", "high on supply and burn; medium on fee durability"),
-                 ("Максимальная доля", "Maximum weight", "≤10% крипто-риск-бюджета", "≤10% of crypto risk budget"),
+                 ("Модельный лимит (иллюстративный)", "Illustrative model cap", "высокорисковый слот, поэтапный вход", "high-risk slot, staged entry"),
                  ("Главный риск", "Main risk", "траты казны Timelock (262M UNI) перекрывают burn", "Timelock spending (262M UNI) offsets the burn"),
                  ("Отмена тезиса", "Invalidation", "30д holder revenue &lt;$4M два месяца подряд или отключение fee switch", "30d holder revenue &lt;$4M two months in a row, or fee switch disabled"),
                  ("Пересмотр", "Review", "28.12.2026", "28.12.2026"),
@@ -158,7 +158,7 @@ CASES = [
     {
         "file": "sky.html", "ticker": "SKY", "name": "Sky Protocol (ex-MakerDAO)", "case_no": "05", "as_of": "30.11.2026", "read": 6,
         "chart": "sky_onchain_90d.svg", "chart_alt": "SKY 90-day supply deflation and DSPauseProxy buyback sink",
-        "badge": "ADD · STAGED ≤6%", "badge_cls": "live",
+        "badge": "ADD · STAGED", "badge_cls": "live",
         "title_en": "cash flow to holders at 12.8× FDV",
         "desc": "Sky Protocol SKY research: RPC supply reconciliation, staking concentration, holder revenue over 90 days and rate risk.",
         "h1_ru": "Стейблкоин-баланс, который платит держателю токена.",
@@ -169,7 +169,7 @@ CASES = [
             {"v": "12.8×", "ru": "FDV / поток держателям", "en": "FDV / holder flow"},
             {"v": "1.01", "ru": "FDV / Mcap", "en": "FDV / mcap"},
             {"v": "74%", "ru": "в Chief + стейкинге", "en": "in Chief + staking"},
-            {"v": "ADD", "ru": "частями · ≤6%", "en": "staged · ≤6%"},
+            {"v": "ADD", "ru": "прошёл фильтр · частями", "en": "passed filter · staged"},
         ],
         "sections": [
             {"ru": "Вопрос: оплачен ли токен реальной выручкой?", "en": "The question: is the token backed by real revenue?",
@@ -196,7 +196,7 @@ CASES = [
              "html": decision([
                  ("Статус", "Status", "add — частями", "add — staged"),
                  ("Уверенность", "Confidence", "high в supply и распределении; medium в ставке ФРС", "high on supply and distribution; medium on the Fed path"),
-                 ("Максимальная доля", "Maximum weight", "≤6% крипто-риск-бюджета", "≤6% of crypto risk budget"),
+                 ("Модельный лимит (иллюстративный)", "Illustrative model cap", "среднерисковый DeFi-слот, поэтапный вход", "mid-risk DeFi slot, staged entry"),
                  ("Главный риск", "Main risk", "снижение ставок сжимает маржу; стресс в пулах stUSDS", "rate cuts compress margin; stress in stUSDS pools"),
                  ("Отмена тезиса", "Invalidation", "30д holder revenue &lt;$3M два месяца подряд или TVL &lt;$6B", "30d holder revenue &lt;$3M two months in a row, or TVL &lt;$6B"),
                  ("Пересмотр", "Review", "30.12.2026 и после заседания ФРС 09.12", "30.12.2026 and after the 9 Dec FOMC"),
@@ -209,7 +209,7 @@ CASES = [
     {
         "file": "lyft.html", "ticker": "LYFT", "name": "Lyft, Inc.", "case_no": "06", "as_of": "28.11.2026", "read": 6,
         "chart": "lyft_fcf_bridge.svg", "chart_alt": "LYFT 9M 2026 cash flow bridge from OCF to ultra-clean FCF",
-        "badge": "ADD · ≤3%", "badge_cls": "live",
+        "badge": "ADD · CANDIDATE", "badge_cls": "live",
         "title_en": "clean free cash flow bridge",
         "desc": "Lyft equity research: FCF bridge from the Q3 2026 10-Q net of capex, stock-based compensation and insurance reserves.",
         "h1_ru": "Дешёвый FCF, если его честно почистить.",
@@ -220,7 +220,7 @@ CASES = [
             {"v": "6.5×", "ru": "EV / FCF после SBC", "en": "EV / FCF after SBC"},
             {"v": "+17%", "ru": "Gross Bookings Q3", "en": "Gross Bookings Q3"},
             {"v": "$5.89B", "ru": "EV", "en": "EV"},
-            {"v": "ADD", "ru": "решение · ≤3%", "en": "decision · ≤3%"},
+            {"v": "ADD", "ru": "прошёл фильтр · акция", "en": "passed filter · equity"},
         ],
         "sections": [
             {"ru": "Вопрос: сколько из OCF — реальный денежный поток акционеру?", "en": "The question: how much of OCF is real cash flow to shareholders?",
@@ -248,7 +248,7 @@ CASES = [
                  ("Статус", "Status", "add — кандидат", "add — candidate"),
                  ("Уверенность", "Confidence", "medium: цифры первичные, риск оборотного капитала остаётся", "medium: primary numbers, working-capital risk remains"),
                  ("Сценарный диапазон", "Scenario range", "$13 bear / $22–26 base / $32+ bull", "$13 bear / $22–26 base / $32+ bull"),
-                 ("Максимальная доля", "Maximum weight", "≤3% риск-бюджета", "≤3% of risk budget"),
+                 ("Модельный лимит (иллюстративный)", "Illustrative model cap", "спутниковый слот акций (single-stock cap)", "satellite equity slot (single-stock cap)"),
                  ("Главный риск", "Main risk", "ценовая война с Uber, страховые выплаты, роботакси", "price war with Uber, insurance claims, robotaxis"),
                  ("Отмена тезиса", "Invalidation", "GB &lt;5% г/г два квартала и FCF после SBC &lt;$400M/год", "GB &lt;5% YoY for two quarters and FCF after SBC &lt;$400M/yr"),
                  ("Пересмотр", "Review", "после 10-K за FY2026 (февраль 2027)", "after the FY2026 10-K (February 2027)"),

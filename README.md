@@ -1,73 +1,75 @@
-# Crypto Investment Research Portfolio — Marina Rebeeva
+# Investment Research & Digital Assets Portfolio — Marina Rebeeva
 
-**On-chain research analyst · DeFi & digital assets · Minsk / remote**
+**Investment Research & Digital Assets Analyst | DeFi Economics · On-chain Analytics · Equity Research · SQL & Data Validation · Minsk / remote**
 
-[RU] Портфолио воспроизводимых исследований цифровых активов: on-chain forensics, tokenomics, supply reconciliation, ликвидность и Decision Cards с условиями отмены.
-[EN] A portfolio of reproducible digital-asset research: on-chain forensics, tokenomics, supply reconciliation, liquidity and decision cards with invalidation triggers.
+[RU] Портфолио воспроизводимых исследований цифровых активов и публичных акций: экономика протоколов, оценка токенов, on-chain forensics, сверка предложения, FCF-мосты по отчётности SEC и Decision Cards с условиями отмены.
+[EN] A portfolio of reproducible digital-asset and equity research: protocol economics, token valuation, on-chain forensics, supply reconciliation, SEC 10-Q FCF bridges and decision cards with explicit invalidation triggers.
 
 ## Start here
 
-- **Bilingual portfolio (RU/EN):** [`docs/index.html`](docs/index.html)
-- **ETHFI case:** [`docs/ethfi.html`](docs/ethfi.html) · [verification report](04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_2026-11-20.md)
-- **Method:** [`docs/method.html`](docs/method.html) · source verification and research workflow are described in the repository documents.
-- **CV:** [`docs/cv.html`](docs/cv.html) · [PDF](docs/assets/Marina_Rebeeva_CV.pdf)
+- **Live bilingual portfolio (RU/EN):** https://rebeeva979-cell.github.io/investment-research-portfolio/
+- **Cross-asset & DeFi screening matrix:** [`docs/screen.html`](docs/screen.html)
+- **Lead on-chain case (ETHFI):** [`docs/ethfi.html`](docs/ethfi.html) · [verification report](04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_2026-11-20.md)
+- **Method & evidence taxonomy:** [`docs/method.html`](docs/method.html)
+- **CV (EN/RU):** [`docs/cv.html`](docs/cv.html) · [PDF (EN)](docs/assets/Marina_Rebeeva_CV.pdf) · [PDF (RU)](docs/assets/Marina_Rebeeva_CV_RU.pdf)
 
-GitHub Pages should use `docs/` as the site root. Internal career files, IPS,
-personal holdings and work plans are intentionally excluded from this export.
+GitHub Pages serves `docs/` as the site root. Internal career notes, personal IPS,
+personal holdings and private work plans are intentionally excluded from the public repository.
 
 ## Lead case — ETHFI
 
 Question: does the documented buyback actually return value to ETHFI holders?
 
-What the on-chain work found:
+What the on-chain work found (synced with `04_ETHFI/onchain/data/ethfi_metrics.csv`):
 
-- 566 CoW trades bought **2,542,499 ETHFI for $1,645,541** (average $0.6472) between 17 September and 20 November 2026.
+- **667 matched CoW orders** bought **3,105,084 ETHFI for $1,975,784** (average **$0.6363**) between 8 September and 24 November 2026 (69 active days, average 45,001 ETHFI/day).
 - The flow runs from Funding Safe `0xf40bcc…f7021` → Buyback Safe `0x43f4ca…6408c` → CoW `0x9008D1…0ab41` → an ops EOA and LayerZero.
 - **No ETHFI went from the buyback Safe to sETHFI.** Holder revenue is **$0** over the last 30 and 90 days; the last non-zero observation is 1 April 2026.
-- Buyback / revenue is **17.3%** over 30 days versus a 30% buyback allocation (60% including cashback, unverified); annualised it is 1.71% of market cap and covers ~26% of scheduled unlocks.
+- Buyback / revenue is **19.8%** over 30 days versus a 30% buyback allocation (60% including cashback, unverified); annualised it is **$9.07M** (**1.95%** of market cap) and covers ~**30.8%** of scheduled unlocks. Position mark vs spot ($0.466) is **−26.7%**.
 - Supply has three conflicting bases: on-chain 998,535,999; CoinGecko 998,535,999 (treats total as circulating); DefiLlama 983,600,557 + 16,399,443 locked = 1B. On-chain burn is 1,464,001.
 - Top-10 wallets hold **62.19%** of supply; EOA float is 47.5% with a top-1 EOA at 21.4% of float.
 - DEX depth is **$1.23M** (0.26% of market cap); a $250k sale costs ~38.8% by Uniswap QuoterV2.
-- Decision: **WAIT, 0–2%**, with explicit upgrade and invalidation triggers.
+- Research verdict: **WAIT**, with explicit upgrade and invalidation triggers.
 
 Full numbers, sources and limitations: [`04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_2026-11-20.md`](04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_2026-11-20.md).
 
-## Other cases
+## Research cases
 
-| Case | Question | Status |
+*Note: verdicts below reflect point-in-time fundamental screening only; personal portfolio sizing and IPS limits are kept private.*
+
+| Case | Question | Verdict |
 |---|---|---|
-| [LTC](01_LTC/LTC_RESEARCH_MEMO.md) | Is Litecoin's security paid for by real demand or by emissions? | `wait`, max 3% |
-| [SNX](02_SNX/SNX_SIP423_RESEARCH_REPORT_2026-11-19.md) | Does SIP-423 lock remove sell-side risk? | `defensive`, 0% now |
-| [UNI](docs/uni.html) | Do Uniswap fees reach the UNI holder? Burn verified at `0xdead` by RPC | `add`, staged, max 10% |
-| [SKY](docs/sky.html) | Is the token backed by real holder cash flow? 12.8× FDV, F/M 1.01 | `add`, staged, max 6% |
-| [LYFT](docs/lyft.html) | Do rides convert into clean FCF? 10-Q bridge net of SBC and reserves | `add`, max 3% |
-| [MORPHO](docs/morpho.html) | Does the MORPHO holder receive protocol revenue? Fee switch is off | `wait`, 0% |
-| [GPRO](05_OTHER_ASSETS/GPRO_RESEARCH_BRIEF.md) | Merger probability vs residual downside | `wait`, max 1% |
-| [ZNTL](05_OTHER_ASSETS/ZNTL_RESEARCH_BRIEF.md) | Cash runway, clinical risk and dilution | `wait`, max 0.5% |
-| [ANT](05_OTHER_ASSETS/ANTHROPIC_RESEARCH_BRIEF.md) | IPO valuation, dilution and compute commitments | `wait`, max 0.5% |
-| [HNT](07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md) | Carrier usage, DC burn, BME and HIP-149 dilution | `wait`, 0% new buys |
+| [UNI](docs/uni.html) | Do Uniswap fees reach the UNI holder? 4.81M UNI burned in 90d verified at `0xdead` via archive RPC | `add` (staged) |
+| [SKY](docs/sky.html) | Is the token backed by real holder cash flow? 12.8× FDV, F/M 1.01, −18M SKY 90d deflation | `add` (staged) |
+| [LYFT](docs/lyft.html) | Do rides convert into clean FCF? SEC 10-Q bridge net of SBC and insurance reserves (6.5–7.9× EV) | `add` (candidate) |
+| [MORPHO](docs/morpho.html) | Does the MORPHO holder receive protocol revenue? $9.59B TVL, fee switch OFF ($0 to holders) | `wait` |
+| [ETHFI](docs/ethfi.html) | Does the CoW buyback ($1.98M) reach sETHFI holders? $0 holder revenue since Apr 2026 | `wait` |
+| [LTC](docs/ltc.html) | Is Litecoin's security paid for by real demand or by emissions? Fee share 0.20% | `wait` |
+| [SNX](docs/snx.html) | Does SIP-423 lock remove sell-side risk? 236.5M SNX in 3-of-5 Safe, 303× gap to $10M hurdle | `defensive` |
+| [GPRO](05_OTHER_ASSETS/GPRO_RESEARCH_BRIEF.md) | Merger probability vs residual downside | `wait` |
+| [ZNTL](05_OTHER_ASSETS/ZNTL_RESEARCH_BRIEF.md) | Cash runway, clinical risk and dilution | `wait` |
+| [ANT](05_OTHER_ASSETS/ANTHROPIC_RESEARCH_BRIEF.md) | IPO valuation, dilution and compute commitments | `wait` |
+| [HNT](07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md) | Carrier usage, DC burn, BME and HIP-149 dilution | `wait` |
 
 ## Structure
 
 ```text
 docs/                       public bilingual site (GitHub Pages root)
    index.html               proof-first home
-   ethfi.html               full ETHFI case
+   screen.html              16-asset DeFi/equity filter + cross-asset expansion
+   ethfi.html               full ETHFI on-chain forensics case
    uni.html, sky.html       UNI and SKY holder cash-flow cases
-   lyft.html, morpho.html   LYFT FCF bridge and MORPHO supply/fee-switch case
+   lyft.html, morpho.html   LYFT SEC 10-Q FCF bridge and MORPHO fee-switch case
+   snx.html, ltc.html       SNX SIP-423 overhang and LTC mining economics
    method.html              evidence taxonomy, pipeline, checklists
-   cv.html                  web CV + PDF
+   cv.html                  web CV + EN/RU PDFs
    assets/                  CSS, JS, SVG charts, CSV, PDFs
 01_LTC/ … 05_OTHER_ASSETS/  research cases and data packs
 04_ETHFI/                   ETHFI thesis, model, risk, on-chain report
    onchain/                  reproducible fetch → build → check pipeline
 07_HNT/                     HNT carrier economics and emission-risk case
 08_MORPHO/, 09_UNI/, 11_SKY/ protocol snapshots, claims ledgers and decision cards
-scripts/                    build_case_pages.py — regenerates the four new case pages
-
-Note: career planning, IPS, personal holdings, internal work plans and AI/on-chain
-department materials are kept outside the public export. They are not required to
-reproduce the research cases and should not be published with this repository.
+scripts/                    build_case_pages.py, build_screen_page.py, build_case_charts.py
 ```
 
 ## Reproducibility
@@ -88,15 +90,8 @@ make check      # manifest + 9 unit tests + site consistency
 make refresh    # fetch a new snapshot, then rebuild
 ```
 
-Primary sources: Ethereum RPC, Blockscout, CoW Protocol API, Uniswap QuoterV2. Aggregators: DefiLlama, CoinGecko, DexScreener. No paid terminals or API keys are used. Every input is pinned by SHA-256 in `MANIFEST.csv`; see `04_ETHFI/onchain/SOURCES.md` for the verified / inferred / lead split.
-
-## Publish
-
-1. Create a GitHub repository and push this folder.
-2. Settings → Pages → Source: `Deploy from a branch` → `main` / `/docs`.
-3. Verify `/`, `/ethfi.html`, `/method.html`, `/cv.html`, the PDF and CSV in an incognito window.
-4. Add the final URL to `docs/cv.html`, the CV PDF and LinkedIn after the public export passes a manual review.
+Primary sources: Ethereum archive RPC, Blockscout, CoW Protocol API, Uniswap QuoterV2, SEC EDGAR 10-Q/10-K filings. Aggregators: DefiLlama, CoinGecko, DexScreener. No paid terminals or API keys are used. Every input is pinned by SHA-256 in `MANIFEST.csv`; see `04_ETHFI/onchain/SOURCES.md` for the verified / inferred / lead split.
 
 ## Disclaimer
 
-Personal research and a portfolio project, not client asset management or individual investment advice. All market and on-chain values are point-in-time and can change. Address labels are heuristics, not legal identity.
+Independent research and a portfolio project, not client asset management or individual investment advice. All market and on-chain values are point-in-time and can change. Address labels are heuristics, not legal identity.
