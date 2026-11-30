@@ -1,0 +1,21 @@
+rank,name,sector,investability,status,next_step
+1,Sky Protocol (SKY),Decentralized Stablecoin,Liquid Token,PASSED_FILTER (12.7x FDV),Monitor LockstakeEngine outflows & FOMC
+2,Uniswap (UNI),Spot AMM,Liquid Token,PASSED_FILTER (4.81M burn),Track monthly 0xdead burn vs 850k floor
+3,Lyft (LYFT),Public Mobility Equity,Public Equity,PASSED_FILTER (6.5-7.9x FCF),Review FY2026 10-K (Feb 2027)
+4,Hyperliquid (HYPE),Perp CLOB L1,Liquid Token,WAIT_VALUATION (70x FDV),Set entry alert <35x FDV/HRev
+5,CoW Protocol (COW),MEV Intents DEX,Liquid Token,"WAIT_CATALYST (5.5x Rev, $0 HRev)",Monitor governance fee-switch vote
+6,PancakeSwap (CAKE),Multi-chain AMM,Liquid Token,"DEEP_DIVE (12.5x FDV/HRev, F/M 1.04)",Verify on-chain CAKE burn contract
+7,Raydium (RAY),Solana AMM,Liquid Token,DEEP_DIVE (24.4x FDV/HRev),Audit Solana buyback wallet & memecoin share
+8,GMX (GMX),Perp Pool DEX,Liquid Token,"DEEP_DIVE (2.9x FDV/HRev, F/M 1.00)",Check structural share loss vs Hyperliquid
+9,Morpho (MORPHO),Modular Lending,Liquid Token,WAIT_FEE_SWITCH ($9.46B TVL),Track DAO fee-switch proposal
+10,Aave (AAVE),DeFi Lending,Liquid Token,WAIT_BUYBACK_RESUME (paused Apr 2026),Monitor Collector 0x464C71 inflows
+11,Circle (CRCL),Fiat Stablecoin Issuer,Public Equity,SECTOR_WATCH ($69B USDC),Model Coinbase rev-share vs Fed cuts
+12,Coinbase (COIN),Regulated Exchange / L2,Public Equity,SECTOR_WATCH (USDC + Base),Compare COIN EV/EBITDA vs DEX basket
+13,Nubank (NU),LATAM Digital Bank,Public Equity,SECTOR_WATCH (Pix + LATAM),Include in FinTech LATAM deep dive
+14,MercadoLibre (MELI),LATAM Commerce & Payments,Public Equity,SECTOR_WATCH (Mercado Pago),Analyze fintech credit & Pix take rate
+15,Canton Network (CC),Institutional RWA Settlement,Network Token,GRANT_TRACK (Dec 2026),Verify BY grant KYC; audit CC burn-mint
+16,Bridge (Stripe),Stablecoin Payment Rails,Private (Stripe),BENCHMARK,Track B2B cross-border corridor adoption
+17,BVNK,B2B Stablecoin Payments,Private,BENCHMARK,Compare enterprise stablecoin take rates
+18,M0,Decentralized Stablecoin Infra,Private / Protocol,SECTOR_WATCH,Audit validator collateral & minter economics
+19,Ethena (ENA),Synthetic Dollar,Liquid Token,"WAIT ($0 HRev, -65% YoY)",Wait for positive funding cycle + fee switch
+20,STON.fi (STON),TON DEX,Liquid Token,"WATCH ($19.3M TVL, $0.68M/yr rev)",Revisit only if TON DEX TVL >$150M
