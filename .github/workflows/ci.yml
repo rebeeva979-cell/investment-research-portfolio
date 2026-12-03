@@ -18,9 +18,5 @@ jobs:
         run: make build
       - name: Manifest, unit tests, site consistency
         run: make check
-      - name: Verify Pages artifact
-        run: |
-          test -f docs/index.html
-          test -f docs/.nojekyll
-          test -f docs/ethfi.html
-          test -f docs/assets/Marina_Rebeeva_CV.pdf
+      - name: Full 16-page public site, freshness & privacy gate
+        run: python3 scripts/public_site_check.py

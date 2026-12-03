@@ -17,11 +17,11 @@
 GitHub Pages serves `docs/` as the site root. Internal career notes, personal IPS,
 personal holdings and private work plans are intentionally excluded from the public repository.
 
-## Lead case — ETHFI
+## Lead case — ETHFI (`as_of: 2026-11-24` snapshot; valuation model `as_of: 2026-11-30`)
 
 Question: does the documented buyback actually return value to ETHFI holders?
 
-What the on-chain work found (synced with `04_ETHFI/onchain/data/ethfi_metrics.csv`):
+What the on-chain work found (synced with `04_ETHFI/onchain/data/ethfi_metrics.csv`; full claim dates & SLAs tracked in [`FRESHNESS_REGISTER.csv`](FRESHNESS_REGISTER.csv)):
 
 - **667 matched CoW orders** bought **3,105,084 ETHFI for $1,975,784** (average **$0.6363**) between 8 September and 24 November 2026 (69 active days, average 45,001 ETHFI/day).
 - The flow runs from Funding Safe `0xf40bcc…f7021` → Buyback Safe `0x43f4ca…6408c` → CoW `0x9008D1…0ab41` → an ops EOA and LayerZero.
@@ -38,19 +38,19 @@ Full numbers, sources and limitations: [`04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_202
 
 *Note: verdicts below reflect point-in-time fundamental screening only; personal portfolio sizing and IPS limits are kept private.*
 
-| Case | Question | Verdict |
-|---|---|---|
-| [UNI](docs/uni.html) | Do Uniswap fees reach the UNI holder? 4.81M UNI burned in 90d verified at `0xdead` via archive RPC | `add` (staged) |
-| [SKY](docs/sky.html) | Is the token backed by real holder cash flow? 12.8× FDV, F/M 1.01, −18M SKY 90d deflation | `add` (staged) |
-| [LYFT](docs/lyft.html) | Do rides convert into clean FCF? SEC 10-Q bridge net of SBC and insurance reserves (6.5–7.9× EV) | `add` (candidate) |
-| [MORPHO](docs/morpho.html) | Does the MORPHO holder receive protocol revenue? $9.59B TVL, fee switch OFF ($0 to holders) | `wait` |
-| [ETHFI](docs/ethfi.html) | Does the CoW buyback ($1.98M) reach sETHFI holders? $0 holder revenue since Apr 2026 | `wait` |
-| [LTC](docs/ltc.html) | Is Litecoin's security paid for by real demand or by emissions? Fee share 0.20% | `wait` |
-| [SNX](docs/snx.html) | Does SIP-423 lock remove sell-side risk? 236.5M SNX in 3-of-5 Safe, 303× gap to $10M hurdle | `defensive` |
-| [GPRO](05_OTHER_ASSETS/GPRO_RESEARCH_BRIEF.md) | Merger probability vs residual downside | `wait` |
-| [ZNTL](05_OTHER_ASSETS/ZNTL_RESEARCH_BRIEF.md) | Cash runway, clinical risk and dilution | `wait` |
-| [ANT](05_OTHER_ASSETS/ANTHROPIC_RESEARCH_BRIEF.md) | IPO valuation, dilution and compute commitments | `wait` |
-| [HNT](07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md) | Carrier usage, DC burn, BME and HIP-149 dilution | `wait` |
+| Case | `as_of` | Question | Public Status |
+|---|---|---|---|
+| [UNI](docs/uni.html) | `2026-11-28` | Do Uniswap fees reach the UNI holder? 4.81M UNI burned in 90d verified at `0xdead` via archive RPC | `conditional add (staged)` |
+| [SKY](docs/sky.html) | `2026-11-30` | Is the token backed by real holder cash flow? 12.8× FDV, F/M 1.01, −18M SKY 90d deflation | `conditional add (staged)` |
+| [LYFT](docs/lyft.html) | `2026-11-28` | Do rides convert into clean FCF? SEC 10-Q bridge net of SBC and insurance reserves (6.5–7.9× EV) | `conditional add` |
+| [MORPHO](docs/morpho.html) | `2026-11-30` | Does the MORPHO holder receive protocol revenue? $9.59B TVL, fee switch OFF ($0 to holders) | `wait` |
+| [ETHFI](docs/ethfi.html) | `2026-11-24` | Does the CoW buyback ($1.98M) reach sETHFI holders? $0 holder revenue since Apr 2026 | `wait` |
+| [LTC](docs/ltc.html) | `2026-11-30` | Is Litecoin's security paid for by real demand or by emissions? Fee share 0.20% | `wait` |
+| [SNX](docs/snx.html) | `2026-11-28` | Does SIP-423 lock remove sell-side risk? 236.5M SNX in 3-of-5 Safe, 303× gap to $10M hurdle | `defensive` |
+| [GPRO](05_OTHER_ASSETS/GPRO_RESEARCH_BRIEF.md) | `2026-11-23` | Merger probability vs residual downside | `wait` |
+| [ZNTL](05_OTHER_ASSETS/ZNTL_RESEARCH_BRIEF.md) | `2026-11-23` | Cash runway, clinical risk and dilution | `wait` |
+| [ANT](05_OTHER_ASSETS/ANTHROPIC_RESEARCH_BRIEF.md) | `2026-11-22` | IPO valuation, dilution and compute commitments | `wait` |
+| [HNT](07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md) | `2026-11-22` | Carrier usage, DC burn, BME and HIP-149 dilution | `wait` |
 
 ## Structure
 
