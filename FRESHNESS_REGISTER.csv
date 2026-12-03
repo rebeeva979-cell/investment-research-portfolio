@@ -1,0 +1,24 @@
+claim_id,case_page,metric,value,unit,source_url,as_of,retrieved_at,method,freshness_sla_days,status
+ETHFI-01,docs/ethfi.html,CoW matched buyback orders,667,orders,https://api.cow.fi/mainnet/api/v1/,2026-11-24,2026-11-24,verified_api,14,FRESH
+ETHFI-02,docs/ethfi.html,CoW buyback volume (ETHFI / USD),3105084 / 1975784,ETHFI / USD,https://api.cow.fi/mainnet/api/v1/,2026-11-24,2026-11-24,verified_api,14,FRESH
+ETHFI-03,docs/ethfi.html,sETHFI holder revenue (30d/90d),0,USD,https://api.llama.fi/summary/fees/ether.fi,2026-11-24,2026-11-24,verified_api,14,FRESH
+ETHFI-04,docs/ethfi.html,Buyback / 30d revenue ratio,19.8,pct,https://api.llama.fi/summary/fees/ether.fi,2026-11-24,2026-11-24,verified_api,14,FRESH
+ETHFI-05,docs/ethfi.html,ETHFI spot snapshot price,0.466,USD,https://api.coingecko.com/api/v3/,2026-11-24,2026-11-24,verified_api,7,STALE_PRICE_SNAPSHOT
+ETHFI-06,docs/ethfi.html,3Y expected scenario valuation,0.387,USD,04_ETHFI/ETHFI_VALUATION_MODEL.xlsx,2026-11-30,2026-11-30,model_verified,30,FRESH
+UNI-01,docs/uni.html,Cumulative UNI burned at 0xdead,114.69,M UNI,https://ethereum-rpc.publicnode.com,2026-11-28,2026-11-28,verified_rpc,14,FRESH
+UNI-02,docs/uni.html,90d UNI burned (archive RPC),4.81,M UNI,https://ethereum-rpc.publicnode.com,2026-11-28,2026-11-28,verified_rpc,14,FRESH
+UNI-03,docs/uni.html,90d holders revenue,31.0,M USD,https://api.llama.fi/summary/fees/uniswap,2026-11-28,2026-11-28,verified_api,14,FRESH
+SKY-01,docs/sky.html,On-chain totalSupply (archive RPC),23.44,B SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,FRESH
+SKY-02,docs/sky.html,90d net supply deflation (archive RPC),-18.0,M SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,FRESH
+SKY-03,docs/sky.html,LockstakeEngine November outflow,-2.37,B SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,FRESH
+SKY-04,docs/sky.html,Annualized holders revenue (90d),87.7,M USD/yr,https://api.llama.fi/summary/fees/sky,2026-11-30,2026-11-30,verified_api,14,FRESH
+LYFT-01,docs/lyft.html,9M Operating Cash Flow (SEC 10-Q),986,M USD,https://www.sec.gov/edgar/browse/?CIK=0001759509,2026-11-28,2026-11-28,verified_sec,90,FRESH
+LYFT-02,docs/lyft.html,Clean EV / (FCF - SBC) multiple,6.5-7.9,x,https://www.sec.gov/edgar/browse/?CIK=0001759509,2026-11-28,2026-11-28,verified_sec,30,FRESH
+MORPHO-01,docs/morpho.html,Protocol TVL & borrower fees,9.59 / 219,B USD / M USD,https://api.llama.fi/protocol/morpho,2026-11-30,2026-11-30,verified_api,14,FRESH
+MORPHO-02,docs/morpho.html,Token holder revenue (fee switch OFF),0,USD,https://api.llama.fi/summary/fees/morpho,2026-11-30,2026-11-30,verified_api,14,FRESH
+LTC-01,docs/ltc.html,Transaction fee share of miner revenue,0.20,pct,https://api.blockchair.com/litecoin/stats,2026-11-30,2026-11-30,verified_api,30,FRESH
+SNX-01,docs/snx.html,SIP-423 minted SNX in 3-of-5 Safe,236.46,M SNX,https://ethereum-rpc.publicnode.com,2026-11-28,2026-11-28,verified_rpc,30,FRESH
+DEX-01,docs/dex-landscape.html,Spot DEX / (DEX + CEX) ratio,14.12,pct,https://api.llama.fi/overview/dexs,2026-11-30,2026-11-30,verified_api,14,FRESH
+DEX-02,docs/dex-landscape.html,Hyperliquid 24h perp volume / OI,6.17 / 6.28,B USD,https://api.hyperliquid.xyz/info,2026-11-30,2026-11-30,verified_api,14,FRESH
+STABLE-01,docs/stablecoins.html,Global stablecoin supply (USDT+USDC 86.19%),281.37,B USD,https://stablecoins.llama.fi/stablecoins,2026-11-30,2026-11-30,verified_api,14,FRESH
+VC-01,docs/vc-intelligence.html,Tracked funds / deals / failures,10 / 30 / 5,count,15_VC_INTELLIGENCE/build_vc_intelligence.py,2026-11-30,2026-11-30,verified_public,60,FRESH
