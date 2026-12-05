@@ -225,10 +225,10 @@
             <td class="num-r">$3.64B<br><span class="tiny dim">ETH + L2s</span></td>
             <td class="num-r">1.51%<br><span class="tiny dim">Spot AMM</span></td>
             <td class="num-r">$18.4M</td>
-            <td class="num-r">$17.8M*<br><span class="tiny dim">veCRV</span></td>
+            <td class="num-r">$6.4M<br><span class="tiny dim">veCRV, RPC</span></td>
             <td class="num-r">4.1 / 4.2 / 4.0*</td>
             <td class="num-r">1.53×</td>
-            <td class="num-r">23.2×</td>
+            <td class="num-r">60×</td>
             <td><span class="badge wait">WAIT</span></td>
           </tr>
           <tr>
@@ -259,37 +259,9 @@
     <p class="tiny dim" style="margin-top:10px"><span class="ru">*Примечание по данным: DefiLlama <code>/overview/derivatives</code> возвращает HTTP 402 (Pro-only); perp-объём Hyperliquid ($6.17B/24ч → ~$185.1B/30д) и OI ($6.28B) взяты напрямую с официального API <code>api.hyperliquid.xyz/info</code>. У Jupiter знаменатель — только спот-агрегатор (реальный blended take rate ниже). Когортный retention кошельков (D30/D90) требует кастомного Dune SQL и не оценивается «на глаз».</span><span class="en">*Data notes: DefiLlama <code>/overview/derivatives</code> returns HTTP 402 (Pro-only); Hyperliquid perp volume ($6.17B/24h → ~$185.1B/30d) and OI ($6.28B) come directly from the official <code>api.hyperliquid.xyz/info</code> endpoint. Jupiter's denominator is spot-aggregator only (true blended take rate is lower). Wallet-level D30/D90 cohort retention requires custom Dune SQL and is not fabricated.</span></p>
   </section>
 
-  <section style="margin-bottom:36px">
-    <h2 class="ru">3. Три сценария развития рынка до 2030–2033 годов</h2>
-    <h2 class="en">3. Three Market Scenarios (2030–2033)</h2>
-    <div class="grid-3">
-      <article class="card">
-        <div class="num">SCENARIO A · BASE</div>
-        <p class="q ru">Двухполярный рынок (CEX = фиат, DEX = исполнение)</p>
-        <p class="q en">Bifurcated market (CEX = fiat, DEX = execution)</p>
-        <p class="ru">DEX доходят до 30–40% спот- и perp-объёмов. Выигрывают вертикальные CLOB (HYPE), мультичейн-ликвидность (UNI) и MEV-интенты (COW). Комиссии в споте сжимаются, ценность концентрируется у лидеров с чистой токеномикой.</p>
-        <p class="en">DEXs reach 30–40% of spot and perp volume. Vertical CLOBs (HYPE), multi-chain liquidity (UNI) and MEV intents (COW) capture the surplus as plain AMM fees compress.</p>
-      </article>
-      <article class="card">
-        <div class="num">SCENARIO B · BULL DEX</div>
-        <p class="q ru">Интенты и L1-CLOB вытесняют офшорные CEX</p>
-        <p class="q en">Intents and L1 CLOBs displace offshore CEXs</p>
-        <p class="ru">Стейблкоины и кошельки с абстракцией комиссий переводят основной оборот деривативов ончейн. Hyperliquid и Jupiter/Uniswap становятся глобальными расчётными центрами с мультимиллиардной выручкой.</p>
-        <p class="en">Stablecoin rails and gas-abstracted wallets move core derivatives turnover on-chain. Hyperliquid, Uniswap and Solana routers scale into multi-billion-dollar clearing venues.</p>
-      </article>
-      <article class="card">
-        <div class="num">SCENARIO C · BEAR / CEX HYBRID</div>
-        <p class="q ru">Регуляторное давление и коммодитизация комиссий</p>
-        <p class="q en">Regulatory friction and fee commoditization</p>
-        <p class="ru">KYC-фронтенды и регуляция деривативов возвращают поток на лицензированные CEX. В DEX разгорается ценовая война, net take rate падает ниже 1 bps, а токены с высоким FDV/разлоками теряют 60–80%.</p>
-        <p class="en">KYC front-end rules push derivatives back to regulated CEXs. On-chain fee wars drive net take rates below 1 bps, punishing high-FDV / unlock-heavy tokens.</p>
-      </article>
-    </div>
-  </section>
-
-  <section style="margin-bottom:36px">
-    <h2 class="ru">4. Инвестиционный скоринг (веса 15 / 15 / 20 / 20 / 15 / 5 / 10%)</h2>
-    <h2 class="en">4. Weighted Investment Scoring (15 / 15 / 20 / 20 / 15 / 5 / 10%)</h2>
+    <section style="margin-bottom:36px">
+    <h2 class="ru">3. Инвестиционный скоринг (веса 15 / 15 / 20 / 20 / 15 / 5 / 10%)</h2>
+    <h2 class="en">3. Weighted Investment Scoring (15 / 15 / 20 / 20 / 15 / 5 / 10%)</h2>
     <p class="small muted"><span class="ru">Шкала 1–10 по каждому критерию. Критические риски (невозможность выхода, незакрытые вопросы по данным, сломанный value capture для спота) выносятся отдельно как <b>Risk Gate</b> и не компенсируются высоким баллом. Агрегаторы (JUP, COW) и underlying AMM (UNI, RAY, AERO) никогда не суммируются в один объём во избежание двойного счёта; спот не смешивается с перпами.</span><span class="en">1–10 score per criterion. Critical blockers (exit illiquidity, data integrity gaps, broken spot value capture) act as a separate <b>Risk Gate</b> and cannot be offset by a high weighted score. Aggregator volumes (JUP, COW) are never summed with underlying AMMs (UNI, RAY, AERO) to avoid double-counting; spot and perpetuals are tracked separately.</span></p>
     <div class="table-wrap">
       <table>
@@ -318,8 +290,8 @@
   </section>
 
   <section style="margin-bottom:36px">
-    <h2 class="ru">5. Топ-5 инвестиционных кандидатов и условия входа</h2>
-    <h2 class="en">5. Top-5 Investment Candidates &amp; Actionable Triggers</h2>
+    <h2 class="ru">4. Топ-5 инвестиционных кандидатов и условия входа</h2>
+    <h2 class="en">4. Top-5 Investment Candidates &amp; Actionable Triggers</h2>
     <div class="table-wrap">
       <table>
         <thead><tr>
@@ -340,8 +312,8 @@
   </section>
 
   <section style="margin-bottom:36px">
-    <h2 class="ru">6. Дорожная карта направления Venture &amp; Sector Research</h2>
-    <h2 class="en">6. Venture &amp; Sector Research Roadmap</h2>
+    <h2 class="ru">5. Дорожная карта направления Venture &amp; Sector Research</h2>
+    <h2 class="en">5. Venture &amp; Sector Research Roadmap</h2>
     <div class="table-wrap">
       <table>
         <thead><tr>
@@ -362,12 +334,7 @@
     </div>
   </section>
 
-  <section style="margin-bottom:44px;border-top:1px solid var(--line);padding-top:20px">
-    <div class="kicker"><span class="ru">Воспроизводимость и источники</span><span class="en">Reproducibility &amp; sources</span></div>
-    <p class="small muted"><span class="ru">Все цифры собраны скриптом <code>12_DEX_LANDSCAPE/collect_dex_landscape.py</code> из открытых API (DefiLlama, CoinGecko, официальный API Hyperliquid) и архивного Ethereum RPC (UNI). Реестр утверждений: <code>12_DEX_LANDSCAPE/DEX_CLAIMS_LEDGER.csv</code>. Не является индивидуальной инвестиционной рекомендацией.</span><span class="en">All numbers are generated via <code>12_DEX_LANDSCAPE/collect_dex_landscape.py</code> from public APIs (DefiLlama, CoinGecko, Hyperliquid official API) and Ethereum archive RPC (UNI). Claims register: <code>12_DEX_LANDSCAPE/DEX_CLAIMS_LEDGER.csv</code>. Not individual investment advice.</span></p>
-  </section>
-
-</main>
+  </main>
 
 <footer class="footer">
   <div class="wrap">
