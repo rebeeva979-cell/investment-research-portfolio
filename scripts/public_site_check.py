@@ -22,6 +22,7 @@ DOCS = ROOT / "docs"
 EXPECTED_PAGES = [
     "index.html",
     "ethfi.html",
+    "hype.html",
     "uni.html",
     "sky.html",
     "lyft.html",
