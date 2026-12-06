@@ -1,0 +1,1076 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top-100 Crypto Buyback &amp; Burn Audit (2026-12-06) — Marina Rebeeva</title>
+<meta name="description" content="Honest audit of all 100 largest crypto assets by market cap: real on-chain buyback &amp; burn vs inflation/unlock traps vs $0 holder revenue (as of 2026-12-06).">
+<meta property="og:title" content="Top-100 Crypto Buyback &amp; Burn Audit (2026-12-06)">
+<meta property="og:description" content="Only 6 of Top-100 crypto assets have real on-chain buybacks/burns funded by real fees. Full 100-token audit with DefiLlama + RPC verification.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rebeeva979-cell.github.io/investment-research-portfolio/buybacks-top100.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Top-100 Crypto Buyback &amp; Burn Audit (2026-12-06)">
+<meta name="twitter:description" content="Only 6 of Top-100 tokens pass the real buyback/burn test. Full 100-token audit by Marina Rebeeva.">
+<style>
+:root {
+  --bg: #f6f8fb; --card: #ffffff; --text: #0f172a; --muted: #64748b; --border: #e2e8f0;
+  --track: #f1f5f9; --accent: #1d4ed8;
+  --a-bg: #dcfce7; --a-tx: #166534;
+  --b-bg: #fef3c7; --b-tx: #92400e;
+  --c-bg: #fee2e2; --c-tx: #991b1b;
+  --cex-bg: #e0e7ff; --cex-tx: #3730a3;
+  --d-bg: #f1f5f9; --d-tx: #475569;
+}
+body.dark {
+  --bg: #0b1120; --card: #111827; --text: #f1f5f9; --muted: #94a3b8; --border: #1e293b;
+  --track: #1e293b; --accent: #60a5fa;
+  --a-bg: #052e16; --a-tx: #4ade80;
+  --b-bg: #451a03; --b-tx: #fbbf24;
+  --c-bg: #450a0a; --c-tx: #f87171;
+  --cex-bg: #1e1b4b; --cex-tx: #a5b4fc;
+  --d-bg: #1e293b; --d-tx: #94a3b8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+body.lang-en .ru { display: none; }
+body:not(.lang-en) .en { display: none; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 24px 16px 64px; }
+.nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+.nav a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+.controls { display: flex; gap: 8px; }
+.btn { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; }
+h1 { margin: 0 0 8px; font-size: 28px; }
+.sub { color: var(--muted); font-size: 14.5px; margin: 0 0 20px; max-width: 880px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.kpi .lbl { font-size: 11.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 700; }
+.kpi .val { font-size: 28px; font-weight: 800; margin: 4px 0 2px; }
+.kpi .hint { font-size: 12.5px; color: var(--muted); }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; overflow-x: auto; }
+.box h2, .box h3 { margin: 0 0 8px; font-size: 17px; }
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 24px; }
+.rule { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 16px; font-size: 13.5px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.tab { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 7px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600; cursor: pointer; }
+.tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--muted); font-size: 11px; text-transform: uppercase; font-weight: 700; }
+.badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; white-space: nowrap; }
+.b-a { background: var(--a-bg); color: var(--a-tx); }
+.b-b { background: var(--b-bg); color: var(--b-tx); }
+.b-c { background: var(--c-bg); color: var(--c-tx); }
+.b-cex { background: var(--cex-bg); color: var(--cex-tx); }
+.b-d { background: var(--d-bg); color: var(--d-tx); }
+.muted { color: var(--muted); font-size: 11.5px; }
+.callout { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0; font-size: 13.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav">
+    <a href="index.html">← <span class="ru">На главную портфолио</span><span class="en">Back to Portfolio</span></a>
+    <div class="controls">
+      <button class="btn" id="langBtn" onclick="toggleLang()">EN / RU</button>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Dark (Dune)</button>
+    </div>
+  </nav>
+
+  <h1>
+    <span class="ru">Аудит Top-100 криптоактивов: у кого реально есть выкуп и сжигание</span>
+    <span class="en">Top-100 Crypto Buyback &amp; Burn Audit: Reality vs Marketing</span>
+  </h1>
+  <p class="sub">
+    <span class="ru">Срез CoinGecko Top-100 на <b>2026-12-06</b> + данные DefiLlama (Fees / Revenue / Holders Revenue) + прямые RPC-аудиты контрактов сжигания (<code>0xdead</code>). Независимое исследование, не инвестрекомендация.</span>
+    <span class="en">Live CoinGecko Top-100 snapshot as of <b>2026-12-06</b> + DefiLlama (Fees / Revenue / Holders Revenue) + primary on-chain RPC audits (<code>0xdead</code>). Independent research, not investment advice.</span>
+  </p>
+
+  <!-- ROW 0: KPI COUNTERS -->
+  <div class="kpis">
+    <div class="kpi">
+      <div class="lbl"><span class="ru">Группа A · Реальный выкуп/сжигание</span><span class="en">Group A · Real Buyback / Burn</span></div>
+      <div class="val" style="color:var(--a-tx)">6 / 100</div>
+      <div class="hint"><span class="ru">$1,385M/год (HYPE, TRX, BNB, SKY, UNI, CAKE)</span><span class="en">$1,385M/yr combined (HYPE, TRX, BNB, SKY, UNI, CAKE)</span></div>
+    </div>
+    <div class="kpi">
+      <div class="lbl"><span class="ru">Группа B · Ловушка (разлоки/инфляция)</span><span class="en">Group B · Inflation / Unlock Trap</span></div>
+      <div class="val" style="color:var(--b-tx)">11 / 100</div>
+      <div class="hint"><span class="ru">Сжигание есть, но эмиссия/разлоки выше (ETH, SOL, PUMP, JUP, VVV…)</span><span class="en">Burn exists, but issuance/unlocks dominate (ETH, SOL, PUMP, JUP, VVV…)</span></div>
+    </div>
+    <div class="kpi">
+      <div class="lbl"><span class="ru">Группа C · Выручка есть, держателям $0</span><span class="en">Group C · Revenue, $0 to Holders</span></div>
+      <div class="val" style="color:var(--c-tx)">8 / 100</div>
+      <div class="hint"><span class="ru">Деньги в казне или у стейкеров стейбла (AAVE, ENA, MORPHO, ONDO, ARB)</span><span class="en">Treasury or governance-only (AAVE, ENA, MORPHO, ONDO, ARB)</span></div>
+    </div>
+    <div class="kpi">
+      <div class="lbl"><span class="ru">CEX + Стейблы/RWA + L1/Мемы</span><span class="en">CEX + Stables/RWA + L1/Memes</span></div>
+      <div class="val">75 / 100</div>
+      <div class="hint"><span class="ru">8 CEX off-chain · 30 стейблы/RWA · 32 L1 · 5 мемы</span><span class="en">8 CEX off-chain · 30 stables/RWA · 32 L1 · 5 memes</span></div>
+    </div>
+  </div>
+
+  <!-- ROW 1: INLINE SVG CHARTS -->
+  <div class="charts">
+    <div class="box">
+      <h3><span class="ru">1. Структура CoinGecko Top-100 (100 из 100)</span><span class="en">1. CoinGecko Top-100 Breakdown (100 of 100)</span></h3>
+      <svg viewBox="0 0 540 298" width="100%" role="img" aria-label="Структура CoinGecko Top-100 по механике выкупа">
+<text x="0" y="13" font-size="11" fill="var(--muted)">Из 100 крупнейших активов по капитализации (06.12.2026)</text>
+<text x="0" y="38" font-size="12" font-weight="600" fill="var(--text)">Группа A · Реальный выкуп/сжигание</text>
+<rect x="280" y="27" width="210" height="14" rx="4" fill="var(--track)"/>
+<rect x="280" y="27" width="33.0" height="14" rx="4" fill="#16a34a"/>
+<text x="498" y="38" font-size="12" font-weight="800" fill="var(--text)">6</text>
+<text x="0" y="76" font-size="12" font-weight="600" fill="var(--text)">Группа B · Выкуп есть, но ловушка (инфляция/разлоки)</text>
+<rect x="280" y="65" width="210" height="14" rx="4" fill="var(--track)"/>
+<rect x="280" y="65" width="60.5" height="14" rx="4" fill="#d97706"/>
+<text x="498" y="76" font-size="12" font-weight="800" fill="var(--text)">11</text>
+<text x="0" y="114" font-size="12" font-weight="600" fill="var(--text)">CEX-токены · Выкуп биржи off-chain</text>
+<rect x="280" y="103" width="210" height="14" rx="4" fill="var(--track)"/>
+<rect x="280" y="103" width="44.0" height="14" rx="4" fill="#6366f1"/>
+<text x="498" y="114" font-size="12" font-weight="800" fill="var(--text)">8</text>
+<text x="0" y="152" font-size="12" font-weight="600" fill="var(--text)">Группа C · Выручка есть, держателям $0</text>
+<rect x="280" y="141" width="210" height="14" rx="4" fill="var(--track)"/>
+<rect x="280" y="141" width="44.0" height="14" rx="4" fill="#dc2626"/>
+<text x="498" y="152" font-size="12" font-weight="800" fill="var(--text)">8</text>
+<text x="0" y="190" font-size="12" font-weight="600" fill="var(--text)">Стейблкоины, золото и RWA-фонды</text>
+<rect x="280" y="179" width="210" height="14" rx="4" fill="var(--track)"/>
+<rect x="280" y="179" width="165.0" height="14" rx="4" fill="#0ea5e9"/>
+<text x="498" y="190" font-size="12" font-weight="800" fill="var(--text)">30</text>
+<text x="0" y="228" font-size="12" font-weight="600" fill="var(--text)">L1 / PoW / Инфра без сжигания</text>
+<rect x="280" y="217" width="210" height="14" rx="4" fill="var(--track)"/>
+<rect x="280" y="217" width="176.0" height="14" rx="4" fill="#64748b"/>
+<text x="498" y="228" font-size="12" font-weight="800" fill="var(--text)">32</text>
+<text x="0" y="266" font-size="12" font-weight="600" fill="var(--text)">Мемкоины</text>
+<rect x="280" y="255" width="210" height="14" rx="4" fill="var(--track)"/>
+<rect x="280" y="255" width="27.5" height="14" rx="4" fill="#94a3b8"/>
+<text x="498" y="266" font-size="12" font-weight="800" fill="var(--text)">5</text>
+</svg>
+    </div>
+    <div class="box">
+      <h3><span class="ru">2. Топ-10 по годовому выкупу / сжиганию ($M/год)</span><span class="en">2. Top-10 by Annualized Buyback / Burn ($M/yr)</span></h3>
+      <svg viewBox="0 0 540 352" width="100%" role="img" aria-label="Топ-10 протоколов Top-100 по годовому сжиганию и выкупу">
+<text x="0" y="13" font-size="11" fill="var(--muted)">Зелёный = Группа A (чистый выкуп/сжигание) · Жёлтый = Группа B (ловушка инфляции/разлоков)</text>
+<text x="0" y="38" font-size="12" font-weight="700" fill="var(--text)">#10 HYPE</text>
+<rect x="92" y="27" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="27" width="280.0" height="14" rx="4" fill="#16a34a"/>
+<text x="380.0" y="38" font-size="11.5" font-weight="700" fill="var(--text)">$937.3M/г · F/M 4.0×</text>
+<text x="0" y="70" font-size="12" font-weight="700" fill="var(--text)">#9 TRX</text>
+<rect x="92" y="59" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="59" width="146.9" height="14" rx="4" fill="#16a34a"/>
+<text x="246.9" y="70" font-size="11.5" font-weight="700" fill="var(--text)">$258.1M/г</text>
+<text x="0" y="102" font-size="12" font-weight="700" fill="var(--text)">#72 PUMP</text>
+<rect x="92" y="91" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="91" width="124.6" height="14" rx="4" fill="#d97706"/>
+<text x="224.6" y="102" font-size="11.5" font-weight="700" fill="var(--text)">$185.7M/г · F/M 2.33×</text>
+<text x="0" y="134" font-size="12" font-weight="700" fill="var(--text)">#61 SKY</text>
+<rect x="92" y="123" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="123" width="105.5" height="14" rx="4" fill="#16a34a"/>
+<text x="205.5" y="134" font-size="11.5" font-weight="700" fill="var(--text)">$133.1M/г</text>
+<text x="0" y="166" font-size="12" font-weight="700" fill="var(--text)">#3 ETH</text>
+<rect x="92" y="155" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="155" width="103.1" height="14" rx="4" fill="#d97706"/>
+<text x="203.1" y="166" font-size="11.5" font-weight="700" fill="var(--text)">$127.0M/г</text>
+<text x="0" y="198" font-size="12" font-weight="700" fill="var(--text)">#79 JUP</text>
+<rect x="92" y="187" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="187" width="64.2" height="14" rx="4" fill="#d97706"/>
+<text x="164.2" y="198" font-size="11.5" font-weight="700" fill="var(--text)">$49.2M/г · F/M 2.07×</text>
+<text x="0" y="230" font-size="12" font-weight="700" fill="var(--text)">#99 CAKE</text>
+<rect x="92" y="219" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="219" width="45.8" height="14" rx="4" fill="#16a34a"/>
+<text x="145.8" y="230" font-size="11.5" font-weight="700" fill="var(--text)">$25.1M/г</text>
+<text x="0" y="262" font-size="12" font-weight="700" fill="var(--text)">#33 UNI</text>
+<rect x="92" y="251" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="251" width="38.8" height="14" rx="4" fill="#16a34a"/>
+<text x="138.8" y="262" font-size="11.5" font-weight="700" fill="var(--text)">$18.0M/г · F/M 1.46×</text>
+<text x="0" y="294" font-size="12" font-weight="700" fill="var(--text)">#56 VVV</text>
+<rect x="92" y="283" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="283" width="34.8" height="14" rx="4" fill="#d97706"/>
+<text x="134.8" y="294" font-size="11.5" font-weight="700" fill="var(--text)">$14.5M/г · F/M 1.65×</text>
+<text x="0" y="326" font-size="12" font-weight="700" fill="var(--text)">#5 BNB</text>
+<rect x="92" y="315" width="280" height="14" rx="4" fill="var(--track)"/>
+<rect x="92" y="315" width="33.8" height="14" rx="4" fill="#16a34a"/>
+<text x="133.8" y="326" font-size="11.5" font-weight="700" fill="var(--text)">$13.7M/г</text>
+</svg>
+    </div>
+  </div>
+
+  <!-- 3-QUESTION ANTI-FAKE FILTER -->
+  <div class="rules">
+    <div class="rule">
+      <b>1. <span class="ru">Куда ушли токены?</span><span class="en">Where did tokens go?</span></b><br>
+      <span class="ru">На <code>0xdead</code> = уничтожены навсегда (CAKE, UNI). На кошелёк команды/Safe = могут вернуться на рынок (ETHFI, VVV).</span>
+      <span class="en">Sent to <code>0xdead</code> = permanently burned (CAKE, UNI). Held in a Safe/Treasury = can be resold (ETHFI, VVV).</span>
+    </div>
+    <div class="rule">
+      <b>2. <span class="ru">Выкуп больше разлоков и эмиссии?</span><span class="en">Does burn exceed unlocks &amp; issuance?</span></b><br>
+      <span class="ru">Если сжигают на $10M, а разлоки/стейкинг печатают на $100M (SOL, AVAX, JUP, CRV) — это инфляция, а не дефляция.</span>
+      <span class="en">If $10M is burned while $100M is issued/unlocked (SOL, AVAX, JUP, CRV), net supply still inflates.</span>
+    </div>
+    <div class="rule">
+      <b>3. <span class="ru">Откуда деньги на выкуп?</span><span class="en">What funds the buyback?</span></b><br>
+      <span class="ru">Из реальных торговых комиссий (HYPE, TRX, CAKE) или из off-chain обещаний биржи без ончейн-проверки (CEX-токены).</span>
+      <span class="en">Recurring on-chain fees (HYPE, TRX, CAKE) vs off-chain exchange disclosures (CEX tokens).</span>
+    </div>
+  </div>
+
+  <!-- BEYOND TOP-100 RPC CASES -->
+  <div class="callout">
+    <b><span class="ru">Важные кейсы за пределами Top-100 (из наших прямых RPC-аудитов):</span><span class="en">Notable Cases Outside Top-100 (From Our Direct RPC Audits):</span></b>
+    <ul style="margin:8px 0 0;padding-left:18px;">
+      <li><b>ETHFI (ether.fi):</b> <span class="ru">выкуп на $1.65M прошёл через CoW Swap, но токены осели на <code>buyback Safe</code> — до стейкеров <code>sETHFI</code> дошло <b>$0</b>.</span><span class="en">$1.65M bought via CoW Swap, but tokens stayed in <code>buyback Safe</code> — <b>$0</b> reached <code>sETHFI</code> stakers.</span></li>
+      <li><b>RAY (Raydium):</b> <span class="ru">12% комиссий идёт на выкуп, но <code>FDV/MCap = 2.06×</code> и доход просел на −27% MoM (статус WAIT).</span><span class="en">12% of fees go to buybacks, but <code>FDV/MCap = 2.06×</code> and revenue fell −27% MoM (WAIT).</span></li>
+      <li><b>CRV (Curve):</b> <span class="ru">RPC-аудит <code>FeeDistributor</code>: реальные выплаты всего <b>$6.4M/г</b> (в 3× ниже DefiLlama), эмиссия <b>$15.3M/г</b> (−$8.9M чистых), 81% <code>veCRV</code> у Convex/StakeDAO/Yearn.</span><span class="en">RPC audit of <code>FeeDistributor</code>: actual payouts only <b>$6.4M/yr</b> (3× below DefiLlama), emissions <b>$15.3M/yr</b> (−$8.9M net), 81% <code>veCRV</code> held by Convex/StakeDAO/Yearn.</span></li>
+    </ul>
+  </div>
+
+  <!-- ROW 2: FULL 100-TOKEN INTERACTIVE TABLE -->
+  <div class="box">
+    <h2><span class="ru">Полная таблица всех 100 активов CoinGecko Top-100 (2026-12-06)</span><span class="en">Full 100-Asset Audit Table — CoinGecko Top-100 (2026-12-06)</span></h2>
+    <div class="tabs">
+      <button class="tab active" data-f="ABC" onclick="filterGrp('ABC')"><span class="ru">Фокус: Группы A + B + C (25)</span><span class="en">Focus: Groups A + B + C (25)</span></button>
+      <button class="tab" data-f="A" onclick="filterGrp('A')"><span class="ru">🟢 Группа A (6)</span><span class="en">🟢 Group A (6)</span></button>
+      <button class="tab" data-f="B" onclick="filterGrp('B')"><span class="ru">🟡 Группа B (11)</span><span class="en">🟡 Group B (11)</span></button>
+      <button class="tab" data-f="C" onclick="filterGrp('C')"><span class="ru">🔴 Группа C (8)</span><span class="en">🔴 Group C (8)</span></button>
+      <button class="tab" data-f="CEX" onclick="filterGrp('CEX')">CEX (8)</button>
+      <button class="tab" data-f="ALL" onclick="filterGrp('ALL')"><span class="ru">Все 100 активов</span><span class="en">All 100 Assets</span></button>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th><span class="ru">Актив</span><span class="en">Asset</span></th>
+          <th><span class="ru">Группа</span><span class="en">Group</span></th>
+          <th>MCap / F/M</th>
+          <th><span class="ru">Выкуп / Burn (год)</span><span class="en">Buyback / Burn (Ann.)</span></th>
+          <th><span class="ru">Механика</span><span class="en">Mechanism</span></th>
+          <th><span class="ru">Честный вывод</span><span class="en">Reality Check</span></th>
+        </tr>
+      </thead>
+      <tbody id="tblBody">
+        <tr data-grp="D2">
+  <td>#1</td>
+  <td><b>BTC</b><br><span class="muted">Bitcoin</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$896,668.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">PoW-сеть, жёсткий лимит 21M BTC (выкупа нет, комиссия идёт майнерам)</span><span class="en">PoW network, hard 21M cap (no buyback; fees go to miners)</span></td>
+  <td><span class="ru">Цифровое золото — ценность через фиксированное предложение, не через buyback</span><span class="en">Digital store of value — scarcity via hard cap, not buyback</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#2</td>
+  <td><b>USDT</b><br><span class="muted">Tether</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$172,545.9M<br><span class="muted">F/M 1.03×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="B">
+  <td>#3</td>
+  <td><b>ETH</b><br><span class="muted">Ethereum</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$172,118.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$127.0M</b><br><span class="muted">FDV/HRev: 1354.9×</span></td>
+  <td><span class="ru">EIP-1559 сжигание базовых комиссий ($127M/г)</span><span class="en">EIP-1559 base fee burn ($127M/yr)</span></td>
+  <td><span class="ru">Сжигание реальное, но при текущем дешёвом газе эмиссия стейкинга (~0.7%/г) выше сжигания — чистой дефляции сейчас нет</span><span class="en">Real burn, but at current low gas fees staking issuance (~0.7%/yr) exceeds burn — currently mildly inflationary</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D1">
+  <td>#4</td>
+  <td><b>USDC</b><br><span class="muted">USDC</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$68,756.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="A">
+  <td>#5</td>
+  <td><b>BNB</b><br><span class="muted">BNB</span></td>
+  <td><span class="badge b-a"><span class="ru">Группа A · Реальный выкуп</span><span class="en">Group A · Real Buyback</span></span></td>
+  <td>$58,229.9M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$13.7M</b><br><span class="muted">FDV/HRev: 4265.9×</span></td>
+  <td><span class="ru">BEP-95 сжигание газа ($13.7M/г) + квартальный Auto-Burn</span><span class="en">BEP-95 real-time gas burn ($13.7M/yr) + quarterly Auto-Burn</span></td>
+  <td><span class="ru">Реальное сокращение предложения (F/M 1.0×), но Auto-Burn зависит от формулы экосистемы</span><span class="en">Real supply reduction (F/M 1.0×); quarterly Auto-Burn supplements on-chain gas burn</span><br><span class="muted">DefiLlama + BNB</span></td>
+</tr><tr data-grp="D2">
+  <td>#6</td>
+  <td><b>XRP</b><br><span class="muted">XRP</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$47,457.5M<br><span class="muted">F/M 1.57×</span></td>
+  <td><b>$0.4M</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Микро-сжигание комиссий XRPL ($0.4M/г против $47.5B MCap)</span><span class="en">Micro fee burn on XRPL ($0.4M/yr vs $47.5B MCap)</span></td>
+  <td><span class="ru">Экономически незначимо (0.0008%/г), при этом F/M 1.57×</span><span class="en">Economically negligible (0.0008%/yr) with F/M 1.57×</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="B">
+  <td>#7</td>
+  <td><b>SOL</b><br><span class="muted">Solana</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$35,213.7M<br><span class="muted">F/M 1.08×</span></td>
+  <td><b>$10.7M</b><br><span class="muted">FDV/HRev: 3538.1×</span></td>
+  <td><span class="ru">Сжигание 50% базовых комиссий ($10.7M/г)</span><span class="en">50% of base transaction fees burned ($10.7M/yr)</span></td>
+  <td><span class="ru">Сжигание символическое против стейкинг-инфляции (~4–5%/г, &gt;$1.5B/г новых SOL)</span><span class="en">Burn ($10.7M/yr) is tiny compared to staking inflation (~4–5%/yr, &gt;$1.5B/yr new SOL)</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D1">
+  <td>#8</td>
+  <td><b>FIGR_HELOC</b><br><span class="muted">Figure Heloc</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$29,526.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="A">
+  <td>#9</td>
+  <td><b>TRX</b><br><span class="muted">TRON</span></td>
+  <td><span class="badge b-a"><span class="ru">Группа A · Реальный выкуп</span><span class="en">Group A · Real Buyback</span></span></td>
+  <td>$24,619.5M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$258.1M</b><br><span class="muted">FDV/HRev: 95.4×</span></td>
+  <td><span class="ru">100% сетевых комиссий за энергию/газ сжигаются ончейн</span><span class="en">100% of network gas/energy fees burned on-chain</span></td>
+  <td><span class="ru">Подтверждено DefiLlama ($258M/г сжигания, F/M 1.0×) — стабильное сжатие предложения</span><span class="en">Verified via DefiLlama ($258M/yr burned, F/M 1.0×) — steady supply contraction</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="A">
+  <td>#10</td>
+  <td><b>HYPE</b><br><span class="muted">Hyperliquid</span></td>
+  <td><span class="badge b-a"><span class="ru">Группа A · Реальный выкуп</span><span class="en">Group A · Real Buyback</span></span></td>
+  <td>$14,594.8M<br><span class="muted">F/M 4.0×</span></td>
+  <td><b>$937.3M</b><br><span class="muted">FDV/HRev: 62.2×</span></td>
+  <td><span class="ru">97–99% комиссий автоматически идут в Assistance Fund на выкуп HYPE</span><span class="en">97–99% of trading fees auto-routed to Assistance Fund for HYPE buybacks</span></td>
+  <td><span class="ru">Самый мощный выкуп на рынке ($937M/г), но дорого: 62× FDV (WAIT, интересно &lt; $30)</span><span class="en">Largest real buyback in crypto ($937M/yr), but priced at 62× FDV (WAIT, target &lt; $30)</span><br><span class="muted">Memo 06.12 + API</span></td>
+</tr><tr data-grp="D2">
+  <td>#11</td>
+  <td><b>ZEC</b><br><span class="muted">Zcash</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$13,820.2M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="CEX">
+  <td>#12</td>
+  <td><b>LEO</b><br><span class="muted">LEO Token</span></td>
+  <td><span class="badge b-cex"><span class="ru">CEX · Off-chain</span><span class="en">CEX · Off-chain</span></span></td>
+  <td>$8,272.8M<br><span class="muted">F/M 1.07×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Выкуп и сжигание из 27% выручки Bitfinex (off-chain)</span><span class="en">Buyback &amp; burn from 27% of Bitfinex revenue (off-chain)</span></td>
+  <td><span class="ru">Зависит от отчётности биржи, не проверяется по DeFi-комиссиям</span><span class="en">Depends on CEX disclosures; not verifiable via on-chain DeFi fees</span><br><span class="muted">CEX Policy</span></td>
+</tr><tr data-grp="D3">
+  <td>#13</td>
+  <td><b>DOGE</b><br><span class="muted">Dogecoin</span></td>
+  <td><span class="badge b-d"><span class="ru">Мемкоин</span><span class="en">Memecoin</span></span></td>
+  <td>$7,293.0M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Мемкоин — нет выручки протокола и реального выкупа</span><span class="en">Memecoin — no protocol revenue or real buyback</span></td>
+  <td><span class="ru">Цена зависит только от внимания и ликвидности</span><span class="en">Price driven solely by attention and liquidity</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D1">
+  <td>#14</td>
+  <td><b>USDS</b><br><span class="muted">USDS</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$6,722.5M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="C">
+  <td>#15</td>
+  <td><b>LINK</b><br><span class="muted">Chainlink</span></td>
+  <td><span class="badge b-c"><span class="ru">Группа C · $0 держателям</span><span class="en">Group C · $0 to Holders</span></span></td>
+  <td>$5,668.4M<br><span class="muted">F/M 1.3×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Инфраструктурный оракул; нет сжигания токена ($0 burn)</span><span class="en">Core oracle infrastructure; no token burn ($0 burn)</span></td>
+  <td><span class="ru">Критически важный продукт, но прямой модели buyback &amp; burn нет (F/M 1.3×)</span><span class="en">Mission-critical product, but no buyback &amp; burn model (F/M 1.3×)</span><br><span class="muted">CoinGecko API</span></td>
+</tr><tr data-grp="CEX">
+  <td>#16</td>
+  <td><b>WBT</b><br><span class="muted">WhiteBIT Coin</span></td>
+  <td><span class="badge b-cex"><span class="ru">CEX · Off-chain</span><span class="en">CEX · Off-chain</span></span></td>
+  <td>$5,522.0M<br><span class="muted">F/M 2.47×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Еженедельное сжигание токена биржи WhiteBIT (off-chain)</span><span class="en">Weekly CEX token burn by WhiteBIT (off-chain)</span></td>
+  <td><span class="ru">Централизованный токен биржи; высокий навес F/M 2.47×</span><span class="en">Centralized exchange token; elevated F/M 2.47× overhang</span><br><span class="muted">CEX Policy</span></td>
+</tr><tr data-grp="D2">
+  <td>#17</td>
+  <td><b>XMR</b><br><span class="muted">Monero</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$5,377.6M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#18</td>
+  <td><b>USDE</b><br><span class="muted">Ethena USDe</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$4,813.2M<br><span class="muted">F/M 0.96×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#19</td>
+  <td><b>ADA</b><br><span class="muted">Cardano</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$4,633.3M<br><span class="muted">F/M 1.2×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.2×)</span><span class="en">Holder revenue near $0 (F/M 1.2×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#20</td>
+  <td><b>DAI</b><br><span class="muted">Dai</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$4,233.5M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#21</td>
+  <td><b>XLM</b><br><span class="muted">Stellar</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$4,078.3M<br><span class="muted">F/M 1.41×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.41×)</span><span class="en">Holder revenue near $0 (F/M 1.41×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="B">
+  <td>#22</td>
+  <td><b>NEAR</b><br><span class="muted">NEAR Protocol</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$3,766.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$1.0M</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Сжигание 70% комиссий за газ ($1.0M/г)</span><span class="en">70% of gas fees burned ($1.0M/yr)</span></td>
+  <td><span class="ru">Сжигание $1M/г полностью перекрывается инфляцией ~5%/г (~$188M/г)</span><span class="en">$1M/yr burn is dwarfed by ~5%/yr staking inflation (~$188M/yr)</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D2">
+  <td>#23</td>
+  <td><b>BCH</b><br><span class="muted">Bitcoin Cash</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$3,424.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#24</td>
+  <td><b>XAUT</b><br><span class="muted">Tether Gold</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$3,038.0M<br><span class="muted">F/M 1.02×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#25</td>
+  <td><b>CC</b><br><span class="muted">Canton</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$2,838.6M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D2">
+  <td>#26</td>
+  <td><b>BTW</b><br><span class="muted">Bitway</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$2,820.2M<br><span class="muted">F/M 10.02×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 10.02×)</span><span class="en">Holder revenue near $0 (F/M 10.02×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#27</td>
+  <td><b>RLUSD</b><br><span class="muted">Ripple USD</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$2,750.8M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#28</td>
+  <td><b>LTC</b><br><span class="muted">Litecoin</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$2,567.5M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#29</td>
+  <td><b>USDG</b><br><span class="muted">Global Dollar</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$2,510.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="B">
+  <td>#30</td>
+  <td><b>AVAX</b><br><span class="muted">Avalanche</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$2,455.3M<br><span class="muted">F/M 1.06×</span></td>
+  <td><b>$6.1M</b><br><span class="muted">FDV/HRev: 422.3×</span></td>
+  <td><span class="ru">100% комиссий сети сжигается ($6.1M/г)</span><span class="en">100% of network fees burned ($6.1M/yr)</span></td>
+  <td><span class="ru">Эмиссия наград валидаторам в десятки раз превышает объём сжигания</span><span class="en">Validator staking emissions vastly exceed fee burn ($6.1M/yr)</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D2">
+  <td>#31</td>
+  <td><b>SUI</b><br><span class="muted">Sui</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$2,379.4M<br><span class="muted">F/M 2.4×</span></td>
+  <td><b>$0.0M</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 2.4×)</span><span class="en">Holder revenue near $0 (F/M 2.4×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#32</td>
+  <td><b>USDY</b><br><span class="muted">Ondo US Dollar Yield</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$2,372.2M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="A">
+  <td>#33</td>
+  <td><b>UNI</b><br><span class="muted">Uniswap</span></td>
+  <td><span class="badge b-a"><span class="ru">Группа A · Реальный выкуп</span><span class="en">Group A · Real Buyback</span></span></td>
+  <td>$2,356.7M<br><span class="muted">F/M 1.46×</span></td>
+  <td><b>$18.0M</b><br><span class="muted">FDV/HRev: 191.0×</span></td>
+  <td><span class="ru">Сжигание UNI на адрес 0xdead (4.81M UNI за 90д в нашем RPC-аудите)</span><span class="en">On-chain UNI burn to 0xdead (4.81M UNI in 90d per our RPC audit)</span></td>
+  <td><span class="ru">Сжигание подтверждено по блокчейну (~1.15 bps), но темп в окт–ноя просел вдвое против сентября</span><span class="en">Burn verified on-chain (~1.15 bps), though Oct–Nov burn pace halved vs September</span><br><span class="muted">RPC Audit 30.11</span></td>
+</tr><tr data-grp="D1">
+  <td>#34</td>
+  <td><b>PYUSD</b><br><span class="muted">PayPal USD</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$2,315.2M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#35</td>
+  <td><b>GRAM</b><br><span class="muted">Gram (prev. Toncoin)</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$2,270.7M<br><span class="muted">F/M 1.82×</span></td>
+  <td><b>$0.4M</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.82×)</span><span class="en">Holder revenue near $0 (F/M 1.82×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#36</td>
+  <td><b>USYC</b><br><span class="muted">Circle USYC</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$2,233.9M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D1">
+  <td>#37</td>
+  <td><b>EURSAFO</b><br><span class="muted">Spiko Amundi Overnight Swap Fund (EUR)</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$2,179.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#38</td>
+  <td><b>HBAR</b><br><span class="muted">Hedera</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$2,176.9M<br><span class="muted">F/M 1.13×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.13×)</span><span class="en">Holder revenue near $0 (F/M 1.13×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#39</td>
+  <td><b>USD1</b><br><span class="muted">USD1</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$2,135.9M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D3">
+  <td>#40</td>
+  <td><b>SHIB</b><br><span class="muted">Shiba Inu</span></td>
+  <td><span class="badge b-d"><span class="ru">Мемкоин</span><span class="en">Memecoin</span></span></td>
+  <td>$1,823.4M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Мемкоин — нет выручки протокола и реального выкупа</span><span class="en">Memecoin — no protocol revenue or real buyback</span></td>
+  <td><span class="ru">Цена зависит только от внимания и ликвидности</span><span class="en">Price driven solely by attention and liquidity</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#41</td>
+  <td><b>TAO</b><br><span class="muted">Bittensor</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$1,765.9M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D2">
+  <td>#42</td>
+  <td><b>CRO</b><br><span class="muted">Cronos</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$1,699.8M<br><span class="muted">F/M 1.91×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.91×)</span><span class="en">Holder revenue near $0 (F/M 1.91×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#43</td>
+  <td><b>PAXG</b><br><span class="muted">PAX Gold</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$1,680.9M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D1">
+  <td>#44</td>
+  <td><b>BUIDL</b><br><span class="muted">BlackRock USD Institutional Digital Liquidity Fund</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$1,660.3M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#45</td>
+  <td><b>QNT</b><br><span class="muted">Quant</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$1,654.3M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#46</td>
+  <td><b>U</b><br><span class="muted">United Stables</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$1,608.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="CEX">
+  <td>#47</td>
+  <td><b>OKB</b><br><span class="muted">OKB</span></td>
+  <td><span class="badge b-cex"><span class="ru">CEX · Off-chain</span><span class="en">CEX · Off-chain</span></span></td>
+  <td>$1,527.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Квартальный Buy-Back &amp; Burn из комиссий OKX (off-chain)</span><span class="en">Quarterly Buy-Back &amp; Burn from OKX spot fees (off-chain)</span></td>
+  <td><span class="ru">F/M 1.0×, но объёмы прибыли биржи не проверяются ончейн</span><span class="en">F/M 1.0×, but underlying CEX profit is not verifiable on-chain</span><br><span class="muted">CEX Policy</span></td>
+</tr><tr data-grp="D1">
+  <td>#48</td>
+  <td><b>OUSD</b><br><span class="muted">Open USD</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$1,484.0M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D1">
+  <td>#49</td>
+  <td><b>USDF</b><br><span class="muted">Falcon USD</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$1,463.6M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D3">
+  <td>#50</td>
+  <td><b>PEPE</b><br><span class="muted">Pepe</span></td>
+  <td><span class="badge b-d"><span class="ru">Мемкоин</span><span class="en">Memecoin</span></span></td>
+  <td>$1,335.0M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Мемкоин — нет выручки протокола и реального выкупа</span><span class="en">Memecoin — no protocol revenue or real buyback</span></td>
+  <td><span class="ru">Цена зависит только от внимания и ликвидности</span><span class="en">Price driven solely by attention and liquidity</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D1">
+  <td>#51</td>
+  <td><b>USDD</b><br><span class="muted">USDD</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$1,326.6M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D1">
+  <td>#52</td>
+  <td><b>BFUSD</b><br><span class="muted">BFUSD</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$1,319.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="C">
+  <td>#53</td>
+  <td><b>AAVE</b><br><span class="muted">Aave</span></td>
+  <td><span class="badge b-c"><span class="ru">Группа C · $0 держателям</span><span class="en">Group C · $0 to Holders</span></span></td>
+  <td>$1,225.1M<br><span class="muted">F/M 1.04×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Выручка протокола ~$194M/г оседает в казне DAO; держателям сейчас $0</span><span class="en">~$194M/yr protocol revenue accrues to DAO Treasury; $0 direct holder flow</span></td>
+  <td><span class="ru">Отличный бизнес ($21.2B депозитов, прошёл стресс-тест 06.12), но стабильного выкупа нет (WAIT)</span><span class="en">Strong lending business ($21.2B supplied, passed 06.12 stress test), but $0 steady holder payout (WAIT)</span><br><span class="muted">Memo 06.12</span></td>
+</tr><tr data-grp="C">
+  <td>#54</td>
+  <td><b>ENA</b><br><span class="muted">Ethena</span></td>
+  <td><span class="badge b-c"><span class="ru">Группа C · $0 держателям</span><span class="en">Group C · $0 to Holders</span></span></td>
+  <td>$1,223.4M<br><span class="muted">F/M 1.1×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">USDe генерирует $237M/г дохода, но fee switch для ENA выключен ($0)</span><span class="en">USDe generates $237M/yr yield, but ENA fee switch is off ($0)</span></td>
+  <td><span class="ru">Весь доход идёт держателям sUSDe и в резервный фонд, а не держателям ENA</span><span class="en">Yield goes to sUSDe holders and reserve fund, not ENA token holders</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D3">
+  <td>#55</td>
+  <td><b>M</b><br><span class="muted">MemeCore</span></td>
+  <td><span class="badge b-d"><span class="ru">Мемкоин</span><span class="en">Memecoin</span></span></td>
+  <td>$1,223.3M<br><span class="muted">F/M 2.36×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Мемкоин — нет выручки протокола и реального выкупа</span><span class="en">Memecoin — no protocol revenue or real buyback</span></td>
+  <td><span class="ru">Цена зависит только от внимания и ликвидности</span><span class="en">Price driven solely by attention and liquidity</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="B">
+  <td>#56</td>
+  <td><b>VVV</b><br><span class="muted">Venice Token</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$1,147.4M<br><span class="muted">F/M 1.65×</span></td>
+  <td><b>$14.5M</b><br><span class="muted">FDV/HRev: 130.2×</span></td>
+  <td><span class="ru">Заявлен выкуп/сжигание ($14.5M/г по DefiLlama)</span><span class="en">Claimed buyback/burn ($14.5M/yr per DefiLlama)</span></td>
+  <td><span class="ru">КРАСНЫЙ ФЛАГ (Base RPC 01.12): в блокчейне 115.3M VVV против 81.3M на CoinGecko ($807M расхождение), 0xdead почти пуст</span><span class="en">RED FLAG (Base RPC 01.12): 115.3M on-chain vs 81.3M CoinGecko ($807M gap), 0xdead nearly empty</span><br><span class="muted">RPC Audit 01.12</span></td>
+</tr><tr data-grp="D2">
+  <td>#57</td>
+  <td><b>ALGO</b><br><span class="muted">Algorand</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$1,127.8M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="CEX">
+  <td>#58</td>
+  <td><b>HTX</b><br><span class="muted">HTX DAO</span></td>
+  <td><span class="badge b-cex"><span class="ru">CEX · Off-chain</span><span class="en">CEX · Off-chain</span></span></td>
+  <td>$1,122.0M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Квартальное сжигание 50% выручки HTX (off-chain)</span><span class="en">Quarterly burn funded by 50% of HTX revenue (off-chain)</span></td>
+  <td><span class="ru">Централизованный учёт, высокая зависимость от биржи</span><span class="en">Centralized accounting; high exchange counterparty risk</span><br><span class="muted">CEX Policy</span></td>
+</tr><tr data-grp="D2">
+  <td>#59</td>
+  <td><b>JST</b><br><span class="muted">JUST</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$1,117.3M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="C">
+  <td>#60</td>
+  <td><b>ONDO</b><br><span class="muted">Ondo</span></td>
+  <td><span class="badge b-c"><span class="ru">Группа C · $0 держателям</span><span class="en">Group C · $0 to Holders</span></span></td>
+  <td>$1,107.8M<br><span class="muted">F/M 2.05×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Крупный RWA-протокол, но токен ONDO — только управление ($0 выплат)</span><span class="en">Leading RWA issuer, but ONDO is governance-only ($0 payout)</span></td>
+  <td><span class="ru">Навес F/M 2.05× при нулевом распределении дохода на токен</span><span class="en">F/M 2.05× unlock overhang with zero fee accrual to token</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="A">
+  <td>#61</td>
+  <td><b>SKY</b><br><span class="muted">Sky</span></td>
+  <td><span class="badge b-a"><span class="ru">Группа A · Реальный выкуп</span><span class="en">Group A · Real Buyback</span></span></td>
+  <td>$1,045.8M<br><span class="muted">F/M 1.01×</span></td>
+  <td><b>$133.1M</b><br><span class="muted">FDV/HRev: 7.9×</span></td>
+  <td><span class="ru">Smart Burn Engine: выкуп и сжигание SKY из излишков USDS/RWA</span><span class="en">Smart Burn Engine: automated SKY buyback &amp; burn from USDS/RWA surplus</span></td>
+  <td><span class="ru">Окупаемость ~8× FDV, F/M 1.01×; риск: 14% SKY выкупили фонды со скидкой −38% (лок до 08.2027)</span><span class="en">~8× FDV/HRev, F/M 1.01×; governance risk: 14% bought by Galaxy/Hermeneutic at −38% (locked to 08.2027)</span><br><span class="muted">DefiLlama + PR 30.11</span></td>
+</tr><tr data-grp="D2">
+  <td>#62</td>
+  <td><b>RAIN</b><br><span class="muted">Rain</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$1,026.5M<br><span class="muted">F/M 1.6×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.6×)</span><span class="en">Holder revenue near $0 (F/M 1.6×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="B">
+  <td>#63</td>
+  <td><b>ASTER</b><br><span class="muted">Aster</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$995.8M<br><span class="muted">F/M 3.02×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Заявлена программа выкупа из комиссий Perp DEX</span><span class="en">Announced Perp DEX fee buyback program</span></td>
+  <td><span class="ru">Огромный навес разлоков: F/M 3.02× ($3.0B FDV vs $1.0B MCap)</span><span class="en">Heavy unlock overhang: F/M 3.02× ($3.0B FDV vs $1.0B MCap)</span><br><span class="muted">CoinGecko API</span></td>
+</tr><tr data-grp="D1">
+  <td>#64</td>
+  <td><b>USDGO</b><br><span class="muted">USDGO</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$956.1M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="CEX">
+  <td>#65</td>
+  <td><b>BGB</b><br><span class="muted">Bitget Token</span></td>
+  <td><span class="badge b-cex"><span class="ru">CEX · Off-chain</span><span class="en">CEX · Off-chain</span></span></td>
+  <td>$900.7M<br><span class="muted">F/M 1.3×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Квартальное сжигание BGB из 20% прибыли Bitget (off-chain)</span><span class="en">Quarterly BGB burn from 20% of Bitget profits (off-chain)</span></td>
+  <td><span class="ru">Реальные транзакции сжигания есть, но источник прибыли — off-chain</span><span class="en">Burn txs exist on-chain, but revenue source is off-chain</span><br><span class="muted">CEX Policy</span></td>
+</tr><tr data-grp="D2">
+  <td>#66</td>
+  <td><b>ICP</b><br><span class="muted">Internet Computer</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$890.8M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D2">
+  <td>#67</td>
+  <td><b>DOT</b><br><span class="muted">Polkadot</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$883.8M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="C">
+  <td>#68</td>
+  <td><b>MORPHO</b><br><span class="muted">Morpho</span></td>
+  <td><span class="badge b-c"><span class="ru">Группа C · $0 держателям</span><span class="en">Group C · $0 to Holders</span></span></td>
+  <td>$882.8M<br><span class="muted">F/M 1.41×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Огромный лендинг (~$9.5B TVL), но fee switch выключен — $0 держателям</span><span class="en">Major lending protocol (~$9.5B TVL), fee switch off — $0 to holders</span></td>
+  <td><span class="ru">Сильные фонды (Ribbit), но пока нет прямого потока на токен (WAIT)</span><span class="en">Strong backers (Ribbit), awaiting governance fee switch activation (WAIT)</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="C">
+  <td>#69</td>
+  <td><b>MNT</b><br><span class="muted">Mantle</span></td>
+  <td><span class="badge b-c"><span class="ru">Группа C · $0 держателям</span><span class="en">Group C · $0 to Holders</span></span></td>
+  <td>$878.1M<br><span class="muted">F/M 1.88×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Крупная казна экосистемы, но $0 системного сжигания MNT</span><span class="en">Large ecosystem treasury, but $0 systematic MNT burn</span></td>
+  <td><span class="ru">F/M 1.88×; нет автоматического выкупа из комиссий</span><span class="en">F/M 1.88×; no automated fee buyback</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D2">
+  <td>#70</td>
+  <td><b>PIEVERSE</b><br><span class="muted">Pieverse</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$851.1M<br><span class="muted">F/M 3.64×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 3.64×)</span><span class="en">Holder revenue near $0 (F/M 3.64×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#71</td>
+  <td><b>USTB</b><br><span class="muted">Invesco Short Duration US Government Securities Fund</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$789.6M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="B">
+  <td>#72</td>
+  <td><b>PUMP</b><br><span class="muted">Pump.fun</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$786.6M<br><span class="muted">F/M 2.33×</span></td>
+  <td><b>$185.7M</b><br><span class="muted">FDV/HRev: 9.9×</span></td>
+  <td><span class="ru">Крупный выкуп PUMP из комиссий ($185.7M/г из $430M комиссий)</span><span class="en">Large PUMP buybacks ($185.7M/yr from $430M fees)</span></td>
+  <td><span class="ru">Мощный поток, НО высокий навес F/M 2.33× и экстремальная зависимость от цикла мемкоинов</span><span class="en">Strong cash flow, BUT heavy F/M 2.33× unlock overhang and high memecoin cycle risk</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D1">
+  <td>#73</td>
+  <td><b>GHO</b><br><span class="muted">GHO</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$763.5M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D2">
+  <td>#74</td>
+  <td><b>WLD</b><br><span class="muted">Worldcoin</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$748.5M<br><span class="muted">F/M 2.62×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 2.62×)</span><span class="en">Holder revenue near $0 (F/M 2.62×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="C">
+  <td>#75</td>
+  <td><b>ARB</b><br><span class="muted">Arbitrum</span></td>
+  <td><span class="badge b-c"><span class="ru">Группа C · $0 держателям</span><span class="en">Group C · $0 to Holders</span></span></td>
+  <td>$747.5M<br><span class="muted">F/M 1.43×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Выручка секвенсора ($7.2M/г) идёт в казну DAO; держателям ARB — $0</span><span class="en">Sequencer revenue ($7.2M/yr) accrues to DAO Treasury; $0 to ARB holders</span></td>
+  <td><span class="ru">Токен управления без выкупа и сжигания (F/M 1.43×)</span><span class="en">Governance-only L2 token with no buyback/burn (F/M 1.43×)</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D2">
+  <td>#76</td>
+  <td><b>NIGHT</b><br><span class="muted">Midnight</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$736.0M<br><span class="muted">F/M 1.45×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.45×)</span><span class="en">Holder revenue near $0 (F/M 1.45×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="CEX">
+  <td>#77</td>
+  <td><b>GT</b><br><span class="muted">Gate</span></td>
+  <td><span class="badge b-cex"><span class="ru">CEX · Off-chain</span><span class="en">CEX · Off-chain</span></span></td>
+  <td>$712.6M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Ежеквартальное сжигание GT биржей Gate.io (off-chain)</span><span class="en">Quarterly GT burn by Gate.io (off-chain)</span></td>
+  <td><span class="ru">F/M 1.0×, но централизованная отчётность биржи</span><span class="en">F/M 1.0×, centralized exchange reporting</span><br><span class="muted">CEX Policy</span></td>
+</tr><tr data-grp="D2">
+  <td>#78</td>
+  <td><b>ETC</b><br><span class="muted">Ethereum Classic</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$706.2M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="B">
+  <td>#79</td>
+  <td><b>JUP</b><br><span class="muted">Jupiter</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$649.1M<br><span class="muted">F/M 2.07×</span></td>
+  <td><b>$49.2M</b><br><span class="muted">FDV/HRev: 27.2×</span></td>
+  <td><span class="ru">Программа выкупа JUP (~$49.2M/г по DefiLlama)</span><span class="en">JUP buyback program (~$49.2M/yr per DefiLlama)</span></td>
+  <td><span class="ru">Ловушка разлоков: F/M 2.07× — разлоки команды и экосистемы перекрывают эффект выкупа</span><span class="en">Unlock trap: F/M 2.07× — team and ecosystem unlocks outweigh buybacks</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="B">
+  <td>#80</td>
+  <td><b>POL</b><br><span class="muted">POL (ex-MATIC)</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$642.8M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$10.4M</b><br><span class="muted">FDV/HRev: 61.6×</span></td>
+  <td><span class="ru">EIP-1559 сжигание комиссий ($10.4M/г)</span><span class="en">EIP-1559 fee burn ($10.4M/yr)</span></td>
+  <td><span class="ru">Инфляция токена POL (~2%/г) превышает текущее сжигание</span><span class="en">POL annual token inflation (~2%/yr) exceeds current fee burn</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D2">
+  <td>#81</td>
+  <td><b>KAS</b><br><span class="muted">Kaspa</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$642.7M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="CEX">
+  <td>#82</td>
+  <td><b>KCS</b><br><span class="muted">KuCoin</span></td>
+  <td><span class="badge b-cex"><span class="ru">CEX · Off-chain</span><span class="en">CEX · Off-chain</span></span></td>
+  <td>$632.7M<br><span class="muted">F/M 1.02×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Ежемесячный выкуп и сжигание 10% прибыли KuCoin (off-chain)</span><span class="en">Monthly buyback &amp; burn of 10% of KuCoin profit (off-chain)</span></td>
+  <td><span class="ru">F/M 1.02×, off-chain отчётность биржи</span><span class="en">F/M 1.02×, off-chain exchange reporting</span><br><span class="muted">CEX Policy</span></td>
+</tr><tr data-grp="D1">
+  <td>#83</td>
+  <td><b>JAAA</b><br><span class="muted">Janus Henderson Anemoy AAA CLO Fund</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$613.0M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="B">
+  <td>#84</td>
+  <td><b>RENDER</b><br><span class="muted">Render</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$576.1M<br><span class="muted">F/M 1.01×</span></td>
+  <td><b>$3.6M</b><br><span class="muted">FDV/HRev: 162.2×</span></td>
+  <td><span class="ru">Модель Burn-Mint Equilibrium ($3.6M/г сжигания)</span><span class="en">Burn-Mint Equilibrium ($3.6M/yr burned)</span></td>
+  <td><span class="ru">Эмиссия нодам и создателям сейчас превышает сжигание</span><span class="en">Node/creator emissions currently exceed burn volume</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D2">
+  <td>#85</td>
+  <td><b>BDX</b><br><span class="muted">Beldex</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$568.3M<br><span class="muted">F/M 1.26×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.26×)</span><span class="en">Holder revenue near $0 (F/M 1.26×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D2">
+  <td>#86</td>
+  <td><b>PI</b><br><span class="muted">Pi Network</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$554.2M<br><span class="muted">F/M 1.54×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.54×)</span><span class="en">Holder revenue near $0 (F/M 1.54×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D2">
+  <td>#87</td>
+  <td><b>LIT</b><br><span class="muted">Lighter</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$544.6M<br><span class="muted">F/M 3.93×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 3.93×)</span><span class="en">Holder revenue near $0 (F/M 3.93×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D2">
+  <td>#88</td>
+  <td><b>ATOM</b><br><span class="muted">Cosmos Hub</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$540.3M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.0×)</span><span class="en">Holder revenue near $0 (F/M 1.0×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D2">
+  <td>#89</td>
+  <td><b>PEARL</b><br><span class="muted">Pearl</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$535.8M<br><span class="muted">F/M 5.24×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 5.24×)</span><span class="en">Holder revenue near $0 (F/M 5.24×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#90</td>
+  <td><b>USD0</b><br><span class="muted">Usual USD</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$535.6M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="C">
+  <td>#91</td>
+  <td><b>STRK</b><br><span class="muted">Starknet</span></td>
+  <td><span class="badge b-c"><span class="ru">Группа C · $0 держателям</span><span class="en">Group C · $0 to Holders</span></span></td>
+  <td>$524.6M<br><span class="muted">F/M 1.29×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Комиссии L2 ($1.0M/г) не распределяются на токен ($0)</span><span class="en">L2 fees ($1.0M/yr) do not accrue to STRK holders ($0)</span></td>
+  <td><span class="ru">Нет механизма выкупа/сжигания</span><span class="en">No buyback or burn mechanism</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="B">
+  <td>#92</td>
+  <td><b>INJ</b><br><span class="muted">Injective</span></td>
+  <td><span class="badge b-b"><span class="ru">Группа B · Ловушка</span><span class="en">Group B · Trap / Offset</span></span></td>
+  <td>$521.9M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$3.0M</b><br><span class="muted">FDV/HRev: 171.1×</span></td>
+  <td><span class="ru">Еженедельный Burn Auction ($3.05M/г)</span><span class="en">Weekly Burn Auction ($3.05M/yr)</span></td>
+  <td><span class="ru">Аукцион работает честно, но стейкинг-инфляция превышает $3M/г сжигания</span><span class="en">Burn auction is real, but staking inflation exceeds $3.05M/yr burn</span><br><span class="muted">DefiLlama API</span></td>
+</tr><tr data-grp="D1">
+  <td>#93</td>
+  <td><b>EURC</b><br><span class="muted">EURC</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$511.8M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D1">
+  <td>#94</td>
+  <td><b>TUSD</b><br><span class="muted">TrueUSD</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$494.0M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="CEX">
+  <td>#95</td>
+  <td><b>NEXO</b><br><span class="muted">NEXO</span></td>
+  <td><span class="badge b-cex"><span class="ru">CEX · Off-chain</span><span class="en">CEX · Off-chain</span></span></td>
+  <td>$493.3M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Периодические программы выкупа платформы Nexo (off-chain)</span><span class="en">Periodic discretionary buybacks by Nexo (off-chain)</span></td>
+  <td><span class="ru">Нерегулярные выкупы по решению компании</span><span class="en">Discretionary corporate buybacks</span><br><span class="muted">CEX Policy</span></td>
+</tr><tr data-grp="D2">
+  <td>#96</td>
+  <td><b>XDC</b><br><span class="muted">XDC Network</span></td>
+  <td><span class="badge b-d"><span class="ru">L1 / Инфра (нет burn)</span><span class="en">L1 / Infra (no burn)</span></span></td>
+  <td>$488.8M<br><span class="muted">F/M 1.91×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">L1 / инфраструктура / утилити-токен без значимого выкупа/сжигания</span><span class="en">L1 / infrastructure / utility token with no material buyback/burn</span></td>
+  <td><span class="ru">Комиссии/выплаты держателям близки к $0 (F/M 1.91×)</span><span class="en">Holder revenue near $0 (F/M 1.91×)</span><br><span class="muted">CoinGecko + DefiLlama</span></td>
+</tr><tr data-grp="D1">
+  <td>#97</td>
+  <td><b>EUTBL</b><br><span class="muted">Spiko EU T-Bills Money Market Fund</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$479.0M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="D3">
+  <td>#98</td>
+  <td><b>币安人生</b><br><span class="muted">币安人生 (BinanceLife)</span></td>
+  <td><span class="badge b-d"><span class="ru">Мемкоин</span><span class="en">Memecoin</span></span></td>
+  <td>$469.8M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Мемкоин — нет выручки протокола и реального выкупа</span><span class="en">Memecoin — no protocol revenue or real buyback</span></td>
+  <td><span class="ru">Цена зависит только от внимания и ликвидности</span><span class="en">Price driven solely by attention and liquidity</span><br><span class="muted">CoinGecko</span></td>
+</tr><tr data-grp="A">
+  <td>#99</td>
+  <td><b>CAKE</b><br><span class="muted">PancakeSwap</span></td>
+  <td><span class="badge b-a"><span class="ru">Группа A · Реальный выкуп</span><span class="en">Group A · Real Buyback</span></span></td>
+  <td>$464.8M<br><span class="muted">F/M 1.03×</span></td>
+  <td><b>$25.1M</b><br><span class="muted">FDV/HRev: 19.1×</span></td>
+  <td><span class="ru">Еженедельный выкуп и сжигание CAKE на 0xdead из комиссий DEX</span><span class="en">Weekly CAKE buyback &amp; permanent burn to 0xdead from DEX fees</span></td>
+  <td><span class="ru">RPC-проверка 01.12: 5.64B CAKE на 0xdead, чистое предложение 334.3M, F/M 1.03×, ~19× FDV</span><span class="en">RPC-verified 01.12: 5.64B CAKE at 0xdead, 334.3M net supply, F/M 1.03×, ~19× FDV</span><br><span class="muted">RPC Audit 01.12</span></td>
+</tr><tr data-grp="D1">
+  <td>#100</td>
+  <td><b>A7A5</b><br><span class="muted">A7A5</span></td>
+  <td><span class="badge b-d"><span class="ru">Стейблкоин / RWA</span><span class="en">Stable / RWA</span></span></td>
+  <td>$456.0M<br><span class="muted">F/M 1.0×</span></td>
+  <td><b>$0</b><br><span class="muted">FDV/HRev: —</span></td>
+  <td><span class="ru">Стейблкоин / золото / токенизированный RWA-фонд</span><span class="en">Stablecoin / tokenized gold / RWA money-market fund</span></td>
+  <td><span class="ru">Привязан к фиату или активу — механика выкупа токена не применима</span><span class="en">Pegged to fiat/asset — token buyback model not applicable</span><br><span class="muted">CoinGecko</span></td>
+</tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+function filterGrp(f) {
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.f === f));
+  document.querySelectorAll('#tblBody tr').forEach(tr => {
+    const g = tr.dataset.grp;
+    const show = (f === 'ALL') || (f === 'ABC' && (g === 'A' || g === 'B' || g === 'C')) || (g === f);
+    tr.style.display = show ? '' : 'none';
+  });
+}
+function toggleLang() {
+  document.body.classList.toggle('lang-en');
+}
+function toggleTheme() {
+  const isDark = document.body.classList.toggle('dark');
+  document.getElementById('themeBtn').textContent = isDark ? '☀️ Light' : '🌙 Dark (Dune)';
+}
+filterGrp('ABC');
+</script>
+</body>
+</html>

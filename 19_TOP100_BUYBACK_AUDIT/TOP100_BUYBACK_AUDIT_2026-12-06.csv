@@ -1,0 +1,101 @@
+rank,symbol,name,group,price,mcap_m,fdv_m,fdv_mcap,fees_ann_m,rev_ann_m,hrev_ann_m,fdv_hrev,src,mech_en,note_en
+1,BTC,Bitcoin,D2,44588.0,896668.13,896668.13,1.0,77.86,0.0,0.0,,CoinGecko + DefiLlama,"PoW network, hard 21M cap (no buyback; fees go to miners)","Digital store of value — scarcity via hard cap, not buyback"
+2,USDT,Tether,D1,0.999234,172545.93,178008.7,1.03,6101.49,6101.49,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+3,ETH,Ethereum,B,1408.2,172118.06,172118.06,1.0,202.85,127.03,127.03,1354.9,DefiLlama API,EIP-1559 base fee burn ($127M/yr),"Real burn, but at current low gas fees staking issuance (~0.7%/yr) exceeds burn — currently mildly inflationary"
+4,USDC,USDC,D1,0.999561,68756.08,68766.28,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+5,BNB,BNB,A,443.0,58229.91,58229.91,1.0,136.47,13.65,13.65,4265.9,DefiLlama + BNB,BEP-95 real-time gas burn ($13.7M/yr) + quarterly Auto-Burn,Real supply reduction (F/M 1.0×); quarterly Auto-Burn supplements on-chain gas burn
+6,XRP,XRP,D2,0.747493,47457.48,74705.88,1.57,0.49,0.49,0.41,,CoinGecko + DefiLlama,Micro fee burn on XRPL ($0.4M/yr vs $47.5B MCap),Economically negligible (0.0008%/yr) with F/M 1.57×
+7,SOL,Solana,B,59.4,35213.73,37928.07,1.08,143.34,10.72,10.72,3538.1,DefiLlama API,50% of base transaction fees burned ($10.7M/yr),"Burn ($10.7M/yr) is tiny compared to staking inflation (~4–5%/yr, >$1.5B/yr new SOL)"
+8,FIGR_HELOC,Figure Heloc,D1,1.065,29526.07,29526.07,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+9,TRX,TRON,A,0.258916,24619.55,24619.82,1.0,258.15,258.15,258.15,95.4,DefiLlama API,100% of network gas/energy fees burned on-chain,"Verified via DefiLlama ($258M/yr burned, F/M 1.0×) — steady supply contraction"
+10,HYPE,Hyperliquid,A,61.45,14594.77,58341.37,4.0,950.0,950.0,937.3,62.2,Memo 06.12 + API,97–99% of trading fees auto-routed to Assistance Fund for HYPE buybacks,"Largest real buyback in crypto ($937M/yr), but priced at 62× FDV (WAIT, target < $30)"
+11,ZEC,Zcash,D2,810.48,13820.19,13820.75,1.0,0.68,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+12,LEO,LEO Token,CEX,8.99,8272.78,8860.8,1.07,0.0,0.0,0.0,,CEX Policy,Buyback & burn from 27% of Bitfinex revenue (off-chain),Depends on CEX disclosures; not verifiable via on-chain DeFi fees
+13,DOGE,Dogecoin,D3,0.04646217,7292.96,7293.2,1.0,0.0,0.0,0.0,,CoinGecko,Memecoin — no protocol revenue or real buyback,Price driven solely by attention and liquidity
+14,USDS,USDS,D1,0.999882,6722.5,6722.5,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+15,LINK,Chainlink,C,7.39,5668.41,7391.81,1.3,0.0,0.0,0.0,,CoinGecko API,Core oracle infrastructure; no token burn ($0 burn),"Mission-critical product, but no buyback & burn model (F/M 1.3×)"
+16,WBT,WhiteBIT Coin,CEX,46.58,5522.01,13652.58,2.47,0.0,0.0,0.0,,CEX Policy,Weekly CEX token burn by WhiteBIT (off-chain),Centralized exchange token; elevated F/M 2.47× overhang
+17,XMR,Monero,D2,285.36,5377.65,5377.65,1.0,1.25,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+18,USDE,Ethena USDe,D1,0.999201,4813.25,4619.78,0.96,237.21,2.31,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+19,ADA,Cardano,D2,0.123282,4633.28,5545.55,1.2,0.54,0.11,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.2×)
+20,DAI,Dai,D1,0.999983,4233.46,4233.46,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+21,XLM,Stellar,D2,0.114876,4078.28,5739.15,1.41,0.29,0.29,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.41×)
+22,NEAR,NEAR Protocol,B,2.87,3766.05,3766.05,1.0,1.07,0.98,0.98,,DefiLlama API,70% of gas fees burned ($1.0M/yr),$1M/yr burn is dwarfed by ~5%/yr staking inflation (~$188M/yr)
+23,BCH,Bitcoin Cash,D2,170.18,3424.06,3424.06,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+24,XAUT,Tether Gold,D1,3755.29,3037.98,3107.16,1.02,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+25,CC,Canton,D2,0.070661,2838.58,2838.58,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+26,BTW,Bitway,D2,2.83,2820.23,28268.86,10.02,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 10.02×)
+27,RLUSD,Ripple USD,D1,0.999899,2750.84,2750.84,1.0,101.9,101.9,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+28,LTC,Litecoin,D2,32.97,2567.5,2567.5,1.0,0.1,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+29,USDG,Global Dollar,D1,1.0,2510.11,2510.11,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+30,AVAX,Avalanche,B,5.5,2455.3,2592.67,1.06,6.14,6.14,6.14,422.3,DefiLlama API,100% of network fees burned ($6.1M/yr),Validator staking emissions vastly exceed fee burn ($6.1M/yr)
+31,SUI,Sui,D2,0.572294,2379.37,5720.12,2.4,1.88,0.01,0.01,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 2.4×)
+32,USDY,Ondo US Dollar Yield,D1,1.15,2372.24,2372.24,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+33,UNI,Uniswap,A,3.89,2356.73,3438.07,1.46,820.0,18.0,18.0,191.0,RPC Audit 30.11,On-chain UNI burn to 0xdead (4.81M UNI in 90d per our RPC audit),"Burn verified on-chain (~1.15 bps), though Oct–Nov burn pace halved vs September"
+34,PYUSD,PayPal USD,D1,0.999967,2315.18,2315.18,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+35,GRAM,Gram (prev. Toncoin),D2,0.782141,2270.68,4140.19,1.82,0.78,0.39,0.39,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.82×)
+36,USYC,Circle USYC,D1,1.15,2233.91,2233.91,1.0,77.18,7.72,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+37,EURSAFO,Spiko Amundi Overnight Swap Fund (EUR),D1,1.1,2179.13,2179.13,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+38,HBAR,Hedera,D2,0.0491605,2176.88,2455.45,1.13,0.16,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.13×)
+39,USD1,USD1,D1,0.998809,2135.86,2135.86,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+40,SHIB,Shiba Inu,D3,3.09e-06,1823.39,1824.19,1.0,0.0,0.0,0.0,,CoinGecko,Memecoin — no protocol revenue or real buyback,Price driven solely by attention and liquidity
+41,TAO,Bittensor,D2,150.61,1765.94,1765.94,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+42,CRO,Cronos,D2,0.0327226,1699.75,3239.74,1.91,0.16,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.91×)
+43,PAXG,PAX Gold,D1,3758.33,1680.9,1680.9,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+44,BUIDL,BlackRock USD Institutional Digital Liquidity Fund,D1,1.0,1660.33,1660.33,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+45,QNT,Quant,D2,113.63,1654.29,1660.69,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+46,U,United Stables,D1,0.999459,1608.14,1608.14,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+47,OKB,OKB,CEX,72.73,1527.1,1527.1,1.0,0.0,0.0,0.0,,CEX Policy,Quarterly Buy-Back & Burn from OKX spot fees (off-chain),"F/M 1.0×, but underlying CEX profit is not verifiable on-chain"
+48,OUSD,Open USD,D1,1.0,1484.04,1484.04,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+49,USDF,Falcon USD,D1,0.995748,1463.59,1463.59,1.0,1.35,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+50,PEPE,Pepe,D3,3.18e-06,1334.95,1334.95,1.0,0.0,0.0,0.0,,CoinGecko,Memecoin — no protocol revenue or real buyback,Price driven solely by attention and liquidity
+51,USDD,USDD,D1,0.999051,1326.62,1327.27,1.0,1.93,1.93,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+52,BFUSD,BFUSD,D1,0.999286,1319.06,1319.06,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+53,AAVE,Aave,C,79.34,1225.11,1269.08,1.04,620.0,193.9,0.0,,Memo 06.12,~$194M/yr protocol revenue accrues to DAO Treasury; $0 direct holder flow,"Strong lending business ($21.2B supplied, passed 06.12 stress test), but $0 steady holder payout (WAIT)"
+54,ENA,Ethena,C,0.09017,1223.4,1349.96,1.1,237.2,2.3,0.0,,DefiLlama API,"USDe generates $237M/yr yield, but ENA fee switch is off ($0)","Yield goes to sUSDe holders and reserve fund, not ENA token holders"
+55,M,MemeCore,D3,0.530347,1223.29,2888.61,2.36,0.0,0.0,0.0,,CoinGecko,Memecoin — no protocol revenue or real buyback,Price driven solely by attention and liquidity
+56,VVV,Venice Token,B,23.23,1147.43,1889.52,1.65,14.51,14.51,14.51,130.2,RPC Audit 01.12,Claimed buyback/burn ($14.5M/yr per DefiLlama),"RED FLAG (Base RPC 01.12): 115.3M on-chain vs 81.3M CoinGecko ($807M gap), 0xdead nearly empty"
+57,ALGO,Algorand,D2,0.124196,1127.76,1127.77,1.0,0.05,0.03,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+58,HTX,HTX DAO,CEX,1.26e-06,1122.0,1122.0,1.0,0.0,0.0,0.0,,CEX Policy,Quarterly burn funded by 50% of HTX revenue (off-chain),Centralized accounting; high exchange counterparty risk
+59,JST,JUST,D2,0.139345,1117.3,1117.3,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+60,ONDO,Ondo,C,0.22755,1107.76,2274.97,2.05,45.0,15.0,0.0,,DefiLlama API,"Leading RWA issuer, but ONDO is governance-only ($0 payout)",F/M 2.05× unlock overhang with zero fee accrual to token
+61,SKY,Sky,A,0.04501569,1045.84,1054.05,1.01,280.0,133.1,133.1,7.9,DefiLlama + PR 30.11,Smart Burn Engine: automated SKY buyback & burn from USDS/RWA surplus,"~8× FDV/HRev, F/M 1.01×; governance risk: 14% bought by Galaxy/Hermeneutic at −38% (locked to 08.2027)"
+62,RAIN,Rain,D2,0.00143668,1026.53,1641.52,1.6,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.6×)
+63,ASTER,Aster,B,0.387029,995.75,3009.16,3.02,0.0,0.0,0.0,,CoinGecko API,Announced Perp DEX fee buyback program,Heavy unlock overhang: F/M 3.02× ($3.0B FDV vs $1.0B MCap)
+64,USDGO,USDGO,D1,1.0,956.08,956.08,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+65,BGB,Bitget Token,CEX,1.29,900.73,1168.23,1.3,0.0,0.0,0.0,,CEX Policy,Quarterly BGB burn from 20% of Bitget profits (off-chain),"Burn txs exist on-chain, but revenue source is off-chain"
+66,ICP,Internet Computer,D2,1.59,890.75,890.75,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+67,DOT,Polkadot,D2,0.515718,883.82,883.82,1.0,0.03,0.03,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+68,MORPHO,Morpho,C,1.25,882.75,1248.66,1.41,180.0,0.0,0.0,,DefiLlama API,"Major lending protocol (~$9.5B TVL), fee switch off — $0 to holders","Strong backers (Ribbit), awaiting governance fee switch activation (WAIT)"
+69,MNT,Mantle,C,0.265144,878.06,1648.82,1.88,0.12,0.12,0.0,,DefiLlama API,"Large ecosystem treasury, but $0 systematic MNT burn",F/M 1.88×; no automated fee buyback
+70,PIEVERSE,Pieverse,D2,3.1,851.14,3097.86,3.64,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 3.64×)
+71,USTB,Invesco Short Duration US Government Securities Fund,D1,11.3,789.61,789.61,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+72,PUMP,Pump.fun,B,0.00224383,786.61,1835.95,2.33,430.03,311.39,185.7,9.9,DefiLlama API,Large PUMP buybacks ($185.7M/yr from $430M fees),"Strong cash flow, BUT heavy F/M 2.33× unlock overhang and high memecoin cycle risk"
+73,GHO,GHO,D1,0.999376,763.52,763.52,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+74,WLD,Worldcoin,D2,0.195987,748.54,1958.49,2.62,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 2.62×)
+75,ARB,Arbitrum,C,0.106939,747.46,1068.15,1.43,7.32,7.15,0.0,,DefiLlama API,Sequencer revenue ($7.2M/yr) accrues to DAO Treasury; $0 to ARB holders,Governance-only L2 token with no buyback/burn (F/M 1.43×)
+76,NIGHT,Midnight,D2,0.04432609,736.05,1063.7,1.45,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.45×)
+77,GT,Gate,CEX,6.1,712.63,712.64,1.0,0.0,0.0,0.0,,CEX Policy,Quarterly GT burn by Gate.io (off-chain),"F/M 1.0×, centralized exchange reporting"
+78,ETC,Ethereum Classic,D2,4.44,706.23,706.23,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+79,JUP,Jupiter,B,0.19566,649.15,1341.86,2.07,13.9,13.9,49.25,27.2,DefiLlama API,JUP buyback program (~$49.2M/yr per DefiLlama),Unlock trap: F/M 2.07× — team and ecosystem unlocks outweigh buybacks
+80,POL,POL (ex-MATIC),B,0.060321,642.76,642.76,1.0,16.45,10.43,10.43,61.6,DefiLlama API,EIP-1559 fee burn ($10.4M/yr),POL annual token inflation (~2%/yr) exceeds current fee burn
+81,KAS,Kaspa,D2,0.02308148,642.71,642.71,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+82,KCS,KuCoin,CEX,4.53,632.66,643.98,1.02,0.0,0.0,0.0,,CEX Policy,Monthly buyback & burn of 10% of KuCoin profit (off-chain),"F/M 1.02×, off-chain exchange reporting"
+83,JAAA,Janus Henderson Anemoy AAA CLO Fund,D1,1.059,612.99,612.99,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+84,RENDER,Render,B,1.035,576.15,582.16,1.01,3.78,3.78,3.59,162.2,DefiLlama API,Burn-Mint Equilibrium ($3.6M/yr burned),Node/creator emissions currently exceed burn volume
+85,BDX,Beldex,D2,0.072151,568.28,717.53,1.26,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.26×)
+86,PI,Pi Network,D2,0.0485733,554.24,852.67,1.54,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.54×)
+87,LIT,Lighter,D2,2.18,544.64,2139.17,3.93,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 3.93×)
+88,ATOM,Cosmos Hub,D2,0.989789,540.3,540.3,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
+89,PEARL,Pearl,D2,1.34,535.78,2808.47,5.24,0.02,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 5.24×)
+90,USD0,Usual USD,D1,0.998589,535.6,535.6,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+91,STRK,Starknet,C,0.066301,524.59,676.75,1.29,1.01,1.01,0.0,,DefiLlama API,L2 fees ($1.0M/yr) do not accrue to STRK holders ($0),No buyback or burn mechanism
+92,INJ,Injective,B,5.22,521.94,521.94,1.0,3.05,3.05,3.05,171.1,DefiLlama API,Weekly Burn Auction ($3.05M/yr),"Burn auction is real, but staking inflation exceeds $3.05M/yr burn"
+93,EURC,EURC,D1,1.077,511.75,511.75,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+94,TUSD,TrueUSD,D1,0.998892,493.97,493.97,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+95,NEXO,NEXO,CEX,0.493302,493.33,493.33,1.0,0.0,0.0,0.0,,CEX Policy,Periodic discretionary buybacks by Nexo (off-chain),Discretionary corporate buybacks
+96,XDC,XDC Network,D2,0.02450462,488.78,932.78,1.91,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.91×)
+97,EUTBL,Spiko EU T-Bills Money Market Fund,D1,1.15,479.04,479.04,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
+98,币安人生,币安人生 (BinanceLife),D3,0.469967,469.8,469.8,1.0,0.0,0.0,0.0,,CoinGecko,Memecoin — no protocol revenue or real buyback,Price driven solely by attention and liquidity
+99,CAKE,PancakeSwap,A,1.3,464.82,479.6,1.03,180.0,25.1,25.1,19.1,RPC Audit 01.12,Weekly CAKE buyback & permanent burn to 0xdead from DEX fees,"RPC-verified 01.12: 5.64B CAKE at 0xdead, 334.3M net supply, F/M 1.03×, ~19× FDV"
+100,A7A5,A7A5,D1,0.01161828,456.03,456.03,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
