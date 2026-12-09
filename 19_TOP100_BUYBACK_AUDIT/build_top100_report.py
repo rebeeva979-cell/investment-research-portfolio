@@ -45,9 +45,9 @@ OVERRIDES = {
         "group": "A",
         "mech_ru": "100% сетевых комиссий за энергию/газ сжигаются ончейн",
         "mech_en": "100% of network gas/energy fees burned on-chain",
-        "note_ru": "Подтверждено DefiLlama ($258M/г сжигания, F/M 1.0×) — стабильное сжатие предложения",
-        "note_en": "Verified via DefiLlama ($258M/yr burned, F/M 1.0×) — steady supply contraction",
-        "src": "DefiLlama API",
+        "note_ru": "Данные агрегатора DefiLlama ($258M/г сжигания, F/M 1.0×) — стабильное сжатие предложения (требует RPC-сверки)",
+        "note_en": "Per DefiLlama aggregator ($258M/yr burned, F/M 1.0×) — steady supply contraction (aggregator only)",
+        "src": "DefiLlama API (agg.)",
     },
     "binancecoin": {
         "group": "A",
@@ -71,10 +71,10 @@ OVERRIDES = {
     "uniswap": {
         "group": "A",
         "fees_m": 820.0,
-        "rev_m": 18.0,
-        "hrev_m": 18.0,
-        "mech_ru": "Сжигание UNI на адрес 0xdead (4.81M UNI за 90д в нашем RPC-аудите)",
-        "mech_en": "On-chain UNI burn to 0xdead (4.81M UNI in 90d per our RPC audit)",
+        "rev_m": 74.8,
+        "hrev_m": 74.8,
+        "mech_ru": "Сжигание UNI на адрес 0xdead (4.81M UNI за 90д ≈ $18.7M/90д × 4 = $74.8M/г)",
+        "mech_en": "On-chain UNI burn to 0xdead (4.81M UNI in 90d ≈ $18.7M/90d × 4 = $74.8M/yr)",
         "note_ru": "Сжигание подтверждено по блокчейну (~1.15 bps), но темп в окт–ноя просел вдвое против сентября",
         "note_en": "Burn verified on-chain (~1.15 bps), though Oct–Nov burn pace halved vs September",
         "src": "RPC Audit 30.11",
@@ -120,8 +120,8 @@ OVERRIDES = {
         "group": "B",
         "mech_ru": "Программа выкупа JUP (~$49.2M/г по DefiLlama)",
         "mech_en": "JUP buyback program (~$49.2M/yr per DefiLlama)",
-        "note_ru": "Ловушка разлоков: F/M 2.07× — разлоки команды и экосистемы перекрывают эффект выкупа",
-        "note_en": "Unlock trap: F/M 2.07× — team and ecosystem unlocks outweigh buybacks",
+        "note_ru": "Ловушка разлоков (F/M 2.07×) + аномалия агрегатора DefiLlama (HRev $49.2M > Fees $13.9M — рассинхрон слагов)",
+        "note_en": "Unlock trap (F/M 2.07×) + DefiLlama aggregator anomaly (HRev $49.2M > Fees $13.9M — slug mismatch)",
         "src": "DefiLlama API",
     },
     "venice-token": {
@@ -382,7 +382,7 @@ def build_top_burn_svg(rows: list[dict]) -> str:
     col_map = {"A": "#16a34a", "B": "#d97706", "C": "#dc2626"}
     parts = [
         f'<svg viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="Топ-10 протоколов Top-100 по годовому сжиганию и выкупу">',
-        '<text x="0" y="13" font-size="11" fill="var(--muted)">Зелёный = Группа A (чистый выкуп/сжигание) · Жёлтый = Группа B (ловушка инфляции/разлоков)</text>',
+        '<text x="0" y="13" font-size="11" fill="var(--muted)">Нелинейная шкала √ (для читаемости малых протоколов) · Зелёный = Группа A · Жёлтый = Группа B</text>',
     ]
     for i, r in enumerate(top):
         y = top_pad + i * row_h

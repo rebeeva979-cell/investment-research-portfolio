@@ -7,7 +7,7 @@ rank,symbol,name,group,price,mcap_m,fdv_m,fdv_mcap,fees_ann_m,rev_ann_m,hrev_ann
 6,XRP,XRP,D2,0.747493,47457.48,74705.88,1.57,0.49,0.49,0.41,,CoinGecko + DefiLlama,Micro fee burn on XRPL ($0.4M/yr vs $47.5B MCap),Economically negligible (0.0008%/yr) with F/M 1.57×
 7,SOL,Solana,B,59.4,35213.73,37928.07,1.08,143.34,10.72,10.72,3538.1,DefiLlama API,50% of base transaction fees burned ($10.7M/yr),"Burn ($10.7M/yr) is tiny compared to staking inflation (~4–5%/yr, >$1.5B/yr new SOL)"
 8,FIGR_HELOC,Figure Heloc,D1,1.065,29526.07,29526.07,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
-9,TRX,TRON,A,0.258916,24619.55,24619.82,1.0,258.15,258.15,258.15,95.4,DefiLlama API,100% of network gas/energy fees burned on-chain,"Verified via DefiLlama ($258M/yr burned, F/M 1.0×) — steady supply contraction"
+9,TRX,TRON,A,0.258916,24619.55,24619.82,1.0,258.15,258.15,258.15,95.4,DefiLlama API (agg.),100% of network gas/energy fees burned on-chain,"Per DefiLlama aggregator ($258M/yr burned, F/M 1.0×) — steady supply contraction (aggregator only)"
 10,HYPE,Hyperliquid,A,61.45,14594.77,58341.37,4.0,950.0,950.0,937.3,62.2,Memo 06.12 + API,97–99% of trading fees auto-routed to Assistance Fund for HYPE buybacks,"Largest real buyback in crypto ($937M/yr), but priced at 62× FDV (WAIT, target < $30)"
 11,ZEC,Zcash,D2,810.48,13820.19,13820.75,1.0,0.68,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
 12,LEO,LEO Token,CEX,8.99,8272.78,8860.8,1.07,0.0,0.0,0.0,,CEX Policy,Buyback & burn from 27% of Bitfinex revenue (off-chain),Depends on CEX disclosures; not verifiable via on-chain DeFi fees
@@ -31,7 +31,7 @@ rank,symbol,name,group,price,mcap_m,fdv_m,fdv_mcap,fees_ann_m,rev_ann_m,hrev_ann
 30,AVAX,Avalanche,B,5.5,2455.3,2592.67,1.06,6.14,6.14,6.14,422.3,DefiLlama API,100% of network fees burned ($6.1M/yr),Validator staking emissions vastly exceed fee burn ($6.1M/yr)
 31,SUI,Sui,D2,0.572294,2379.37,5720.12,2.4,1.88,0.01,0.01,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 2.4×)
 32,USDY,Ondo US Dollar Yield,D1,1.15,2372.24,2372.24,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
-33,UNI,Uniswap,A,3.89,2356.73,3438.07,1.46,820.0,18.0,18.0,191.0,RPC Audit 30.11,On-chain UNI burn to 0xdead (4.81M UNI in 90d per our RPC audit),"Burn verified on-chain (~1.15 bps), though Oct–Nov burn pace halved vs September"
+33,UNI,Uniswap,A,3.89,2356.73,3438.07,1.46,820.0,74.8,74.8,46.0,RPC Audit 30.11,On-chain UNI burn to 0xdead (4.81M UNI in 90d ≈ $18.7M/90d × 4 = $74.8M/yr),"Burn verified on-chain (~1.15 bps), though Oct–Nov burn pace halved vs September"
 34,PYUSD,PayPal USD,D1,0.999967,2315.18,2315.18,1.0,0.0,0.0,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
 35,GRAM,Gram (prev. Toncoin),D2,0.782141,2270.68,4140.19,1.82,0.78,0.39,0.39,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.82×)
 36,USYC,Circle USYC,D1,1.15,2233.91,2233.91,1.0,77.18,7.72,0.0,,CoinGecko,Stablecoin / tokenized gold / RWA money-market fund,Pegged to fiat/asset — token buyback model not applicable
@@ -77,7 +77,7 @@ rank,symbol,name,group,price,mcap_m,fdv_m,fdv_mcap,fees_ann_m,rev_ann_m,hrev_ann
 76,NIGHT,Midnight,D2,0.04432609,736.05,1063.7,1.45,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.45×)
 77,GT,Gate,CEX,6.1,712.63,712.64,1.0,0.0,0.0,0.0,,CEX Policy,Quarterly GT burn by Gate.io (off-chain),"F/M 1.0×, centralized exchange reporting"
 78,ETC,Ethereum Classic,D2,4.44,706.23,706.23,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
-79,JUP,Jupiter,B,0.19566,649.15,1341.86,2.07,13.9,13.9,49.25,27.2,DefiLlama API,JUP buyback program (~$49.2M/yr per DefiLlama),Unlock trap: F/M 2.07× — team and ecosystem unlocks outweigh buybacks
+79,JUP,Jupiter,B,0.19566,649.15,1341.86,2.07,13.9,13.9,49.25,27.2,DefiLlama API,JUP buyback program (~$49.2M/yr per DefiLlama),Unlock trap (F/M 2.07×) + DefiLlama aggregator anomaly (HRev $49.2M > Fees $13.9M — slug mismatch)
 80,POL,POL (ex-MATIC),B,0.060321,642.76,642.76,1.0,16.45,10.43,10.43,61.6,DefiLlama API,EIP-1559 fee burn ($10.4M/yr),POL annual token inflation (~2%/yr) exceeds current fee burn
 81,KAS,Kaspa,D2,0.02308148,642.71,642.71,1.0,0.0,0.0,0.0,,CoinGecko + DefiLlama,L1 / infrastructure / utility token with no material buyback/burn,Holder revenue near $0 (F/M 1.0×)
 82,KCS,KuCoin,CEX,4.53,632.66,643.98,1.02,0.0,0.0,0.0,,CEX Policy,Monthly buyback & burn of 10% of KuCoin profit (off-chain),"F/M 1.02×, off-chain exchange reporting"
