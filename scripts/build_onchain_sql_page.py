@@ -14,14 +14,19 @@ ETHFI_SQL = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/06_PORTFOL
 UNI_SQL = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/06_PORTFOLIO_CAREER/grants/DUNE_SQL_01_UNI_BURN_VS_TIMELOCK_V2_VERIFIED.sql")
 ETHFI_PY = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/04_ETHFI/verify_ethfi_buybacks_rpc.py")
 USDC_PY = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/04_ETHFI/verify_ethfi_usdc_funding_rpc.py")
+UNI_PY = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/06_PORTFOLIO_CAREER/grants/verify_uni_burns_rpc.py")
 
 # Copy SQL & sanitized Python verifiers (replace local absolute path with Path('.'))
 shutil.copyfile(ETHFI_SQL, SQL_DIR / "DUNE_SQL_02_ETHFI_COW_BUYBACKS_V2_VERIFIED.sql")
 shutil.copyfile(UNI_SQL, SQL_DIR / "DUNE_SQL_01_UNI_BURN_VS_TIMELOCK_V2_VERIFIED.sql")
-for src_py, dst_name in [(ETHFI_PY, "verify_ethfi_buybacks_rpc.py"), (USDC_PY, "verify_ethfi_usdc_funding_rpc.py")]:
-    txt = src_py.read_text(encoding="utf-8").replace(
-        'Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/04_ETHFI")', 'Path(".")'
-    )
+for src_py, dst_name in [
+    (ETHFI_PY, "verify_ethfi_buybacks_rpc.py"),
+    (USDC_PY, "verify_ethfi_usdc_funding_rpc.py"),
+    (UNI_PY, "verify_uni_burns_rpc.py"),
+]:
+    txt = src_py.read_text(encoding="utf-8")
+    txt = txt.replace('Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/04_ETHFI")', 'Path(".")')
+    txt = txt.replace('Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/06_PORTFOLIO_CAREER/grants")', 'Path(".")')
     (SQL_DIR / dst_name).write_text(txt, encoding="utf-8")
 
 # Build ETHFI inline SVG from verified daily CSV
@@ -177,6 +182,7 @@ html = f"""<!doctype html>
       <a class="btn" href="sql/DUNE_SQL_01_UNI_BURN_VS_TIMELOCK_V2_VERIFIED.sql" target="_blank">SQL V2: UNI Burn vs Timelock (.sql)</a>
       <a class="btn" href="sql/verify_ethfi_buybacks_rpc.py" target="_blank">Python RPC: ETHFI Leg (.py)</a>
       <a class="btn" href="sql/verify_ethfi_usdc_funding_rpc.py" target="_blank">Python RPC: USDC Funding Leg (.py)</a>
+      <a class="btn" href="sql/verify_uni_burns_rpc.py" target="_blank">Python Archive RPC: UNI Burns (.py)</a>
     </div>
 
     <h2>1. ether.fi (ETHFI) Buyback Safe — Block #26626766 (2026-09-08 → 2026-12-14)</h2>
@@ -234,17 +240,46 @@ html = f"""<!doctype html>
       </table>
     </div>
 
-    <h2 style="margin-top:42px">2. Uniswap (UNI) Supply, Effective Burn &amp; L1 Bridge Escrow — Block #26626966</h2>
-    <p class="dim">Token: <code>0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984</code> · Direct Ethereum RPC <code>eth_call</code> snapshot (2026-12-14)</p>
+    <h2 style="margin-top:42px">2. Uniswap (UNI) Supply, Archive RPC Burn Pace &amp; L1 Bridge Escrow — Block #26628166</h2>
+    <p class="dim">Token: <code>0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984</code> · Direct Ethereum Archive RPC <code>eth_call</code> + <code>eth_getLogs</code> (2026-12-14)</p>
+    <div class="note-box">
+      <span class="ru"><strong>Primary RPC vs Aggregator Catch:</strong> агрегатор DefiLlama показывал 7д burn UNI всего <code>$1.04M</code> (−36% к 30д), но прямой архивный RPC по <code>0xdead</code> доказал <strong>ускорение сжигания в декабре</strong>: <code>452,000 UNI</code> за 7д (<code>~$1.81M</code>, недоучёт агрегатора −42%!) и <code>1,036,000 UNI</code> за 14д декабря (<code>74k UNI/день</code> против <code>39k/день</code> в окт–ноя), при этом батчи по <code>2,000 UNI</code> идут напрямую с мостов <strong>Base</strong> и <strong>Arbitrum</strong>. За последние 60д из Timelock вышло <code>0 UNI</code> (за 90д: <code>−5.0M UNI</code> в сен–окт).</span>
+      <span class="en"><strong>Primary RPC vs Aggregator Catch:</strong> DefiLlama reported UNI 7d holder revenue at <code>$1.04M</code> (−36% vs 30d), but direct Archive RPC on <code>0xdead</code> proves <strong>December burn acceleration</strong>: <code>452,000 UNI</code> in 7d (<code>~$1.81M</code> — 42% aggregator undercount!) and <code>1,036,000 UNI</code> in Dec 1–14 (<code>74k UNI/day</code> vs <code>39k/day</code> in Oct–Nov), with <code>2,000 UNI</code> batches arriving directly via <strong>Base</strong> and <strong>Arbitrum</strong> L1 bridges. Timelock outflow was <code>0 UNI</code> over the last 60d (<code>−5.0M UNI</code> over 90d).</span>
+    </div>
     <div class="tbl-wrap">
       <table class="data">
-        <thead><tr><th>Supply Category</th><th>Ethereum L1 Address</th><th style="text-align:right">Balance (UNI)</th><th style="text-align:right">% of Total</th><th>Classification Rule</th></tr></thead>
+        <thead><tr><th>Window</th><th>Period (Archive Blocks)</th><th style="text-align:right">Exact Burned UNI</th><th style="text-align:right">Daily Avg (UNI/d)</th><th style="text-align:right">Annualized (UNI/yr)</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Last 7d</strong></td><td class="mono">2026-12-07 → 2026-12-14</td><td class="num"><strong>452,000</strong></td><td class="num">64,571</td><td class="num">23.57M</td></tr>
+          <tr><td><strong>Last 14d (Dec 1–14)</strong></td><td class="mono">2026-11-30 → 2026-12-14</td><td class="num"><strong>1,036,000</strong></td><td class="num"><strong>74,000</strong></td><td class="num"><strong>27.01M</strong></td></tr>
+          <tr><td><strong>Last 30d</strong></td><td class="mono">2026-11-14 → 2026-12-14</td><td class="num"><strong>1,732,000</strong></td><td class="num">57,733</td><td class="num">21.07M</td></tr>
+          <tr><td>Prior 30d (30–60d)</td><td class="mono">2026-10-15 → 2026-11-14</td><td class="num">1,174,000</td><td class="num">39,133</td><td class="num">14.28M</td></tr>
+          <tr><td>60–90d ago</td><td class="mono">2026-09-15 → 2026-10-15</td><td class="num">1,568,000</td><td class="num">52,267</td><td class="num">19.08M</td></tr>
+          <tr><td><strong>Total 90d</strong></td><td class="mono">2026-09-15 → 2026-12-14</td><td class="num"><strong>4,474,000</strong></td><td class="num">49,711</td><td class="num">18.14M</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tbl-wrap">
+      <table class="data">
+        <thead><tr><th>Supply Category (Block #26628166)</th><th>Ethereum L1 Address</th><th style="text-align:right">Balance (UNI)</th><th style="text-align:right">% of Total</th><th>Classification Rule</th></tr></thead>
         <tbody>
           <tr><td><strong>Canonical <code>totalSupply</code></strong></td><td class="mono">0x1f98…f984</td><td class="num"><strong>1,000,000,000.00</strong></td><td class="num">100.00%</td><td>ERC-20 denominator (unchanged by <code>0xdead</code>)</td></tr>
-          <tr><td><strong>Effective Burn (<code>0xdead</code>)</strong></td><td class="mono">0x0000…dEaD</td><td class="num"><strong>115,787,581.21</strong></td><td class="num"><strong>11.58%</strong></td><td>Irreversibly removed from circulation</td></tr>
-          <tr><td><strong>Governance Timelock (DAO)</strong></td><td class="mono">0x1a9C…35BC</td><td class="num"><strong>262,247,996.31</strong></td><td class="num"><strong>26.22%</strong></td><td>DAO treasury (NOT burn, NOT new issuance)</td></tr>
-          <tr><td><strong>Non-Burned Outside Timelock</strong></td><td class="mono">Total − 0xdead − Timelock</td><td class="num"><strong>621,964,422.48</strong></td><td class="num"><strong>62.20%</strong></td><td>Market + L1 bridge escrows + contracts</td></tr>
-          <tr><td>↳ 4 Major L1 Bridge Escrows (Arb, Base, Polygon, OP)</td><td class="mono">4 verified gateways</td><td class="num">1,867,343.25</td><td class="num">0.19%</td><td>Do NOT double-count L1 escrow + L2 wrapped</td></tr>
+          <tr><td><strong>Effective Burn (<code>0xdead</code>)</strong></td><td class="mono">0x0000…dEaD</td><td class="num"><strong>115,827,581.21</strong></td><td class="num"><strong>11.58%</strong></td><td>Irreversibly removed from circulation</td></tr>
+          <tr><td><strong>Governance Timelock (DAO)</strong></td><td class="mono">0x1a9C…35BC</td><td class="num"><strong>262,247,996.31</strong></td><td class="num"><strong>26.22%</strong></td><td>DAO treasury (0 UNI out in 60d; −5.0M in 90d)</td></tr>
+          <tr><td><strong>Non-Burned Outside Timelock</strong></td><td class="mono">Total − 0xdead − Timelock</td><td class="num"><strong>621,924,422.48</strong></td><td class="num"><strong>62.19%</strong></td><td>Market + L1 bridge escrows + contracts</td></tr>
+          <tr><td>↳ 4 Major L1 Bridge Escrows (Arb, Base, Polygon, OP)</td><td class="mono">4 verified gateways</td><td class="num">1,837,343.25</td><td class="num">0.18%</td><td>Do NOT double-count L1 escrow + L2 wrapped</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3><span class="ru">Примеры свежих транзакций сжигания UNI → 0xdead (14.12.2026, Etherscan)</span><span class="en">Sample of Latest UNI → 0xdead Burn Transactions (2026-12-14, Etherscan)</span></h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <thead><tr><th>UTC Time</th><th>Block</th><th style="text-align:right">Burned UNI</th><th>Burn Source (`from`)</th><th>Etherscan Tx</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">2026-12-14 08:06:11</td><td class="mono">26627210</td><td class="num"><strong>2,000.00</strong></td><td class="mono">Base L1 Bridge (0x3154…2c35)</td><td class="mono"><a href="https://etherscan.io/tx/0x68e3c1466beb8a439dc3a7c92161bdc62e2987d3f06f81f4ab98aa84e452cfe3" target="_blank" rel="noopener">0x68e3c146…52cfe3</a></td></tr>
+          <tr><td class="mono">2026-12-14 08:05:59</td><td class="mono">26627209</td><td class="num"><strong>2,000.00</strong></td><td class="mono">Base L1 Bridge (0x3154…2c35)</td><td class="mono"><a href="https://etherscan.io/tx/0x3e871ac015fae292bfb4b1fe7f233682855bb159dca0b54265ef6f8aaeebd3c1" target="_blank" rel="noopener">0x3e871ac0…ebd3c1</a></td></tr>
+          <tr><td class="mono">2026-12-14 08:04:35</td><td class="mono">26627202</td><td class="num"><strong>2,000.00</strong></td><td class="mono">Arbitrum L1 Gateway (0xa3a7…0eec)</td><td class="mono"><a href="https://etherscan.io/tx/0x8604c8d23e0e5029c0086f91877949382a24dcdd782e5eceed1ef49a4035dad4" target="_blank" rel="noopener">0x8604c8d2…35dad4</a></td></tr>
+          <tr><td class="mono">2026-12-14 08:03:59</td><td class="mono">26627199</td><td class="num"><strong>2,000.00</strong></td><td class="mono">L1 Collector (0x8500…6da0)</td><td class="mono"><a href="https://etherscan.io/tx/0x22ea69e7c40571ab8e10cc26cde58e6484c284049eda0e5413ce1ca5ec08aaf9" target="_blank" rel="noopener">0x22ea69e7…08aaf9</a></td></tr>
         </tbody>
       </table>
     </div>
