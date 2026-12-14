@@ -12,10 +12,17 @@ SQL_DIR.mkdir(parents=True, exist_ok=True)
 ETHFI_CSV = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/04_ETHFI/ethfi_buyback_safe_daily_sql_2026-12-14.csv")
 ETHFI_SQL = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/06_PORTFOLIO_CAREER/grants/DUNE_SQL_02_ETHFI_COW_BUYBACKS_V2_VERIFIED.sql")
 UNI_SQL = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/06_PORTFOLIO_CAREER/grants/DUNE_SQL_01_UNI_BURN_VS_TIMELOCK_V2_VERIFIED.sql")
+ETHFI_PY = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/04_ETHFI/verify_ethfi_buybacks_rpc.py")
+USDC_PY = Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/04_ETHFI/verify_ethfi_usdc_funding_rpc.py")
 
-# Copy SQL files (clean public names)
+# Copy SQL & sanitized Python verifiers (replace local absolute path with Path('.'))
 shutil.copyfile(ETHFI_SQL, SQL_DIR / "DUNE_SQL_02_ETHFI_COW_BUYBACKS_V2_VERIFIED.sql")
 shutil.copyfile(UNI_SQL, SQL_DIR / "DUNE_SQL_01_UNI_BURN_VS_TIMELOCK_V2_VERIFIED.sql")
+for src_py, dst_name in [(ETHFI_PY, "verify_ethfi_buybacks_rpc.py"), (USDC_PY, "verify_ethfi_usdc_funding_rpc.py")]:
+    txt = src_py.read_text(encoding="utf-8").replace(
+        'Path("/home/nikolay/Documents/codex/01-PROEKTY/INVESTCLUB/04_ETHFI")', 'Path(".")'
+    )
+    (SQL_DIR / dst_name).write_text(txt, encoding="utf-8")
 
 # Build ETHFI inline SVG from verified daily CSV
 rows = []
@@ -167,19 +174,19 @@ html = f"""<!doctype html>
 
     <div class="sql-links">
       <a class="btn primary" href="sql/DUNE_SQL_02_ETHFI_COW_BUYBACKS_V2_VERIFIED.sql" target="_blank">SQL V2: ETHFI Buyback Safe (.sql)</a>
-      <a class="btn" href="sql/DUNE_SQL_01_UNI_BURN_VS_TIMELOCK_V2_VERIFIED.sql" target="_blank">SQL V2: UNI Burn vs Timelock &amp; Bridges (.sql)</a>
-      <a class="btn" href="ethfi.html"><span class="ru">Полный кейс ETHFI</span><span class="en">Full ETHFI Case</span></a>
-      <a class="btn" href="uni.html"><span class="ru">Полный кейс UNI</span><span class="en">Full UNI Case</span></a>
+      <a class="btn" href="sql/DUNE_SQL_01_UNI_BURN_VS_TIMELOCK_V2_VERIFIED.sql" target="_blank">SQL V2: UNI Burn vs Timelock (.sql)</a>
+      <a class="btn" href="sql/verify_ethfi_buybacks_rpc.py" target="_blank">Python RPC: ETHFI Leg (.py)</a>
+      <a class="btn" href="sql/verify_ethfi_usdc_funding_rpc.py" target="_blank">Python RPC: USDC Funding Leg (.py)</a>
     </div>
 
     <h2>1. ether.fi (ETHFI) Buyback Safe — Block #26626766 (2026-09-08 → 2026-12-14)</h2>
     <p class="dim">Safe: <code>0x43f4ca92f7f378bcdcf1508b866b5b6c47d6408c</code> · Token: <code>0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB</code></p>
 
     <div class="sql-kpis">
-      <div class="sql-kpi"><div class="lbl">CoW Buybacks (824 txs)</div><div class="val" style="color:#38bdf8">4.28M ETHFI</div><div class="sub">$2.15M covered · 91 events NULL price</div></div>
-      <div class="sql-kpi"><div class="lbl">Sent to sETHFI / Burn</div><div class="val" style="color:#ef4444">0 ETHFI</div><div class="sub">0xdead total balance: 0.67 ETHFI</div></div>
-      <div class="sql-kpi"><div class="lbl">Routed to Ops EOA + LZ</div><div class="val" style="color:#f59e0b">4.39M ETHFI</div><div class="sub">3.40M Ops EOA · 0.99M LayerZero</div></div>
-      <div class="sql-kpi"><div class="lbl">RPC Reconciliation Diff</div><div class="val" style="color:#10b981">0.000000</div><div class="sub">Logs net = Live RPC = 59,205.25 ETHFI</div></div>
+      <div class="sql-kpi"><div class="lbl">Exact On-Chain CoW Spend</div><div class="val" style="color:#38bdf8">$2.44M USDC</div><div class="sub">4.28M ETHFI · VWAP $0.5697 (0% NULL)</div></div>
+      <div class="sql-kpi"><div class="lbl">USDC Funded → Non-CoW Out</div><div class="val" style="color:#a78bfa">$3.42M → $950k</div><div class="sub">98.2% from Funding Safe · 27.8% non-CoW</div></div>
+      <div class="sql-kpi"><div class="lbl">Sent to sETHFI / Burn</div><div class="val" style="color:#ef4444">0 ETHFI</div><div class="sub">3.40M Ops EOA · 0.99M LayerZero</div></div>
+      <div class="sql-kpi"><div class="lbl">Dual RPC Diff (ETHFI &amp; USDC)</div><div class="val" style="color:#10b981">0.000000</div><div class="sub">ETHFI 59,205.25 · USDC $28,045.30</div></div>
     </div>
 
     <div class="chart-box">
@@ -203,6 +210,20 @@ html = f"""<!doctype html>
       <svg viewBox="0 0 960 230" width="100%" height="auto">
         {''.join(dest_svg)}
       </svg>
+    </div>
+
+    <h3><span class="ru">1B. Источники финансирования байбеков — полная сверка USDC (блок #26628137, Diff = $0.000000)</span><span class="en">1B. Buyback Funding Source — Full USDC Leg Reconciliation (Block #26628137, Diff = $0.000000)</span></h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <thead><tr><th>USDC Flow Class</th><th>Counterparty</th><th style="text-align:right">Events</th><th style="text-align:right">Total USDC</th><th>Analytical Meaning</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Inflow: Funding Safe</strong></td><td class="mono">0xf40b…7021</td><td class="num">16</td><td class="num"><strong>$3,355,229.08</strong></td><td>98.24% of all USDC funding (Sep 9 – Dec 7)</td></tr>
+          <tr><td>Inflow: Other / Ops EOA</td><td class="mono">0x01e4…d601 + 0x9eac…843f</td><td class="num">18</td><td class="num">$60,100.01</td><td>Supplemental transfers</td></tr>
+          <tr><td><strong>Outflow: CoW Settlement</strong></td><td class="mono">0x9008…ab41</td><td class="num">826</td><td class="num"><strong>$2,437,083.79</strong></td><td>Exact 100% on-chain buyback spend (VWAP $0.5697/ETHFI)</td></tr>
+          <tr><td><strong>Outflow: Non-CoW Address</strong></td><td class="mono">0xa7b1…be29</td><td class="num">17</td><td class="num"><strong>$950,200.00</strong></td><td>27.8% of funded USDC did NOT buy ETHFI via CoW</td></tr>
+          <tr><td><strong>Remaining USDC (Live RPC)</strong></td><td class="mono">0x43f4…408c</td><td class="num">—</td><td class="num"><strong>$28,045.30</strong></td><td>Logs net == Live RPC <code>balanceOf</code> (Diff = <code>$0.000000</code>)</td></tr>
+        </tbody>
+      </table>
     </div>
 
     <h3><span class="ru">Выборка 10 последних транзакций выкупа (ручная сверка на Etherscan)</span><span class="en">Sample of 10 Latest CoW Buyback Transactions (Manual Etherscan Audit)</span></h3>
