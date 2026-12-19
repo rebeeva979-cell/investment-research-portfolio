@@ -345,7 +345,11 @@ CASES = [
 
 def main() -> None:
     for c in CASES:
-        (DOCS / c["file"]).write_text(page(c), encoding="utf-8")
+        if c["ticker"] == "LYFT":
+            content = (ROOT / "scripts" / "templates" / "lyft-current.html").read_text(encoding="utf-8")
+        else:
+            content = page(c)
+        (DOCS / c["file"]).write_text(content, encoding="utf-8")
         print("wrote", DOCS / c["file"])
 
 
