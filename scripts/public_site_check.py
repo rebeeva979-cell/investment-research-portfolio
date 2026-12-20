@@ -26,6 +26,8 @@ EXPECTED_PAGES = [
     "uni.html",
     "sky.html",
     "lyft.html",
+    "zntl.html",
+    "zntl-report.html",
     "morpho.html",
     "ltc.html",
     "snx.html",

@@ -1,0 +1,42 @@
+{
+  "research_date": "2026-12-20",
+  "financials_as_of": "2026-09-30",
+  "shares_as_of": "2026-11-04",
+  "market_reference_date": "2026-12-18",
+  "market_reference_status": "author-supplied, not independently reverified in this implementation",
+  "source_report_sha256": "acc7ece1dc67d68e14025ad26b2ad0e2dab6f4bb127f599f8d3fbd8afcc3775c",
+  "cash_m": 228.893,
+  "liabilities_m": 65.306,
+  "shares_m": 98.265863,
+  "operating_cash_used_9m_m": 102.899,
+  "monthly_burn_m": 11.433222222222222,
+  "reference_price": 1.42,
+  "price_target": null,
+  "model_status": "arithmetic reproduced; probabilities, financing and commercial inputs are assumptions",
+  "scenarios": [
+    {
+      "name": "Bear",
+      "peak": 180.0,
+      "gross_raise": 281.4736842105263,
+      "post_shares": 285.9149858070175,
+      "success": 0.5645493438184379,
+      "rnpv": 0.25468240157276567
+    },
+    {
+      "name": "Base",
+      "peak": 300.0,
+      "gross_raise": 163.57894736842107,
+      "post_shares": 145.00270510526315,
+      "success": 1.8859898429175297,
+      "rnpv": 0.9525964450211355
+    },
+    {
+      "name": "Bull",
+      "peak": 577.5,
+      "gross_raise": 5.013157894736853,
+      "post_shares": 99.10138931578948,
+      "success": 7.292054017585813,
+      "rnpv": 4.303129709672197
+    }
+  ]
+}
