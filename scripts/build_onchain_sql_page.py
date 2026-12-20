@@ -139,6 +139,7 @@ html = f"""<!doctype html>
   table.data td.num {{ text-align:right; font-variant-numeric:tabular-nums; }}
   .note-box {{ background:rgba(56,189,248,.08); border:1px solid rgba(56,189,248,.28); border-radius:12px; padding:14px 18px; font-size:13.5px; margin:18px 0; }}
   .sql-links {{ display:flex; flex-wrap:wrap; gap:12px; margin:18px 0 26px; }}
+  code {{ word-break:break-all; }}
 </style>
 </head>
 <body>
@@ -291,7 +292,7 @@ html = f"""<!doctype html>
     <p class="tiny dim">© 2026 Marina Rebeeva · Independent Research, not investment advice · Direct Ethereum RPC + Local SQLite Verification.</p>
   </div>
 </footer>
-<script src="assets/lang.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
 """
