@@ -28,6 +28,8 @@ EXPECTED_PAGES = [
     "lyft.html",
     "zntl.html",
     "zntl-report.html",
+    "zntl-dashboard.html",
+    "onchain-sql.html",
     "morpho.html",
     "ltc.html",
     "snx.html",

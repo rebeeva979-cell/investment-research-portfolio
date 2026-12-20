@@ -48,56 +48,57 @@
       <p class="lede ru">Независимые исследования DeFi, цифровых активов и публичных акций: проверяю, куда реально идут токены и деньги — от RPC и SEC 10-Q до выручки, ликвидности и решения с ценой ошибки.</p>
       <p class="lede en">Independent research across DeFi, digital assets and public equities. I trace where tokens and cash actually go — from RPC and SEC 10-Q filings to revenue, liquidity, and a decision with explicit invalidation triggers.</p>
       <div class="cta">
-      <a class="btn primary" href="ethfi.html"><span class="ru">Кейс ETHFI</span><span class="en">ETHFI case</span> <span class="arrow">→</span></a>
+      <a class="btn primary" href="zntl.html"><span class="ru">Кейс ZNTL (rNPV)</span><span class="en">ZNTL rNPV Case</span> <span class="arrow">→</span></a>
+        <a class="btn" href="onchain-sql.html"><span class="ru">On-Chain SQL / RPC</span><span class="en">On-Chain SQL / RPC</span></a>
         <a class="btn" href="method.html"><span class="ru">Как я работаю</span><span class="en">How I work</span></a>
       </div>
-      <p class="tiny dim" style="margin-top:18px"><span class="ru">RU / EN · данные на 30.11.2026 · без платных терминалов</span><span class="en">RU / EN · data as of 30 Nov 2026 · no paid terminals</span></p>
+      <p class="tiny dim" style="margin-top:18px"><span class="ru">RU / EN · обновлено 20.12.2026 · SEC EDGAR + прямой Ethereum RPC + Go-валидация</span><span class="en">RU / EN · updated 20 Dec 2026 · SEC EDGAR + direct Ethereum RPC + Go verification</span></p>
     </div>
 
     <aside class="panel" aria-label="ETHFI evidence snapshot">
       <div class="panel-head">
-        <span class="mono"><span class="ru">Пример проверки: ETHFI</span><span class="en">Case 04 / ETHFI</span></span>
+        <span class="mono"><span class="ru">RPC-сверка: ETHFI (14.12.2026)</span><span class="en">RPC Audit / ETHFI (14 Dec 2026)</span></span>
         <span class="status"><span class="dot" style="width:6px;height:6px;box-shadow:none;margin:0"></span><span class="ru">ЖДАТЬ</span><span class="en">WAIT</span></span>
       </div>
       <div class="flow">
         <div class="node">
           <span class="dot"></span>
           <div><b class="ru">1. Кошелёк казначейства</b><b class="en">Funding Safe</b><span>0xf40b…7021</span></div>
-          <span class="amt">$2.2M</span>
+          <span class="amt">$3.42M USDC</span>
         </div>
         <div class="node">
           <span class="dot"></span>
-          <div><b class="ru">2. Выкуп на рынке (CoW)</b><b class="en">CoW Settlement</b><span>0x9008…ab41</span></div>
-          <span class="amt">3.11M ETHFI</span>
+          <div><b class="ru">2. Выкуп на рынке (CoW · 824–826 tx)</b><b class="en">CoW Settlement (824–826 txs)</b><span>0x9008…ab41</span></div>
+          <span class="amt">4.28M ETHFI</span>
         </div>
         <div class="node">
           <span class="dot"></span>
-          <div><b class="ru">3. Кошелёк выкупа</b><b class="en">Buyback Safe</b><span>0x43f4…408c</span></div>
-          <span class="amt">$1.98M</span>
+          <div><b class="ru">3. Кошелёк выкупа (Diff = 0.000000)</b><b class="en">Buyback Safe (Diff = 0.000000)</b><span>0x43f4…408c</span></div>
+          <span class="amt">$2.44M CoW</span>
         </div>
         <div class="node">
           <span class="dot inferred"></span>
-          <div><b class="ru">4. Перевод в сеть Optimism</b><b class="en">LZMultiCall → Optimism</b><span>0xAcdD…05f1</span></div>
-          <span class="amt"><span class="ru">на кэшбэк</span><span class="en">cashback leg</span></span>
+          <div><b class="ru">4. Выход: Ops EOA + LZ + $950k non-CoW</b><b class="en">Ops EOA + LZ + $950k non-CoW</b><span>0xAcdD…05f1</span></div>
+          <span class="amt"><span class="ru">0 сожжено</span><span class="en">0 burned</span></span>
         </div>
       </div>
       <div class="mini-result">
-        <div><b>$0</b><span class="ru">доход держателям с апр. 2026</span><span class="en">holder revenue since Apr 2026</span></div>
-        <div><b>−70.9%</b><span class="ru">падение депозитов от пика</span><span class="en">TVL from peak</span></div>
-        <div><b>10.7×</b><span class="ru">цена / годовая выручка</span><span class="en">mcap / revenue</span></div>
-        <div><b>19.8%</b><span class="ru">доля выручки на выкуп (30д)</span><span class="en">buyback / revenue, 30d</span></div>
+        <div><b>$0</b><span class="ru">на sETHFI / сжигание</span><span class="en">to sETHFI / burn</span></div>
+        <div><b>$0.5697</b><span class="ru">точный VWAP выкупа</span><span class="en">exact buyback VWAP</span></div>
+        <div><b>$950k</b><span class="ru">USDC вне CoW (27.8%)</span><span class="en">non-CoW USDC (27.8%)</span></div>
+        <div><b>0.000000</b><span class="ru">расхождение vs RPC</span><span class="en">RPC balance diff</span></div>
       </div>
-      <p class="tiny dim" style="margin:12px 0 0"><span class="ru"><b>Вывод для инвестора:</b> проект выкупает токены, но держателям достаётся $0 — покупать рано.</span><span class="en">Mint — verified by transactions. Amber — inference not yet proven on-chain.</span></p>
+      <p class="tiny dim" style="margin:12px 0 0"><span class="ru"><b>Вывод для инвестора:</b> выкуп подтверждён до копейки, но 0 ETHFI сожжено и 0 дошло до sETHFI. <a href="onchain-sql.html">Полная SQL/RPC-сверка →</a></span><span class="en">Verified to exact RPC balance (block #26626766 / #26628137): 0 burned, 0 to sETHFI. <a href="onchain-sql.html">Full SQL/RPC audit →</a></span></p>
     </aside>
   </div>
 </header>
 
 <section class="proof">
   <div class="wrap">
-    <div><b>3.11M</b><span class="ru">ETHFI прослежено через buyback</span><span class="en">ETHFI traced through the buyback</span></div>
-    <div><b>93,377</b><span class="ru">держателей; разобран топ-250</span><span class="en">holders; top 250 classified</span></div>
-    <div><b>$1.23M</b><span class="ru">глубина DEX-ликвидности</span><span class="en">DEX liquidity mapped</span></div>
-    <div><b>0</b><span class="ru">платных источников данных</span><span class="en">paid data feeds used</span></div>
+    <div><b>4.28M</b><span class="ru">ETHFI прослежено до блока #26626766</span><span class="en">ETHFI traced to block #26626766</span></div>
+    <div><b>50</b><span class="ru">кейсов Financial AI Evaluation</span><span class="en">Financial AI Evaluation cases</span></div>
+    <div><b>115.83M</b><span class="ru">UNI сожжено на 0xdead (архивный RPC)</span><span class="en">UNI burned at 0xdead (archive RPC)</span></div>
+    <div><b>0</b><span class="ru">платных терминалов — 100% воспроизводимо</span><span class="en">paid terminals — 100% reproducible</span></div>
   </div>
 </section>
 
@@ -156,16 +157,44 @@
 
     <article class="case">
       <div>
-        <div class="top"><span class="ticker">ETHFI</span><span class="badge wait"><span class="ru">ЖДАТЬ · НЕ ПОКУПАТЬ</span><span class="en">WAIT</span></span><span class="mono dim">24.11.2026</span></div>
+        <div class="top"><span class="ticker">ZNTL</span><span class="badge wait"><span class="ru">BIOTECH · WAIT / BINARY</span><span class="en">BIOTECH · WAIT / BINARY</span></span><span class="mono dim">20.12.2026 · Go-verified</span></div>
+        <h3 class="ru">Zentalis Pharmaceuticals: почему «торгуется ниже кэша» — не аргумент для покупки.</h3>
+        <h3 class="en">Zentalis Pharmaceuticals (NASDAQ: ZNTL): rNPV, Cash Burn &amp; ATM Dilution Model.</h3>
+        <p class="ru">Полный equity research биотех-компании клинической стадии (azenosertib, Cyclin E1+ PROC) с интерактивным rNPV-дашбордом, калькулятором ATM-размытия и проверкой всех формул в Go. Кэш $228.89M при капитализации $139.54M не создаёт «пола»: burn $11.43M/мес., в августе уже +26.45M акций, а базовая rNPV-модель ($0.95) ниже рыночной цены $1.42.</p>
+        <p class="en">Clinical-stage oncology equity research (azenosertib, Cyclin E1+ PROC) with an interactive rNPV, ATM dilution, and cash-runway dashboard (100% independently verified in Go). Cash of $228.89M vs $139.54M market cap is not a price floor: $11.43M/mo burn, +26.45M Aug follow-on shares, and Base rNPV ($0.95) sits below the $1.42 reference price.</p>
+        <div class="facts">
+          <div><b>$0.25 / $0.95 / $4.30</b><span class="ru">Bear / Base / Bull rNPV</span><span class="en">Bear / Base / Bull rNPV</span></div>
+          <div><b>$228.89M</b><span class="ru">кэш · burn $11.43M/мес</span><span class="en">cash · $11.43M/mo burn</span></div>
+          <div><b>33.2%</b><span class="ru">размытие при ATM @ $1.42</span><span class="en">ATM dilution @ $1.42</span></div>
+          <div><b>H1 2027</b><span class="ru">катализатор DENALI Part 2</span><span class="en">DENALI Part 2 catalyst</span></div>
+        </div>
+      </div>
+      <div class="side">
+        <div>
+          <div class="kicker"><span class="ru">Главный вывод</span><span class="en">Core finding</span></div>
+          <p class="small muted" style="margin:0"><span class="ru">«Кэш идёт на клинику, а не акционерам. Возврат к $7 теперь требует $688M–$1.03B капитализации.»</span><span class="en">“Cash funds trials, not shareholders. A return to $7 now requires $688M–$1.03B market cap.”</span></p>
+        </div>
+        <div>
+          <a class="btn primary" href="zntl.html"><span class="ru">Кейс ZNTL (RU/EN)</span><span class="en">ZNTL Case (RU/EN)</span> <span class="arrow">→</span></a>
+          <a class="btn" href="zntl-dashboard.html" style="margin-top:8px"><span class="ru">Интерактивный rNPV-дашборд</span><span class="en">Interactive rNPV Dashboard</span> <span class="arrow">→</span></a>
+          <a class="btn" href="data/Zentalis_Case_RU.pdf" target="_blank" rel="noopener" style="margin-top:8px"><span class="ru">PDF-отчёт (4 стр.)</span><span class="en">PDF Report (4 pp.)</span> <span class="arrow">↗</span></a>
+          <p class="tiny dim" style="margin:10px 0 0"><span class="ru">SEC 10-Q/10-K/13G/Form 4 · 3 калькулятора</span><span class="en">SEC 10-Q/10-K/13G/Form 4 · 3 calculators</span></p>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div>
+        <div class="top"><span class="ticker">ETHFI</span><span class="badge wait"><span class="ru">ЖДАТЬ · НЕ ПОКУПАТЬ</span><span class="en">WAIT</span></span><span class="mono dim">24.11 → 14.12.2026 RPC</span></div>
         <h3 class="ru">Выкуп токенов есть, но держателям достаётся $0.</h3>
         <h3 class="en">The buyback is real, but holder yield is zero.</h3>
-        <p class="ru">Протокол действительно покупает ETHFI на рынке, но токены уходят на кэшбэк и операционные расходы, а не стейкерам. Депозиты (TVL) упали на 71% от пика. <b>Для инвестора:</b> токен выглядит «дёшево», но денежный поток к держателям равен нулю — покупать рано.</p>
-        <p class="en">The protocol buys ETHFI through CoW with real money, but the tokens route to LayerZero and cashback, not to holders. TVL is 71% below peak and holder revenue has been zero since April. The decision is to wait, not to buy a “cheap token”.</p>
+        <p class="ru">Прямой RPC-аудит до 14.12.2026 подтвердил: выкуплено 4.28M ETHFI ($2.44M USDC через CoW, VWAP $0.5697), но 0 сожжено и 0 дошло до sETHFI; ещё $950k USDC (27.8%) ушло мимо CoW. <b>Для инвестора:</b> денежный поток к держателям равен нулю — покупать рано.</p>
+        <p class="en">Direct Ethereum RPC audit through 14 Dec 2026 confirmed 4.28M ETHFI bought ($2.44M USDC via CoW, VWAP $0.5697), with 0 burned and 0 routed to sETHFI; another $950k USDC (27.8%) exited to a non-CoW address. Decision remains WAIT.</p>
         <div class="facts">
-          <div><b>$756k</b><span class="ru">выкуп за 30д</span><span class="en">buyback, 30d</span></div>
-          <div><b>$0</b><span class="ru">доход держателям</span><span class="en">holder revenue</span></div>
-          <div><b>−70.9%</b><span class="ru">депозиты от пика</span><span class="en">TVL from peak</span></div>
-          <div><b>19.8%</b><span class="ru">выкуп / выручка (обещали 30%)</span><span class="en">of revenue vs 30% buyback policy</span></div>
+          <div><b>4.28M ETHFI</b><span class="ru">выкуп CoW (14.12 RPC)</span><span class="en">CoW buyback (14 Dec RPC)</span></div>
+          <div><b>$0</b><span class="ru">доход держателям / burn</span><span class="en">holder revenue / burn</span></div>
+          <div><b>$950k</b><span class="ru">USDC вне CoW (27.8%)</span><span class="en">non-CoW USDC (27.8%)</span></div>
+          <div><b>0.000000</b><span class="ru">расхождение vs RPC</span><span class="en">RPC reconciliation diff</span></div>
         </div>
       </div>
       <div class="side">
@@ -174,8 +203,9 @@
           <p class="small muted" style="margin:0"><span class="ru">«Выкуп на рынке реальный, но выплаты держателям не подтверждены — $0 с апреля.»</span><span class="en">“The buyback is real; the distribution leg is not verified.”</span></p>
         </div>
         <div>
-          <a class="btn" href="ethfi.html"><span class="ru">Открыть разбор</span><span class="en">Read the case</span> <span class="arrow">→</span></a>
-          <p class="tiny dim" style="margin:10px 0 0"><span class="ru">12 минут · 5 графиков · 6 источников</span><span class="en">12 min · 5 charts · 6 sources</span></p>
+          <a class="btn" href="ethfi.html"><span class="ru">Открыть разбор (Nov)</span><span class="en">Read the case (Nov)</span> <span class="arrow">→</span></a>
+          <a class="btn" href="onchain-sql.html" style="margin-top:8px"><span class="ru">RPC-апдейт (14.12)</span><span class="en">14 Dec RPC Update</span> <span class="arrow">→</span></a>
+          <p class="tiny dim" style="margin:10px 0 0"><span class="ru">12 минут · 5 графиков · SQL V2</span><span class="en">12 min · 5 charts · SQL V2</span></p>
         </div>
       </div>
       <div style="grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;margin-top:2px">
@@ -258,25 +288,26 @@
     <div class="grid-2" style="margin-top:22px">
       <article class="case" style="grid-template-columns:1fr;margin-bottom:0">
         <div>
-          <div class="top"><span class="ticker">UNI</span><span class="badge live"><span class="ru">ПОКУПАТЬ ЧАСТЯМИ</span><span class="en">ADD · STAGED</span></span><span class="mono dim">28.11.2026</span></div>
+          <div class="top"><span class="ticker">UNI</span><span class="badge live"><span class="ru">ПОКУПАТЬ ЧАСТЯМИ</span><span class="en">ADD · STAGED</span></span><span class="mono dim">14.12.2026 RPC</span></div>
           <h3 class="ru">Комиссии реально доходят до держателя — через сжигание.</h3>
           <h3 class="en">Fees reach the holder — through burns.</h3>
-          <p class="ru">Прямая проверка блокчейна подтвердила: 114.69M UNI навсегда сожжены, за 90 дней сожжено на $31M (90 из 90 дней). <b>Для инвестора:</b> один из немногих DeFi-токенов с подтверждённым доходом держателям.</p>
-          <p class="en">114.69M UNI at 0xdead confirmed by RPC. $31.0M to holders over 90 days, 90 of 90 days. Supply reconciled; concentration shown ex-treasury.</p>
-          <div class="facts"><div><b>114.69M</b><span class="ru">сожжено навсегда</span><span class="en">burned</span></div><div><b>23×</b><span class="ru">цена / сжигание</span><span class="en">mcap / burn</span></div><div><b>23.5%</b><span class="ru">доля крупных кошельков</span><span class="en">top #3–10</span></div></div>
+          <p class="ru">Архивный RPC (блок #26628166) подтвердил: 115.83M UNI навсегда на 0xdead (+1.04M за 14 дней декабря = 74k/день), Timelock 0 выходов за 60д. Пойман недоучёт DefiLlama (−42% за 7д).</p>
+          <p class="en">Archive RPC (block #26628166) confirmed 115.83M UNI permanently at 0xdead (+1.04M in 14d Dec = 74k/day), 0 Timelock outflows in 60d. Caught a −42% DefiLlama 7d undercount.</p>
+          <div class="facts"><div><b>115.83M</b><span class="ru">сожжено навсегда</span><span class="en">burned (RPC)</span></div><div><b>74k/д</b><span class="ru">темп декабря</span><span class="en">Dec burn pace</span></div><div><b>23.5%</b><span class="ru">доля крупных кошельков</span><span class="en">top #3–10</span></div></div>
         </div>
         <div class="side" style="border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:14px">
           <a class="btn" href="uni.html"><span class="ru">Открыть разбор</span><span class="en">Read the case</span> <span class="arrow">→</span></a>
+          <a class="btn" href="onchain-sql.html" style="margin-left:8px"><span class="ru">RPC-лог (14.12)</span><span class="en">14 Dec RPC</span> <span class="arrow">→</span></a>
         </div>
       </article>
       <article class="case" style="grid-template-columns:1fr;margin-bottom:0">
         <div>
-          <div class="top"><span class="ticker">SKY</span><span class="badge live"><span class="ru">ПОКУПАТЬ ЧАСТЯМИ</span><span class="en">ADD · STAGED</span></span><span class="mono dim">30.11.2026</span></div>
-          <h3 class="ru">Стейблкоин-бизнес, который платит держателю.</h3>
-          <h3 class="en">A stablecoin balance sheet that pays the holder.</h3>
-          <p class="ru">$87.7M в год направляется держателям при полной оценке $1.12B (окупаемость ~13 лет). <b>Для инвестора:</b> сильный денежный поток и почти нет размывания, но важно учитывать риск снижения ставки ФРС.</p>
-          <p class="en">$87.7M a year to holders at a $1.12B FDV. F/M 1.01, 74% of supply in protocol contracts. The main risk is the Fed rate.</p>
-          <div class="facts"><div><b>12.8×</b><span class="ru">оценка / доход</span><span class="en">FDV / flow</span></div><div><b>1.01×</b><span class="ru">риск размывания</span><span class="en">FDV / mcap</span></div><div><b>89/90</b><span class="ru">дней с выплатой</span><span class="en">days paid</span></div></div>
+          <div class="top"><span class="ticker">SKY</span><span class="badge wait"><span class="ru">ЖДАТЬ · РИСК GOVERNANCE</span><span class="en">WAIT · GOVERNANCE RISK</span></span><span class="mono dim">30.11 → 14.12.2026</span></div>
+          <h3 class="ru">Стейблкоин-бизнес с доходом, но корпоративный риск выкупа фондами.</h3>
+          <h3 class="en">A cash-flowing stablecoin balance sheet — paused on governance risk.</h3>
+          <p class="ru">$87.7M в год направляется держателям при FDV $1.12B (12.8×), но статус переведён в WAIT из-за предложения о выкупе 14% SKY фондами с дисконтом −38% и риска снижения ставки ФРС.</p>
+          <p class="en">$87.7M/yr to holders at $1.12B FDV (12.8×), but moved to WAIT due to the 14% SKY fund buyout proposal at a −38% discount and Fed rate sensitivity.</p>
+          <div class="facts"><div><b>12.8×</b><span class="ru">оценка / доход</span><span class="en">FDV / flow</span></div><div><b>−38%</b><span class="ru">дисконт выкупа фондов</span><span class="en">fund buyout disc.</span></div><div><b>89/90</b><span class="ru">дней с выплатой</span><span class="en">days paid</span></div></div>
         </div>
         <div class="side" style="border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:14px">
           <a class="btn" href="sky.html"><span class="ru">Открыть разбор</span><span class="en">Read the case</span> <span class="arrow">→</span></a>
@@ -287,12 +318,12 @@
     <div class="grid-2" style="margin-top:22px">
       <article class="case" style="grid-template-columns:1fr;margin-bottom:0">
         <div>
-          <div class="top"><span class="ticker">LYFT</span><span class="badge live"><span class="ru">ПОКУПАТЬ ЧАСТЯМИ</span><span class="en">ADD · ≤3%</span></span><span class="mono dim">28.11.2026</span></div>
-          <h3 class="ru">Дешёвая акция с реальным живым денежным потоком.</h3>
-          <h3 class="en">Cheap FCF, once honestly cleaned.</h3>
-          <p class="ru">По официальному отчёту SEC 10-Q: даже после вычета акций сотрудникам и страховых резервов бизнес стоит всего 6.5–7.9 годовых прибылей. <b>Для инвестора:</b> растущий бизнес (+17%) с выкупом собственных акций на $450M.</p>
-          <p class="en">10-Q bridge: OCF $986M − capex − SBC − insurance reserves. Still 6.5–7.9× EV. Gross Bookings +17%, $450M buybacks.</p>
-          <div class="facts"><div><b>6.5×</b><span class="ru">оценка / чистый поток</span><span class="en">EV / FCF−SBC</span></div><div><b>+17%</b><span class="ru">рост заказов</span><span class="en">Gross Bookings</span></div><div><b>$450M</b><span class="ru">выкуп акций за 9м</span><span class="en">9M buyback</span></div></div>
+          <div class="top"><span class="ticker">LYFT</span><span class="badge wait"><span class="ru">ЖДАТЬ · ПЕРЕСМОТР</span><span class="en">WAIT · REVISED</span></span><span class="mono dim">16.12.2026 · Go</span></div>
+          <h3 class="ru">4.24× по отчётному FCF, но $599.8M — оборотный капитал.</h3>
+          <h3 class="en">4.24× headline EV/FCF, but $599.8M is working capital.</h3>
+          <p class="ru">Пересмотр ADD → WAIT после аудита SEC 10-Q в Go: без притока оборотного капитала ($599.8M за 9M) и SBC стрессовый EV/FCF растёт до 42.21×, а GAAP EBIT маржа лишь +0.43%. Ждём FY2026 10-K.</p>
+          <p class="en">Downgraded ADD → WAIT after Go-verified SEC 10-Q audit: stripping $599.8M 9M working-capital inflow and SBC pushes EV/FCF to 42.21×; GAAP EBIT margin is +0.43%. Awaiting FY2026 10-K.</p>
+          <div class="facts"><div><b>4.24× / 42.2×</b><span class="ru">EV/FCF отч. vs стресс</span><span class="en">EV/FCF head. vs stress</span></div><div><b>$599.8M</b><span class="ru">приток WC за 9M</span><span class="en">9M WC inflow</span></div><div><b>+0.43%</b><span class="ru">GAAP EBIT маржа</span><span class="en">GAAP EBIT margin</span></div></div>
         </div>
         <div class="side" style="border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:14px">
           <a class="btn" href="lyft.html"><span class="ru">Открыть разбор</span><span class="en">Read the case</span> <span class="arrow">→</span></a>
@@ -313,7 +344,7 @@
       </article>
     </div>
 
-    <p class="small dim" style="margin:22px 0 0"><a class="btn" href="screen.html" style="margin-right:12px"><span class="ru">Сводный скрининг 16 активов</span><span class="en">16-asset screening matrix</span> <span class="arrow">→</span></a> <span class="ru">Также: <a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md">HNT</a> (carrier usage и emission risk), GPRO (event-driven / binary risk), <a href="zntl.html">ZNTL</a> (cash, dilution &amp; clinical risk), Anthropic (private-market economics).</span><span class="en">Also: <a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md">HNT</a> (carrier usage and emission risk), GPRO (event-driven / binary risk), <a href="zntl.html">ZNTL</a> (cash, dilution &amp; clinical risk), Anthropic (private-market economics).</span></p>
+    <p class="small dim" style="margin:22px 0 0"><a class="btn" href="screen.html" style="margin-right:12px"><span class="ru">Сводный скрининг 16 активов</span><span class="en">16-asset screening matrix</span> <span class="arrow">→</span></a> <span class="ru">Также: <a href="zntl.html">ZNTL</a> (rNPV и ATM-размытие), <a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md">HNT</a> (carrier usage и emission risk), GPRO (event-driven / binary risk), Anthropic (private-market economics).</span><span class="en">Also: <a href="zntl.html">ZNTL</a> (rNPV &amp; ATM dilution), <a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md">HNT</a> (carrier usage and emission risk), GPRO (event-driven / binary risk), Anthropic (private-market economics).</span></p>
   </div>
 </section>
 
