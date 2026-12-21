@@ -29,6 +29,8 @@ EXPECTED_PAGES = [
     "zntl.html",
     "zntl-report.html",
     "zntl-dashboard.html",
+    "gpro.html",
+    "ant.html",
     "onchain-sql.html",
     "morpho.html",
     "ltc.html",

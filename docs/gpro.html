@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPRO — distressed merger arbitrage &amp; funding gate | Marina Rebeeva</title>
+<meta name="description" content="GoPro (NASDAQ: GPRO) equity research as of 21 Dec 2026: distressed merger arbitrage, 15-day funding gate, Sources & Uses vs $395m commitment, NWC break-even matrix, and bankruptcy waterfall.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GPRO — distressed merger arbitrage &amp; funding gate | Marina Rebeeva">
+<meta property="og:description" content="GoPro (NASDAQ: GPRO) equity research as of 21 Dec 2026: distressed merger arbitrage, 15-day funding gate, Sources & Uses vs $395m commitment, NWC break-even matrix, and bankruptcy waterfall.">
+<meta property="og:url" content="https://rebeeva979-cell.github.io/investment-research-portfolio/gpro.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="GPRO — distressed merger arbitrage &amp; funding gate | Marina Rebeeva">
+<meta name="twitter:description" content="GoPro (NASDAQ: GPRO) equity research as of 21 Dec 2026: distressed merger arbitrage, 15-day funding gate, Sources & Uses vs $395m commitment, NWC break-even matrix, and bankruptcy waterfall.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="monogram">MR</span><span>Marina Rebeeva<small>investment &amp; digital assets research</small></span></a>
+  <div class="navlinks">
+    <a href="index.html#work"><span class="ru">Кейсы</span><span class="en">Work</span></a>
+    <a href="screen.html"><span class="ru">Скрининг</span><span class="en">Screen</span></a>
+    <a href="onchain-sql.html"><span class="ru">SQL / RPC</span><span class="en">SQL / RPC</span></a>
+    <a href="method.html"><span class="ru">Методика</span><span class="en">Method</span></a>
+    <a class="keep" href="cv.html">CV</a>
+    <a href="index.html#contact"><span class="ru">Контакты</span><span class="en">Contact</span></a>
+    <div class="lang"><button type="button" data-setlang="ru" aria-pressed="true">RU</button><button type="button" data-setlang="en" aria-pressed="false">EN</button></div>
+  </div>
+</div></nav>
+
+<header class="report-hero"><div class="wrap">
+  <p class="tiny dim" style="margin:0 0 18px"><a href="index.html#work">← <span class="ru">Все кейсы</span><span class="en">All work</span></a> &nbsp;/&nbsp; Equity Research · Distressed Event-Driven</p>
+  <div class="meta"><span class="ticker" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(110,231,200,.3);padding:3px 7px;border-radius:5px">GPRO</span><span class="badge def">WAIT / NO-GO</span><span class="mono dim">GoPro, Inc. · as of 21.12.2026 · Go-verified</span><span class="mono dim">8 min read</span></div>
+  <h1 class="ru">Спред +115.5% — не арбитраж, пока не продлено финансирование.</h1>
+  <h1 class="en">A +115.5% merger spread is not arbitrage until financing is extended.</h1>
+  <p class="dek ru">Разбор distressed merger arbitrage по SEC DEFM14A и Q3 2026 10-Q (формулы проверены в Go). Выкуп ~$0.99/акцию против рынка $0.4593 выглядит заманчиво, но 31 декабря истекает лимит покупателя ($395M), 5 января — срок погашения револьвера Wells Fargo ($14.7M), а при срыве сделки IP не защищает акционеров от обнуления.</p>
+  <p class="dek en">Distressed merger-arbitrage audit from SEC DEFM14A and Q3 2026 10-Q (formulas independently verified in Go). Estimated ~$0.99/share cash consideration vs $0.4593 market price offers +115.5% gross upside, but buyer funding ($395M) expires 31 Dec, Wells Fargo revolver ($14.7M) is due 5 Jan, and IP offers no floor in bankruptcy.</p>
+  <div class="kpi">
+    <div><b>$0.4593</b><span class="ru">цена 18.12 · MCap $101.4M</span><span class="en">price 18 Dec · MCap $101.4M</span></div>
+    <div><b>~$0.99</b><span class="ru">оценка кэш-выкупа (proxy)</span><span class="en">est. cash payout (proxy)</span></div>
+    <div><b>0.495×</b><span class="ru">Current Ratio · кэш $33.5M</span><span class="en">Current Ratio · cash $33.5M</span></div>
+    <div class="warn"><b>WAIT / NO-GO</b><span class="ru">до 8-K по Midtown и Wells</span><span class="en">pending Midtown &amp; Wells 8-K</span></div>
+  </div>
+</div></header>
+
+<main class="wrap" style="padding-top:38px"><div class="report-grid"><article class="report-body">
+  <div class="callout amber">
+    <p class="ru" style="margin:0"><b>15-дневное критическое окно (21.12.2026 → 05.01.2027):</b> продление обязательства Midtown Equities ($395M, истекает 31.12) и рефинансирование/waiver револьвера Wells Fargo ($14.7M, срок 05.01) на дату среза <strong>не подтверждены</strong>. Последний найденный 8-K/A от 14.12 касается только реструктуризации (до $4.5M). Статус — <strong>WAIT / NO-GO</strong>.</p>
+    <p class="en" style="margin:0"><b>15-day critical window (21 Dec 2026 → 5 Jan 2027):</b> extension of Midtown Equities' $395M funding commitment (expires 31 Dec) and Wells Fargo's $14.7M revolver relief (due 5 Jan) are <strong>unverified</strong> as of cut-off. The latest 8-K/A (14 Dec) covers only restructuring (up to $4.5M). Research gate: <strong>WAIT / NO-GO</strong>.</p>
+  </div>
+
+  <h2 class="ru">1. Фундаментальное состояние бизнеса (SEC 10-K/A &amp; Q3 2026 10-Q)</h2>
+  <h2 class="en">1. Standalone business deterioration (SEC 10-K/A &amp; Q3 2026 10-Q)</h2>
+  <p class="ru">GoPro — не классический turnaround: выручка упала на 43.9% за 2021–2025 гг. (CAGR −13.45%), отгрузки камер в Q3 2026 снизились на −53.8% г/г, а валовая маржа обвалилась до 16.05% за 9M (12.70% в Q3). Баланс на 30.09.2026 показывает отрицательный собственный капитал (−$82.64M) и предупреждение <em>going concern</em>.</p>
+  <p class="en">GoPro is not a low-multiple turnaround: 2021–2025 revenue fell 43.9% (CAGR −13.45%), Q3 2026 camera shipments dropped 53.8% YoY, and 9M gross margin collapsed to 16.05% (12.70% in Q3). The 30 Sep 2026 balance sheet shows negative book equity (−$82.64M) and a going-concern warning.</p>
+  <div class="table-wrap"><table><thead><tr><th><span class="ru">Показатель</span><span class="en">Metric</span></th><th class="num-r"><span class="ru">Значение</span><span class="en">Value</span></th><th><span class="ru">Комментарий</span><span class="en">Context</span></th></tr></thead><tbody>
+    <tr><td>9M 2026 Revenue / YoY</td><td class="num-r">$300.2M (−33.3%)</td><td><span class="ru">9M 2025: $449.9M; Q3: $96.2M</span><span class="en">9M 2025: $449.9M; Q3: $96.2M</span></td></tr>
+    <tr><td>9M 2026 Gross Margin / Operating Income</td><td class="num-r">16.05% / −$144.2M</td><td><span class="ru">падение маржи на −18.40 п.п. г/г</span><span class="en">margin down −18.40pp YoY</span></td></tr>
+    <tr><td>9M 2026 Free Cash Flow</td><td class="num-r">−$55.01M</td><td><span class="ru">средний OCF burn $5.83M/мес.</span><span class="en">avg OCF burn $5.83M/mo</span></td></tr>
+    <tr><td>Cash / Gross Debt Principal (30 Sep)</td><td class="num-r">$33.53M / $92.20M</td><td><span class="ru">Wells $14.7M · Farallon $48.5M · Woodman $20M · Yorkville $9M</span><span class="en">Wells $14.7M · Farallon $48.5M · Woodman $20M · Yorkville $9M</span></td></tr>
+    <tr><td>Book Equity / Current Ratio</td><td class="num-r">−$82.64M / 0.495×</td><td><span class="ru">GAAP NWC −$189.28M; goodwill $133.75M не является кэшем</span><span class="en">GAAP NWC −$189.28M; $133.75M goodwill is not cash</span></td></tr>
+  </tbody></table></div>
+
+  <h2 class="ru">2. Sources &amp; Uses сделки против лимита $395M (проверено в Go)</h2>
+  <h2 class="en">2. Transaction Sources &amp; Uses vs $395M commitment (Go-verified)</h2>
+  <p class="ru">Максимальное обязательство Midtown Equities составляет $395M — это валовый лимит на всю сделку, а не сумма только для акционеров. Даже без комиссий юристов, vested RSUs и оборотного резерва запас прочности при $1.14 сжимается до $11.85M, а при $0.99 — до $44.97M.</p>
+  <p class="en">Midtown Equities' $395M commitment is a gross maximum across all closing obligations, not equity-only cash. Before legal/advisory costs, vested RSUs, and operating reserves, headroom shrinks to $11.85M at $1.14/share and $44.97M at $0.99/share.</p>
+  <div class="table-wrap"><table><thead><tr><th><span class="ru">Статья использования ($M)</span><span class="en">Estimated Use ($M)</span></th><th class="num-r">$0.775 (NWC −$190M)</th><th class="num-r">$0.99 (Proxy)</th><th class="num-r">$1.14 (No shortfall)</th></tr></thead><tbody>
+    <tr><td>Common shareholders (220.84M A+B)</td><td class="num-r">$171.25</td><td class="num-r">$218.63</td><td class="num-r">$251.75</td></tr>
+    <tr><td>Warrant cash settlement (contractual)</td><td class="num-r">$28.00</td><td class="num-r">$28.00</td><td class="num-r">$28.00</td></tr>
+    <tr><td>Gross debt principal repayment stress</td><td class="num-r">$92.20</td><td class="num-r">$92.20</td><td class="num-r">$92.20</td></tr>
+    <tr><td>Houlihan Lokey fee + Q1 restructuring</td><td class="num-r">$11.20</td><td class="num-r">$11.20</td><td class="num-r">$11.20</td></tr>
+    <tr><td><strong>Total modeled uses</strong></td><td class="num-r"><strong>$302.65</strong></td><td class="num-r"><strong>$350.03</strong></td><td class="num-r"><strong>$383.15</strong></td></tr>
+    <tr><td><strong>Residual headroom vs $395M</strong></td><td class="num-r"><strong>$92.35</strong></td><td class="num-r"><strong>$44.97</strong></td><td class="num-r"><strong>$11.85</strong></td></tr>
+  </tbody></table></div>
+
+  <h2 class="ru">3. Двумерная матрица безубыточности (NWC × Break Value)</h2>
+  <h2 class="en">3. Two-dimensional break-even matrix (NWC × Break Value)</h2>
+  <p class="ru">Формула кэш-выплаты: <code>C = 1.14 − max(0, −110 − NWC) / 219.44</code>. При ухудшении контрактного NWC с −$142.9M до −$190.0M требуемая вероятность закрытия (при обнулении в случае срыва) подскакивает с <strong>46.4%</strong> до <strong>59.2%</strong>.</p>
+  <p class="en">Cash adjustment formula: <code>C = 1.14 − max(0, −110 − NWC) / 219.44</code>. If contractual NWC worsens from −$142.9M to −$190.0M with zero break recovery, break-even closing odds jump from <strong>46.4%</strong> to <strong>59.2%</strong>.</p>
+  <div class="table-wrap"><table><thead><tr><th>Contractual NWC ($M)</th><th class="num-r">Cash/sh (C)</th><th class="num-r">Break $0.00</th><th class="num-r">Break $0.06</th><th class="num-r">Break $0.18</th></tr></thead><tbody>
+    <tr><td>−$110.0M</td><td class="num-r">$1.140</td><td class="num-r">40.3%</td><td class="num-r">37.0%</td><td class="num-r">29.1%</td></tr>
+    <tr><td>−$142.9M (Proxy est.)</td><td class="num-r">$0.990</td><td class="num-r">46.4%</td><td class="num-r">42.9%</td><td class="num-r">34.5%</td></tr>
+    <tr><td>−$190.0M</td><td class="num-r">$0.775</td><td class="num-r">59.2%</td><td class="num-r">55.8%</td><td class="num-r">46.9%</td></tr>
+    <tr><td>−$220.0M</td><td class="num-r">$0.639</td><td class="num-r">71.9%</td><td class="num-r">69.0%</td><td class="num-r">60.9%</td></tr>
+    <tr><td>−$250.0M</td><td class="num-r">$0.502</td><td class="num-r">91.5%</td><td class="num-r">90.3%</td><td class="num-r">86.7%</td></tr>
+  </tbody></table></div>
+
+  <h2 class="ru">4. Банкротный водопад и риск IP (30 Sep stress test)</h2>
+  <h2 class="en">4. Bankruptcy waterfall &amp; IP recovery stress test (30 Sep)</h2>
+  <p class="ru">Залоговые кредиторы (Wells Fargo 1st lien, Farallon 2nd lien, Woodman 3rd lien) стоят строго впереди акционеров. В обновлённом стресс-тесте на балансе 30 сентября в сценариях Bear и Base остаток акционерам равен <strong>$0.00</strong>; чтобы просто оправдать текущую цену $0.4593 через ликвидацию, IP должно быть продано за <strong>$284M–$536M</strong>.</p>
+  <p class="en">Secured lenders (Wells Fargo 1st lien, Farallon 2nd lien, Woodman 3rd lien) rank ahead of common equity. Under the 30 Sep balance-sheet stress test, Bear and Base common recovery is <strong>$0.00</strong>; matching $0.4593 in wind-down requires <strong>$284M–$536M</strong> of realized IP proceeds.</p>
+
+  <h2 class="ru">5. Decision Card (21.12.2026)</h2>
+  <h2 class="en">5. Decision Card (21 Dec 2026)</h2>
+  <div class="table-wrap"><table><tbody>
+    <tr><th><span class="ru">Статус</span><span class="en">Status</span></th><td><strong>WAIT / NO-GO</strong> (<span class="ru">бинарный distressed merger arb с риском −100%</span><span class="en">binary distressed merger arb with −100% downside</span>)</td></tr>
+    <tr><th><span class="ru">Сценарии (условные)</span><span class="en">Illustrative scenarios</span></th><td>Bear $0.156 (−66.0%) / Base $0.550 (+19.7%) / Bull $1.052 (+129.0%)</td></tr>
+    <tr><th><span class="ru">Условие пересмотра</span><span class="en">Reassessment gate</span></th><td><span class="ru">Опубликованные 8-K о продлении Midtown ($395M) до 31.03.2027 И рефинансировании/waiver Wells Fargo ($14.7M)</span><span class="en">Filed 8-Ks confirming Midtown ($395M) extension to 31 Mar 2027 AND Wells Fargo ($14.7M) extension/refinancing</span></td></tr>
+    <tr><th><span class="ru">Ближайшие даты</span><span class="en">Key dates</span></th><td>24.12 (FINRA short interest) · 31.12 (Midtown expiry) · 04.01 (vote) · 05.01 (Wells Fargo)</td></tr>
+  </tbody></table></div>
+
+  <h2 class="ru">6. Полный отчёт и источники</h2>
+  <h2 class="en">6. Full report &amp; primary sources</h2>
+  <ul>
+    <li><a href="data/GoPro_Equity_Research.md"><strong>GoPro Equity Research — Revision 5 (Full 14-section Markdown report)</strong></a></li>
+    <li><a href="https://www.sec.gov/Archives/edgar/data/1500435/000162828026077117/a2026definitiveproxystatem.htm" target="_blank" rel="noopener">SEC Definitive Proxy DEFM14A (3 Dec 2026)</a></li>
+    <li><a href="https://www.sec.gov/Archives/edgar/data/1500435/000150043526000076/gpro-20260930.htm" target="_blank" rel="noopener">SEC Q3 2026 Form 10-Q</a></li>
+    <li><a href="https://www.sec.gov/Archives/edgar/data/1500435/000162828026078897/gpro-20260407.htm" target="_blank" rel="noopener">SEC Form 8-K/A Restructuring (14 Dec 2026)</a></li>
+  </ul>
+  <div class="callout"><p class="ru" style="margin:0">Это независимое исследование на дату среза (21.12.2026), а не индивидуальная инвестиционная рекомендация.</p><p class="en" style="margin:0">This is point-in-time independent research (21 Dec 2026), not individual investment advice.</p></div>
+</article></div></main>
+<footer class="footer"><div class="wrap"><span>© Marina Rebeeva · independent research</span><span class="mono">GPRO · 21.12.2026</span></div></footer>
+<script src="assets/app.js"></script>
+</body></html>
