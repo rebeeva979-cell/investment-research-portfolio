@@ -31,6 +31,7 @@ EXPECTED_PAGES = [
     "zntl-dashboard.html",
     "gpro.html",
     "ant.html",
+    "aapl.html",
     "onchain-sql.html",
     "morpho.html",
     "ltc.html",
@@ -56,6 +57,8 @@ FORBIDDEN_PATTERNS = [
     "06_PORTFOLIO_CAREER",
     "IPS-KRIPTO",
     "utm_source=chatgpt.com",
+    "<<<<<<<",
+    ">>>>>>>",
 ]
 
 FRESHNESS_COLS = [

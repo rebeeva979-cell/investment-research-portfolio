@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AAPL — Apple quality compounder, 5-peer dashboard &amp; interactive DCF | Marina Rebeeva</title>
+<meta name="description" content="Apple Inc. (NASDAQ: AAPL) equity research as of 21 Dec 2026: interactive 9-year DCF calculator, 5-company big-tech peer comparison, Berkshire Hathaway 2016-2026 audit, R&D ROIC (85-100%), and Margin of Safety.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AAPL — Apple quality compounder, 5-peer dashboard &amp; interactive DCF | Marina Rebeeva">
+<meta property="og:description" content="Apple Inc. (NASDAQ: AAPL) equity research as of 21 Dec 2026: interactive 9-year DCF calculator, 5-company big-tech peer comparison, Berkshire Hathaway 2016-2026 audit, R&D ROIC (85-100%), and Margin of Safety.">
+<meta property="og:url" content="https://rebeeva979-cell.github.io/investment-research-portfolio/aapl.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AAPL — Apple quality compounder, 5-peer dashboard &amp; interactive DCF | Marina Rebeeva">
+<meta name="twitter:description" content="Apple Inc. (NASDAQ: AAPL) equity research as of 21 Dec 2026: interactive 9-year DCF calculator, 5-company big-tech peer comparison, Berkshire Hathaway 2016-2026 audit, R&D ROIC (85-100%), and Margin of Safety.">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.dcf-box{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:22px;margin:20px 0 28px}
+.dcf-presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.dcf-presets button{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 14px;border-radius:8px;font-family:var(--mono);font-size:12px;cursor:pointer}
+.dcf-presets button.active{background:var(--mint);color:#0b1218;border-color:var(--mint);font-weight:700}
+.dcf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.dcf-field{display:flex;flex-direction:column;gap:4px}
+.dcf-field label{font-size:11px;font-family:var(--mono);color:var(--dim)}
+.dcf-field input{width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:rgba(0,0,0,.22);color:var(--ink);font-family:var(--mono);font-size:13px}
+.dcf-out{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.dcf-kpi{border:1px solid var(--line);border-radius:10px;padding:12px;background:rgba(110,231,200,.04)}
+.dcf-kpi span{display:block;font-size:11px;color:var(--dim)}
+.dcf-kpi b{display:block;font-size:20px;font-family:var(--mono);margin-top:4px;color:var(--mint)}
+@media(max-width:760px){.dcf-grid{grid-template-columns:1fr 1fr}.dcf-out{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><span class="monogram">MR</span><span>Marina Rebeeva<small>investment &amp; digital assets research</small></span></a>
+  <div class="navlinks">
+    <a href="index.html#work"><span class="ru">Кейсы</span><span class="en">Work</span></a>
+    <a href="screen.html"><span class="ru">Скрининг</span><span class="en">Screen</span></a>
+    <a href="onchain-sql.html"><span class="ru">SQL / RPC</span><span class="en">SQL / RPC</span></a>
+    <a href="method.html"><span class="ru">Методика</span><span class="en">Method</span></a>
+    <a class="keep" href="cv.html">CV</a>
+    <a href="index.html#contact"><span class="ru">Контакты</span><span class="en">Contact</span></a>
+    <div class="lang"><button type="button" data-setlang="ru" aria-pressed="true">RU</button><button type="button" data-setlang="en" aria-pressed="false">EN</button></div>
+  </div>
+</div></nav>
+
+<header class="report-hero"><div class="wrap">
+  <p class="tiny dim" style="margin:0 0 18px"><a href="index.html#work">← <span class="ru">Все кейсы</span><span class="en">All work</span></a> &nbsp;/&nbsp; Fundamental Equity Research · Quality Investing</p>
+  <div class="meta"><span class="ticker" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(110,231,200,.3);padding:3px 7px;border-radius:5px">AAPL</span><span class="badge wait">VALUATION RISK · WAIT</span><span class="mono dim">Apple Inc. · as of 21.12.2026 · Go-verified</span><span class="mono dim">10 min read</span></div>
+  <h1 class="ru">Отличный бизнес не всегда означает привлекательную цену акции.</h1>
+  <h1 class="en">A great business does not always equal an attractive stock price.</h1>
+  <p class="dek ru">Полный фундаментальный разбор Apple по FY2026 10-K (все формулы проверены в Go): FCF $136.1B (+37.8%), нормализованный ROIC 85–100% после капитализации R&amp;D, Services дают 40.2% валовой прибыли. Но при $337.76 (P/E 37.61× против медианы 27.2×) акция торгуется на 49.6% выше базового DCF ($225.75) и закладывает 11.34% годового роста до $1.259T выручки к FY35.</p>
+  <p class="dek en">Full fundamental audit of Apple from the FY2026 10-K (all formulas verified in Go): $136.1B FCF (+37.8%), 85–100% R&amp;D-capitalized ROIC, and Services driving 40.2% of gross profit. Yet at $337.76 (37.61× P/E vs 27.2× decade median), the stock trades 49.6% above Base DCF ($225.75) and prices in 11.34% uniform revenue CAGR to $1.259T by FY35.</p>
+  <div class="kpi">
+    <div><b>$136.1B</b><span class="ru">FCF FY2026 (+37.8%)</span><span class="en">FCF FY2026 (+37.8%)</span></div>
+    <div><b>37.61×</b><span class="ru">P/E vs медиана 27.2×</span><span class="en">P/E vs 27.2× median</span></div>
+    <div><b>85–100%</b><span class="ru">R&amp;D-нормализованный ROIC</span><span class="en">R&amp;D-adjusted ROIC</span></div>
+    <div class="warn"><b>$225.75</b><span class="ru">Base DCF (−33.2% vs $337.76)</span><span class="en">Base DCF (−33.2% vs $337.76)</span></div>
+  </div>
+</div></header>
+
+<main class="wrap" style="padding-top:38px"><div class="report-grid"><article class="report-body">
+  <div class="callout amber">
+    <p class="ru" style="margin:0"><b>Ключевой вывод (Margin of Safety):</b> при текущей цене $337.76 запаса прочности нет ни в базовом сценарии ($225.75, диапазон MOS 20–30%: <strong>$158–$181</strong>), ни даже при 20%-м дисконте к Bull-сценарию ($332.35). Berkshire Hathaway сократила позицию на <strong>−74.8%</strong> с Q4 2023 (до 227.9M акций).</p>
+    <p class="en" style="margin:0"><b>Core takeaway (Margin of Safety):</b> at $337.76 there is no margin of safety under Base DCF ($225.75; 20–30% MOS band <strong>$158–$181</strong>) and even Bull DCF ($415.44) falls short of a 20% discount ($332.35). Berkshire Hathaway reduced its stake by <strong>−74.8%</strong> since Q4 2023 (to 227.9M shares).</p>
+  </div>
+
+  <h2 class="ru">1. Финансовая динамика и качество бизнеса (FY2021–FY2026)</h2>
+  <h2 class="en">1. Financial performance &amp; business quality (FY2021–FY2026)</h2>
+  <div class="table-wrap"><table><thead><tr><th>FY</th><th class="num-r">Revenue ($B)</th><th class="num-r">Services ($B)</th><th class="num-r">EBIT ($B)</th><th class="num-r">FCF ($B)</th><th class="num-r">Diluted EPS</th></tr></thead><tbody>
+    <tr><td>2021</td><td class="num-r">$365.82</td><td class="num-r">$68.43</td><td class="num-r">$108.95</td><td class="num-r">$92.95</td><td class="num-r">$5.61</td></tr>
+    <tr><td>2022</td><td class="num-r">$394.33</td><td class="num-r">$78.13</td><td class="num-r">$119.44</td><td class="num-r">$111.44</td><td class="num-r">$6.11</td></tr>
+    <tr><td>2023</td><td class="num-r">$383.29</td><td class="num-r">$85.20</td><td class="num-r">$114.30</td><td class="num-r">$99.58</td><td class="num-r">$6.13</td></tr>
+    <tr><td>2024</td><td class="num-r">$391.04</td><td class="num-r">$96.17</td><td class="num-r">$123.22</td><td class="num-r">$108.81</td><td class="num-r">$6.08</td></tr>
+    <tr><td>2025</td><td class="num-r">$416.16</td><td class="num-r">$109.16</td><td class="num-r">$133.05</td><td class="num-r">$98.77</td><td class="num-r">$7.46</td></tr>
+    <tr><td><strong>2026</strong></td><td class="num-r"><strong>$478.83</strong></td><td class="num-r"><strong>$123.30</strong></td><td class="num-r"><strong>$158.06</strong></td><td class="num-r"><strong>$136.06</strong></td><td class="num-r"><strong>$8.98</strong></td></tr>
+  </tbody></table></div>
+  <p class="ru">5-летний CAGR (FY21–FY26): выручка <strong>+5.53%</strong>, Services <strong>+12.50%</strong> (маржа 76.2%, 40.2% валовой прибыли), EPS <strong>+9.87%</strong>, FCF <strong>+7.92%</strong>. Нормализованный ROIC (с $20B опер. кэша, очисткой тарифов и 3–5-летней капитализацией R&amp;D) составляет <strong>84.6%–100.0%</strong> — феноменальное качество бизнеса.</p>
+  <p class="en">5-year CAGRs (FY21–FY26): revenue <strong>+5.53%</strong>, Services <strong>+12.50%</strong> (76.2% GM, 40.2% of gross profit), EPS <strong>+9.87%</strong>, FCF <strong>+7.92%</strong>. Normalized ROIC (retaining $20B operating cash, adjusting tariff refunds, and capitalizing R&amp;D over 3–5 years) is <strong>84.6%–100.0%</strong>.</p>
+
+  <h2 class="ru">2. Интерактивный 9-летний DCF-калькулятор (FY2027–FY2035)</h2>
+  <h2 class="en">2. Interactive 9-year DCF calculator (FY2027–FY2035)</h2>
+  <div class="dcf-box" id="aapl-dcf">
+    <div class="dcf-presets">
+      <button type="button" data-preset="bear">Bear ($108.14)</button>
+      <button type="button" data-preset="base" class="active">Base ($225.75)</button>
+      <button type="button" data-preset="bull">Bull ($415.44)</button>
+      <button type="button" data-preset="rev">Reverse DCF (11.34% → $337.76)</button>
+    </div>
+    <div class="dcf-grid">
+      <div class="dcf-field"><label for="d-wacc">WACC (%)</label><input id="d-wacc" type="number" step="0.1" min="4" max="20" value="8.0"></div>
+      <div class="dcf-field"><label for="d-g">Terminal growth g (%)</label><input id="d-g" type="number" step="0.1" min="0" max="6" value="3.0"></div>
+      <div class="dcf-field"><label for="d-capex">CapEx / Revenue (%)</label><input id="d-capex" type="number" step="0.1" min="1" max="15" value="3.0"></div>
+      <div class="dcf-field"><label for="d-pg">Avg Products CAGR (%)</label><input id="d-pg" type="number" step="0.1" min="-5" max="25" value="3.9"></div>
+      <div class="dcf-field"><label for="d-sg">Avg Services CAGR (%)</label><input id="d-sg" type="number" step="0.1" min="0" max="25" value="9.0"></div>
+      <div class="dcf-field"><label for="d-ebit">Target EBIT Margin (%)</label><input id="d-ebit" type="number" step="0.5" min="15" max="45" value="33.6"></div>
+    </div>
+    <div class="dcf-out">
+      <div class="dcf-kpi"><span><span class="ru">Справедливая цена</span><span class="en">Intrinsic / share</span></span><b id="out-ps">$225.75</b></div>
+      <div class="dcf-kpi"><span>vs $337.76</span><b id="out-diff">−33.2%</b></div>
+      <div class="dcf-kpi"><span>20–30% MOS band</span><b id="out-mos">$158–$181</b></div>
+      <div class="dcf-kpi"><span>FY35 Revenue</span><b id="out-rev">$768B</b></div>
+    </div>
+    <p class="tiny dim" style="margin:12px 0 0"><span class="ru">Пресеты Bear / Base / Bull используют точные пошаговые векторы роста из Раздела 8 отчёта (проверены в Go); ручной ввод пересчитывает равномерный 9-летний темп с налогом 18%, D&amp;A 2.75%, ΔNWC 5% и избыточным кэшем $36.824B на 14.532B акций.</span><span class="en">Bear / Base / Bull presets run the exact year-by-year vectors from Section 8 (Go-verified); custom edits recalculate uniform 9-year paths with 18% tax, 2.75% D&amp;A, 5% ΔNWC, and $36.824B excess cash over 14.532B shares.</span></p>
+  </div>
+
+  <h2 class="ru">3. Сравнительная панель 5 техгигантов (SEC TTM, 2026)</h2>
+  <h2 class="en">3. Five-company big-tech peer comparison (SEC TTM, 2026)</h2>
+  <div class="table-wrap"><table><thead><tr><th>Ticker</th><th class="num-r">MCap ($B)</th><th class="num-r">Revenue ($B)</th><th class="num-r">EBIT Margin</th><th class="num-r">CapEx / Rev</th><th class="num-r">FCF ($B)</th><th class="num-r">FCF Yield</th><th class="num-r">P / EBIT</th></tr></thead><tbody>
+    <tr><td><strong>AAPL</strong></td><td class="num-r">$4,908</td><td class="num-r">$478.8</td><td class="num-r">33.0%</td><td class="num-r"><strong>1.89%</strong></td><td class="num-r"><strong>$136.1</strong></td><td class="num-r">2.77%</td><td class="num-r">31.05×</td></tr>
+    <tr><td>MSFT</td><td class="num-r">~$3,360</td><td class="num-r">$346.4</td><td class="num-r">47.1%</td><td class="num-r">39.23%</td><td class="num-r">$60.0</td><td class="num-r">1.78%</td><td class="num-r">20.59×</td></tr>
+    <tr><td>GOOGL</td><td class="num-r">~$3,450</td><td class="num-r">$471.1</td><td class="num-r">33.3%</td><td class="num-r">33.92%</td><td class="num-r">$19.7</td><td class="num-r">0.57%</td><td class="num-r">21.98×</td></tr>
+    <tr><td>AMZN</td><td class="num-r">~$2,860</td><td class="num-r">$797.5</td><td class="num-r">13.1%</td><td class="num-r">26.98%</td><td class="num-r">−$46.9</td><td class="num-r">−1.64%</td><td class="num-r">27.40×</td></tr>
+    <tr><td>NVDA</td><td class="num-r">~$3,390</td><td class="num-r">$361.8</td><td class="num-r">66.1%</td><td class="num-r">2.80%</td><td class="num-r">$148.7</td><td class="num-r">4.39%</td><td class="num-r">14.18×</td></tr>
+  </tbody></table></div>
+  <p class="ru"><strong>Нормализация прибыли конкурентов:</strong> «сырой» P/E у Alphabet (14.7×) и Amazon (21.2×) искусственно занижен за счёт бумажной переоценки инвестпакетов ($129.6B у GOOGL и $62.8B по Anthropic у AMZN). После очистки нормализованный P/NI составляет ~26.5× у GOOGL и ~33.1× у AMZN. При этом Apple выделяется минимальным CapEx (1.89% выручки), но торгуется дороже всех по P/EBIT (31.05×).</p>
+  <p class="en"><strong>Peer earnings normalization:</strong> raw P/E for Alphabet (14.7×) and Amazon (21.2×) is distorted by equity investment gains ($129.6B at GOOGL; $62.8B Anthropic gain at AMZN). Normalizing brings GOOGL to ~26.5× and AMZN to ~33.1×. Apple stands out on capital lightness (1.89% CapEx/Rev) but commands the richest P/EBIT (31.05×).</p>
+
+  <h2 class="ru">4. Berkshire Hathaway, обратные выкупы и AI-монетизация (iCloud+ 27.3)</h2>
+  <h2 class="en">4. Berkshire Hathaway, buyback math &amp; AI monetization (iCloud+ 27.3)</h2>
+  <ul>
+    <li><strong>Berkshire Hathaway (13F / Annual Reports):</strong> сократила долю с пика 1,009.9M акций (Q3 2018) и 905.6M (Q4 2023) до <strong>227.9M</strong> на 30.09.2026 (−74.8% от конца 2023); остаточная балансовая база на конец 2025 — $6.255B против оценки $61.96B ($76.98B по $337.76).</li>
+    <li><strong>Экономика выкупов (Buybacks):</strong> за FY21–FY26 число акций сократилось на −11.53% ($525B кэша). Но выкуп акций <em>выше</em> внутренней стоимости ($289/акцию против Base DCF $225.75) механически повышает EPS, но снижает внутреннюю стоимость на акцию (−$1.30 в базовом стресс-тесте).</li>
+    <li><strong>AI и iCloud+ (релиз 27.3 в декабре 2026):</strong> расширенный доступ к Siri AI привязан к тарифам iCloud+ ($0.99–$59.99/мес., с географическими исключениями в EU, UK, Китае). В базовом инкрементальном стресс-тесте до 2030 (40M апгрейдов, +$4 ARPU) чистый вклад AI оценивается в скромные +$0.09/акцию — он пока не закрывает разрыв в $112/акцию до рыночной цены.</li>
+    <li><strong>Регуляторика и риски:</strong> антимонопольный иск DOJ (США), штраф EU DMA €500M, концентрация в Китае (17.2% выручки), рост запасов (+154% г/г до $14.5B) и смена CEO (Джон Тернус с 1 сентября 2026).</li>
+  </ul>
+
+  <h2 class="ru">5. Decision Card &amp; Margin of Safety (21.12.2026)</h2>
+  <h2 class="en">5. Decision Card &amp; Margin of Safety (21 Dec 2026)</h2>
+  <div class="table-wrap"><table><tbody>
+    <tr><th><span class="ru">Статус</span><span class="en">Status</span></th><td><strong>VALUATION RISK · WAIT</strong> (<span class="ru">высочайшее качество бизнеса, но без запаса прочности по цене</span><span class="en">elite business quality, no margin of safety at $337.76</span>)</td></tr>
+    <tr><th>DCF Bear / Base / Bull</th><td>$108.14 (−68.0%) / <strong>$225.75 (−33.2%)</strong> / $415.44 (+23.0%)</td></tr>
+    <tr><th>Base 20–30% MOS Band</th><td><strong>$158.03 – $180.60</strong> (<span class="ru">SOTP cross-check: $188–$285</span><span class="en">SOTP cross-check: $188–$285</span>)</td></tr>
+    <tr><th><span class="ru">Условие пересмотра</span><span class="en">Reassessment gate</span></th><td><span class="ru">Отчёт Q1 FY27 (продажи iPhone Duo, динамика запасов и iCloud+ AI attach rate) или коррекция мультипликатора ближе к исторической медиане (25–27× P/E)</span><span class="en">Q1 FY27 results (iPhone Duo sell-through, inventory normalization, iCloud+ AI attach rate) or multiple pullback toward decade median (25–27× P/E)</span></td></tr>
+  </tbody></table></div>
+
+  <h2 class="ru">6. Полный отчёт и первоисточники</h2>
+  <h2 class="en">6. Full report &amp; primary sources</h2>
+  <ul>
+    <li><a href="data/Apple_Equity_Research.md"><strong>Apple Equity Research — Expanded v2 (Full 19-section Markdown report)</strong></a></li>
+    <li><a href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm" target="_blank" rel="noopener">SEC Apple FY2026 Form 10-K</a></li>
+    <li><a href="https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml" target="_blank" rel="noopener">Berkshire Hathaway Q3 2026 Form 13F</a></li>
+    <li><a href="https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/" target="_blank" rel="noopener">Apple Dec 2026 Siri AI &amp; iCloud+ 27.3 release</a></li>
+  </ul>
+  <div class="callout"><p class="ru" style="margin:0">Это независимое исследование на дату среза (21.12.2026), а не индивидуальная инвестиционная рекомендация.</p><p class="en" style="margin:0">This is point-in-time independent research (21 Dec 2026), not individual investment advice.</p></div>
+</article></div></main>
+<footer class="footer"><div class="wrap"><span>© Marina Rebeeva · independent research</span><span class="mono">AAPL · 21.12.2026</span></div></footer>
+<script src="assets/app.js"></script>
+<script>
+(function(){
+  const PRESETS = {
+    bear: {wacc:9.5, g:2.0, capex:2.5, pg:[0,-3,1,2,2,2,2,2,2], sg:[8,7,6,5,5,4,4,4,4], ebit:[30,29,28,28,28,28,28,28,28]},
+    base: {wacc:8.0, g:3.0, capex:3.0, pg:[7,5,4,4,3,3,3,3,3], sg:[13,12,11,10,9,8,7,6,5], ebit:[33,33,33.5,33.5,34,34,34,34,34]},
+    bull: {wacc:7.0, g:3.5, capex:4.0, pg:[12,10,8,7,6,5,5,4,4], sg:[17,16,15,14,12,10,9,8,7], ebit:[35,35.5,36,36.5,37,37.5,37.5,37.5,37.5]},
+    rev:  {wacc:8.0, g:3.0, capex:3.0, pg:[11.34,11.34,11.34,11.34,11.34,11.34,11.34,11.34,11.34], sg:[11.34,11.34,11.34,11.34,11.34,11.34,11.34,11.34,11.34], ebit:[33,33,33.5,33.5,34,34,34,34,34]}
+  };
+  const $ = id => document.getElementById(id);
+  const price = 337.76, shares = 14.532182, excessCash = 136.935 - 80.111 - 20.0;
+  let activePreset = 'base';
+
+  function compute(waccPct, gPct, capexPct, pgArr, sgArr, ebitArr) {
+    const wacc = waccPct/100, g = gPct/100, capex = capexPct/100;
+    if (wacc <= g) return null;
+    let prod = 355.533, serv = 123.301, prevRev = prod + serv, pvExp = 0, lastF = 0;
+    for (let i = 0; i < 9; i++) {
+      prod *= (1 + pgArr[i]/100);
+      serv *= (1 + sgArr[i]/100);
+      const rev = prod + serv;
+      const fcff = rev*(ebitArr[i]/100)*0.82 + rev*0.0275 - rev*capex - 0.05*(rev - prevRev);
+      pvExp += fcff / Math.pow(1 + wacc, i + 1);
+      lastF = fcff;
+      prevRev = rev;
+    }
+    const pvTV = (lastF*(1 + g)/(wacc - g)) / Math.pow(1 + wacc, 9);
+    const eq = pvExp + pvTV + excessCash;
+    const ps = eq / shares;
+    return {ps, diff: (ps/price - 1)*100, mosLo: ps*0.70, mosHi: ps*0.80, rev35: prevRev};
+  }
+
+  function render(res) {
+    if (!res) { $('out-ps').textContent = 'WACC > g'; return; }
+    $('out-ps').textContent = '$' + res.ps.toFixed(2);
+    $('out-diff').textContent = (res.diff >= 0 ? '+' : '') + res.diff.toFixed(1) + '%';
+    $('out-mos').textContent = '$' + Math.round(res.mosLo) + '–$' + Math.round(res.mosHi);
+    $('out-rev').textContent = res.rev35 >= 1000 ? '$' + (res.rev35/1000).toFixed(2) + 'T' : '$' + Math.round(res.rev35) + 'B';
+  }
+
+  function applyPreset(key) {
+    activePreset = key;
+    const p = PRESETS[key];
+    document.querySelectorAll('.dcf-presets button').forEach(b => b.classList.toggle('active', b.dataset.preset === key));
+    $('d-wacc').value = p.wacc;
+    $('d-g').value = p.g;
+    $('d-capex').value = p.capex;
+    const avg = a => (a.reduce((s,v)=>s+v,0)/a.length).toFixed(1);
+    $('d-pg').value = avg(p.pg);
+    $('d-sg').value = avg(p.sg);
+    $('d-ebit').value = avg(p.ebit);
+    render(compute(p.wacc, p.g, p.capex, p.pg, p.sg, p.ebit));
+  }
+
+  function onCustom() {
+    activePreset = null;
+    document.querySelectorAll('.dcf-presets button').forEach(b => b.classList.remove('active'));
+    const w = parseFloat($('d-wacc').value), g = parseFloat($('d-g').value), c = parseFloat($('d-capex').value);
+    const pg = parseFloat($('d-pg').value), sg = parseFloat($('d-sg').value), eb = parseFloat($('d-ebit').value);
+    if ([w,g,c,pg,sg,eb].some(Number.isNaN)) return;
+    render(compute(w, g, c, Array(9).fill(pg), Array(9).fill(sg), Array(9).fill(eb)));
+  }
+
+  document.querySelectorAll('.dcf-presets button').forEach(b => b.addEventListener('click', () => applyPreset(b.dataset.preset)));
+  ['d-wacc','d-g','d-capex','d-pg','d-sg','d-ebit'].forEach(id => $(id).addEventListener('input', onCustom));
+  applyPreset('base');
+})();
+</script>
+</body></html>
