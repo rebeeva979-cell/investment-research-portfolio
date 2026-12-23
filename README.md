@@ -52,6 +52,12 @@ Full numbers, sources and limitations: [`04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_202
 | [ANT](05_OTHER_ASSETS/ANTHROPIC_RESEARCH_BRIEF.md) | `2026-11-22` | IPO valuation, dilution and compute commitments | `wait` |
 | [HNT](07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md) | `2026-11-22` | Carrier usage, DC burn, BME and HIP-149 dilution | `wait` |
 
+## Small-cap tenbagger screening pack (2026-12-23)
+
+Preliminary screening of six assets (COMP, VSEH, ZRX, ROSE, LRC, SBER) with evidence labels, a scorecard template and the reverse-valuation methodology: [`20_SMALLCAP_TENBAGGER_RESEARCH_2026-12-23/`](20_SMALLCAP_TENBAGGER_RESEARCH_2026-12-23/README.md).
+
+This is a screening framework, not a buy list or investment advice. Market data as of 23 Dec 2026.
+
 ## Structure
 
 ```text
