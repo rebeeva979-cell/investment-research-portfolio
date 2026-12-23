@@ -1,0 +1,1355 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07101c"><title>AVAIL research | Marina Rebeeva</title><style>
+:root{color-scheme:dark;--bg:#07101c;--panel:#0d1c2b;--line:#23394c;--txt:#e5eef7;--muted:#a6b8c9;--accent:#6ee7c8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 system-ui,sans-serif}main,header,footer{max-width:1160px;margin:auto;padding:24px 28px}header{padding-top:24px;padding-bottom:0}footer{color:var(--muted);border-top:1px solid var(--line)}a{color:var(--accent);overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;gap:14px}h1,h2,h3{line-height:1.25}h1{font-size:clamp(28px,4vw,46px);letter-spacing:-.025em}h2{margin-top:2.2rem}p,li{max-width:110ch}article, .panel{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:22px;margin:20px 0;overflow:auto}table{border-collapse:collapse;width:100%;min-width:480px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--accent)}td code,pre{overflow-wrap:anywhere}pre{white-space:pre-wrap}code{color:#c4e8df;word-break:break-word}blockquote{border-left:3px solid var(--accent);margin-left:0;padding-left:16px;color:var(--muted)}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px}.kpi{padding:16px;border:1px solid var(--line);border-radius:12px}.kpi strong{display:block;font-size:1.5rem;color:var(--accent);font-variant-numeric:tabular-nums}button,select,input{border:1px solid var(--line);border-radius:7px;padding:9px 12px;background:#13283b;color:var(--txt);font:inherit}button{cursor:pointer}input{width:100%;max-width:155px}label{display:block}.scroll{overflow-x:auto}.btn{display:inline-block;color:var(--accent);padding:8px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;margin:2px 6px 2px 0}details summary{cursor:pointer;color:var(--accent)}@media(max-width:650px){main,header,footer{padding:16px}article,.panel{padding:13px}th,td{padding:7px}}
+</style></head><body><header><nav><a href="index.html">Portfolio home</a><a href="avail-research.html">AVAIL research</a><a href="avail-onchain.html">AVAIL dashboard</a><a href="egld-research.html">EGLD research</a><a href="egld-scenarios.html">EGLD scenarios</a></nav></header><main><h1>AVAIL · Fundamental &amp; On-chain Research</h1><div class="grid"><div class="kpi"><span>Native issued supply</span><strong>11.284B</strong><small>Finalized block 3,891,999</small></div><div class="kpi"><span>12m net issuance</span><strong>+5.035%</strong><small>Net, not gross minting</small></div><div class="kpi"><span>Official circulating</span><strong>4.161B</strong><small>Native and wrapped supply overlap</small></div></div><p>Latest snapshot: 23 December 2026. Aggregate Nexus buyback and net fee revenue are not verified. The archived Ethereum holder history is incomplete; cohort balances do not prove beneficial ownership.</p><p><a class="btn" href="avail-onchain.html">Open interactive dashboard</a><a class="btn" href="data/avail-egld-2026-12-23/avail_native_supply.csv">Native issuance CSV</a><a class="btn" href="data/avail-egld-2026-12-23/avail_native_wallet_monthly.csv">Holder cohort CSV</a><a class="btn" href="data/avail-egld-2026-12-23/AVAIL_Onchain_Deep_Dive_2026-12-23.md">Latest Markdown</a><a class="btn" href="data/avail-egld-2026-12-23/AVAIL_Token_Research_2026-12-21.md">Full prior Markdown</a><a class="btn" href="data/avail-egld-2026-12-23/AVAIL_EGLD_Research_Evidence_2026-12-23.zip">Raw data and verification scripts (ZIP)</a></p><p><a href="#latest">Latest evidence and findings</a> · <a href="#original">Original fundamental research</a></p><article id="latest"><h1 id="latest-avail--on-chain-deep-dive--23-december-2026">AVAIL —
+On-chain Deep Dive | 23 December 2026</h1>
+<p><strong>Portfolio:</strong> Marina Rebeeva • Crypto &amp; Tokenomics
+Research<br />
+<strong>Companion:</strong> AVAIL_Token_Research_2026-12-21.md. This
+dated supplement preserves the original snapshot and supersedes its
+supply estimate, wallet attribution and Arcana uncertainty where
+verified below.<br />
+<strong>Status:</strong> WAIT FOR EVIDENCE; no verified net Nexus
+revenue or aggregate buyback. Research, not an allocation
+instruction.</p>
+<h2 id="latest-1-executive-findings">1. Executive findings</h2>
+<ul>
+<li>Direct archived native state: 10,743,523,225.227823 →
+11,284,466,760.135578 AVAIL over approximately one year,
++540,943,534.907754 or <strong>5.0351% net supply growth</strong>. Two
+independent archive endpoints returned the same claim at an identical
+finalized block. This is NET issuance, not gross minted reward emissions
+or unlocked circulating tokens.</li>
+<li>Official circulating endpoint returned 4,161,186,137 AVAIL on Dec
+23; 36.8753% of native issuance. Non-circulating proxy 7,123,280,623,
+not an independently reconstructed lock ledger.</li>
+<li>Followed a fixed cohort of ten previously indexed large native
+accounts plus the officially listed public allocation account. Cohort
+share 50.24% of native issuance at current block, not updated top ten or
+beneficial ownership concentration. Foundation public initiatives
+address remained ~238m.</li>
+<li>FalconX and SevenX attributed by Arkham. Do not infer customer-level
+ownership, insider dumping or trading from custody balances.</li>
+<li>Verified Arcana contract balances and 459 indexed token-transfer
+records: AVAIL flows reconcile to RPC balance within 0.00001 token. User
+withdrawal calls total 31.840489m AVAIL; do not confuse with all XAR
+acquisitions, issuance, or complete off-contract payments.</li>
+<li>Five direct observed fee payment events total 1.182892110355014025
+AVAIL across 60 finalized native blocks. Cannot infer global monthly
+revenue from 20-minute sample. Nexus net revenues, buyback transaction
+ledger and burn are not confirmed.</li>
+</ul>
+<h2 id="latest-2-native-issuance--monthly-state-checkpoints">2. Native
+issuance — monthly state checkpoints</h2>
+<p>Genesis hash:
+0xb91746b45e0346cc2f815a520b9c6cb4d5c0902af848db0a80f85932d2e8276a.
+Keys: Balances.TotalIssuance, Timestamp.Now and System.Account
+(Blake2_128Concat). Decode SCALE little-endian u128, 18 decimals. For
+each target day use an archived block within 120 seconds of 00:00 UTC;
+last is exact finalized snapshot 09:45:20 UTC. Checkpoint deltas include
+all monetary effects; no gross mint/burn attribution. Exact hashes,
+timestamps and raw responses are in audit package.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Target date</th>
+<th style="text-align: right;">Block</th>
+<th style="text-align: right;">Native issued (m)</th>
+<th style="text-align: right;">Δ (m)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2025-12-23</td>
+<td style="text-align: right;">2,317,474</td>
+<td style="text-align: right;">10,743.523</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="even">
+<td>2026-01-23</td>
+<td style="text-align: right;">2,451,365</td>
+<td style="text-align: right;">10,786.971</td>
+<td style="text-align: right;">43.448</td>
+</tr>
+<tr class="odd">
+<td>2026-02-23</td>
+<td style="text-align: right;">2,585,229</td>
+<td style="text-align: right;">10,831.287</td>
+<td style="text-align: right;">44.316</td>
+</tr>
+<tr class="even">
+<td>2026-03-23</td>
+<td style="text-align: right;">2,706,164</td>
+<td style="text-align: right;">10,872.427</td>
+<td style="text-align: right;">41.141</td>
+</tr>
+<tr class="odd">
+<td>2026-04-23</td>
+<td style="text-align: right;">2,840,048</td>
+<td style="text-align: right;">10,917.340</td>
+<td style="text-align: right;">44.912</td>
+</tr>
+<tr class="even">
+<td>2026-05-23</td>
+<td style="text-align: right;">2,969,602</td>
+<td style="text-align: right;">10,961.533</td>
+<td style="text-align: right;">44.193</td>
+</tr>
+<tr class="odd">
+<td>2026-06-23</td>
+<td style="text-align: right;">3,103,459</td>
+<td style="text-align: right;">11,006.672</td>
+<td style="text-align: right;">45.139</td>
+</tr>
+<tr class="even">
+<td>2026-07-23</td>
+<td style="text-align: right;">3,232,942</td>
+<td style="text-align: right;">11,052.861</td>
+<td style="text-align: right;">46.190</td>
+</tr>
+<tr class="odd">
+<td>2026-08-23</td>
+<td style="text-align: right;">3,366,825</td>
+<td style="text-align: right;">11,099.374</td>
+<td style="text-align: right;">46.512</td>
+</tr>
+<tr class="even">
+<td>2026-09-23</td>
+<td style="text-align: right;">3,497,478</td>
+<td style="text-align: right;">11,135.448</td>
+<td style="text-align: right;">36.075</td>
+</tr>
+<tr class="odd">
+<td>2026-10-23</td>
+<td style="text-align: right;">3,626,891</td>
+<td style="text-align: right;">11,191.543</td>
+<td style="text-align: right;">56.095</td>
+</tr>
+<tr class="even">
+<td>2026-11-23</td>
+<td style="text-align: right;">3,760,692</td>
+<td style="text-align: right;">11,237.831</td>
+<td style="text-align: right;">46.287</td>
+</tr>
+<tr class="odd">
+<td>2026-12-23</td>
+<td style="text-align: right;">3,891,999</td>
+<td style="text-align: right;">11,284.467</td>
+<td style="text-align: right;">46.636</td>
+</tr>
+</tbody>
+</table>
+<h2 id="latest-3-fixed-cohort-holder-movements">3. Fixed-cohort holder
+movements</h2>
+<p>Source list: historical Subscan AVAIL holder table, not current rank.
+Protocol bridge and treasury accounts derive from pallet IDs; public
+allocation disclosed by AVAIL official token blog. System balances =
+free + reserved; frozen is not subtracted from issuance; account balance
+does not establish spendable balance. No zero value is inferred from
+failed lookup: account missing at historical state means no
+System.Account record then. Changes may arise from transfers, unlock
+reorganization, staking, mint/other accounting; gross flows cannot be
+deduced from a net delta.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Cohort address / label</th>
+<th style="text-align: right;">Dec 2025 (m)</th>
+<th style="text-align: right;">Dec 2026 (m)</th>
+<th style="text-align: right;">Change (m)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>5G6CDp84HWfcfrrQsfiqgJMCVXXUK9YuK9d4L2y88J69vG7m</code> /
+Unlabelled #1</td>
+<td style="text-align: right;">590.025</td>
+<td style="text-align: right;">1,054.167</td>
+<td style="text-align: right;">464.142</td>
+</tr>
+<tr class="even">
+<td><code>modl:avl/brdg</code> / Native bridge (system)</td>
+<td style="text-align: right;">677.429</td>
+<td style="text-align: right;">947.703</td>
+<td style="text-align: right;">270.274</td>
+</tr>
+<tr class="odd">
+<td><code>5FZf49eUCD1H4vLXrgSSDN3v67XGhrzpiJN8UqhLogaD3u4Z</code> /
+Unlabelled #3</td>
+<td style="text-align: right;">222.843</td>
+<td style="text-align: right;">956.176</td>
+<td style="text-align: right;">733.333</td>
+</tr>
+<tr class="even">
+<td><code>5GyjM2XHpeWGMpsKDv2bkPmrpniufxXrs2GAYsDoduVtoxj3</code> /
+Unlabelled #4</td>
+<td style="text-align: right;">118.858</td>
+<td style="text-align: right;">731.107</td>
+<td style="text-align: right;">612.248</td>
+</tr>
+<tr class="odd">
+<td><code>5CZxGwVvvCaF5THje3cbWy28xkMWn7oZym7qJtGkNzi4n3qN</code> /
+Unlabelled #5</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">596.258</td>
+<td style="text-align: right;">596.258</td>
+</tr>
+<tr class="even">
+<td><code>modl:py/trsry</code> / Protocol treasury (system)</td>
+<td style="text-align: right;">321.873</td>
+<td style="text-align: right;">404.206</td>
+<td style="text-align: right;">82.333</td>
+</tr>
+<tr class="odd">
+<td><code>5H8j3h8VaADoV6v6AuSw814YCrSZy3N8XameFLPg61h3RrV8</code> /
+Unlabelled #7</td>
+<td style="text-align: right;">290.000</td>
+<td style="text-align: right;">290.000</td>
+<td style="text-align: right;">0.000</td>
+</tr>
+<tr class="even">
+<td><code>5GVrzMcp4sqhRytChnSFyrXPH2abLdaQvCrPovA5Rmh5QHMH</code> /
+Unlabelled #8</td>
+<td style="text-align: right;">306.689</td>
+<td style="text-align: right;">206.689</td>
+<td style="text-align: right;">-100.000</td>
+</tr>
+<tr class="odd">
+<td><code>5ENCTzAK4iKSgR9AbVPw9cNUXHLLVLMHcWQmu5vGhTbLvwzF</code> /
+Unlabelled #9</td>
+<td style="text-align: right;">280.000</td>
+<td style="text-align: right;">241.644</td>
+<td style="text-align: right;">-38.356</td>
+</tr>
+<tr class="even">
+<td><code>5FUU1HDBYfzVjUaxcdibUd59QsAYh2nNLYNK1i2TjjZQEhyc</code> /
+Unlabelled #10</td>
+<td style="text-align: right;">300.000</td>
+<td style="text-align: right;">241.146</td>
+<td style="text-align: right;">-58.854</td>
+</tr>
+<tr class="odd">
+<td><code>5FtmS7yZvxps28shKggLJejmDtsxyRgzhcS68sNFALuxw1UP</code> /
+Public allocation (Foundation-disclosed)</td>
+<td style="text-align: right;">238.000</td>
+<td style="text-align: right;">238.000</td>
+<td style="text-align: right;">0.000</td>
+</tr>
+</tbody>
+</table>
+<p>Large increases do not prove accumulation through exchange purchases;
+the unidentified addresses cannot be confidently assigned to the
+team/Founders Fund/Dragonfly. A full beneficial-owner ledger remains
+unavailable. Bridge exposure is backed/wrapped exposure, so NEVER add
+native and EVM supply as distinct units.</p>
+<h3 id="latest-ethereum-current-state-direct-rpc">Ethereum current state
+(direct RPC)</h3>
+<p>Block 26,692,272, 09:43:11 UTC; wrapper totalSupply
+946,767,049.822177828805664979. Third-party labels are tentative;
+current state queried by contract balanceOf. Historical Ethereum archive
+requests failed with HTTP 403/429 (the tested second provider answered
+one old totalSupply call but rate-limited the series). No full 12-month
+Ethereum historical series asserted. | Address | Label | Balance (m) |
+|---|---|---:| | <code>0x2e65520ff593b583a2e5895174ef7f40f78a90bd</code>
+| NTT bridge manager (Arkham) | 365.645254 | |
+<code>0x6892ba7febc703d19aebb35b79846f1fe33153c8</code> | FalconX hot
+wallet (Arkham) | 101.831053 | |
+<code>0xc882b111a75c0c657fc507c04fbfcd2cc984f071</code> | Gate cold
+wallet (Arkham) | 60.463808 | |
+<code>0x013FE0F696AC3e84Ed219221F98e404c5caf5591</code> | Unlabelled |
+58.113920 | | <code>0xe71f731c2b76b145354a2bd9e8216f7b0e40d555</code> |
+Uniswap V3 pool (Arkham) | 50.289177 | |
+<code>0xDEe34FADC0c4ae16Bb61EF8C72b30Bb8DD232dbA</code> | Unlabelled |
+35.219942 | | <code>0x1157A2076b9bB22a85CC2C162f20fAB3898F4101</code> |
+FalconX hot wallet 1 (explorer) | 0.000000 |</p>
+<p>Arkham also attributes 50.113m AVAIL to SevenX Ventures, a known
+investor; evidence is a third-party entity summary, not independent
+proof of ownership or cost basis. The full SevenX address is not
+independently resolved. Founders Fund and Dragonfly addresses
+unverified. A successful direct receipt for 2026-11-13 confirms transfer
+of 34,850,000 AVAIL from 0x6892…53c8 to 0x1157…4101. Both are attributed
+to FalconX (Arkham/explorer). The destination has zero AVAIL at the
+above RPC snapshot, but full onward transfer lineage is not established;
+internal/custodial movement, not demonstrated disposal.</p>
+<h2 id="latest-4-da-fee-reconciliation">4. DA fee reconciliation</h2>
+<p>Sample: 60 consecutive finalized blocks 3891940–3891999. Sidecar
+decodes all extrinsics and events; 5 signed extrinsics, all submitData,
+five actual TransactionFeePaid events. Tips zero. Compare raw
+System.Events state from two independent archive endpoints for block
+3891947, identical response and little-endian amount present. This
+cross-check is limited to one event raw bytes; other sample events
+decoded via Sidecar. Do not annualize short nonrandom sample. | Block |
+Extrinsic | actual_fee AVAIL | |---|---|---:| | 3891947 |
+<code>0x35a099812afe4e9f16ae9f7b97561c3fb3ea03e4ac247e5eadf0aef0cfa464c3</code>
+| 0.309691338147079281 | | 3891952 |
+<code>0x65f404afd81a362858b118393af92d49723789e4d5c1fde1f8bab941f08a818a</code>
+| 0.127479414018178615 | | 3891969 |
+<code>0x451faf381dfc20d843f6c2bdbffd810dd2bd9c075ab88b0e06e9032b0bf1c1fa</code>
+| 0.309498902966569646 | | 3891993 |
+<code>0xa7fd8bc913b7b658bdb59279408f5934de9e18328c2c0621f8136c98ae3c3844</code>
+| 0.308750341029904991 | | 3891997 |
+<code>0x2d1cb783a45331941eac17a0ee3694e46c3e30cbb96839687e9923c20dec42b1</code>
+| 0.127472114193281492 |</p>
+<p>Total 1.182892110355014025 AVAIL. The cached earlier 30d estimate
+20,600 AVAIL remains unverified by full scan. Gross fee ≠ protocol
+retained revenue ≠ buyback ≠ burn.</p>
+<h2 id="latest-5-nexus-monetization--buyback--scoped-forensic-check">5.
+Nexus monetization &amp; buyback — scoped forensic check</h2>
+<p>Official vault address 0xa009A9Fdc0eF474e7A3938a89f80329139291568
+across supported chains. Official docs distinguish Nexus solvers from
+Mayan/Relay and escrow deposits from solver repayments. Each quote uses
+one provider. Neither vault balances nor incoming user principal are
+recognized revenue. Base direct RPC sample 74,143,214–74,145,213 (400s)
+found zero USDC Transfer events into/out of this vault; code 130 bytes,
+USDC balance zero. Arbitrum comparable block count covers only 582s;
+code 130 bytes and USDC balance zero but logs blocked. Ethereum dRPC
+rate-limited. This explicitly does not establish total Nexus
+usage/revenue zero. Need independent fee invoice/retained-revenue
+ledger, protocol fee receiver, swaps executed with fee-funded assets,
+AVAIL acquired, destination and burn/distribution evidence to conclude
+buyback occurred. No transaction-level aggregate substantiated. For all
+routes: amount received from user - principal repaid - pass-through
+gas/LP/solver/refunds = retained fee, if attribution permits. Exclude
+returned principal and third-party provider turnover.</p>
+<h2
+id="latest-6-arcana-acquisition--contract-and-flow-reconciliation">6.
+Arcana acquisition — contract and flow reconciliation</h2>
+<p>Official deal Aug 27 2025, 4 XAR : 1 AVAIL, 50% unlock after six
+months, 50% after twelve; team vesting 3 years; staking-equivalent
+locked reward promised separately. Code at
+0x384eCF4a80a71bB4aAe77aE287DC78Dc100c58E4 confirms deposit deadline
+2026-02-27 20:00 UTC, unlocks 2026-02-28 and 2026-08-28 20:00 UTC. Gate
+completion Sep 1 2026. Code includes owner drain function, so net state
+alone cannot establish cumulative user claims. Swap portal frontend
+contains verified contract address; independently checked code and
+native ERC20 balance calls at ETH block 26,692,275.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th style="text-align: right;">Tokens</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>XAR max/total</td>
+<td style="text-align: right;">1,000,000,000</td>
+<td>ERC20 totalSupply</td>
+</tr>
+<tr class="even">
+<td>Nominal principal upper bound at 4:1</td>
+<td style="text-align: right;">250,000,000 AVAIL</td>
+<td>arithmetic; not necessarily minted or payable through this
+contract</td>
+</tr>
+<tr class="odd">
+<td>XAR deposited (303 indexed Transfer rows)</td>
+<td style="text-align: right;">193,628,689.720111 XAR</td>
+<td>five Etherscan pages, amount tooltip precision</td>
+</tr>
+<tr class="even">
+<td>XAR balance at snapshot</td>
+<td style="text-align: right;">193,628,689.720111 XAR</td>
+<td>direct balanceOf</td>
+</tr>
+<tr class="odd">
+<td>Deposits / 4</td>
+<td style="text-align: right;">48,407,172.430028 AVAIL</td>
+<td>theoretical equivalent for this contract; no claim of remaining
+liability</td>
+</tr>
+<tr class="even">
+<td>AVAIL received (10 transfers)</td>
+<td style="text-align: right;">34,019,435.000000 AVAIL</td>
+<td>indexed transfer ledger</td>
+</tr>
+<tr class="odd">
+<td>AVAIL paid by Withdraw (143 transfers)</td>
+<td style="text-align: right;">31,840,488.651244 AVAIL</td>
+<td>indexed method labels, not full claim ledger</td>
+</tr>
+<tr class="even">
+<td>Other AVAIL outbound (2 transfers)</td>
+<td style="text-align: right;">16,058.270680 AVAIL</td>
+<td>Aggregate3 and Redeem Delegatio... labels</td>
+</tr>
+<tr class="odd">
+<td>AVAIL net retained</td>
+<td style="text-align: right;">2,162,888.078076 AVAIL</td>
+<td>indexed incoming − outgoing</td>
+</tr>
+<tr class="even">
+<td>AVAIL RPC balance</td>
+<td style="text-align: right;">2,162,888.078076 AVAIL</td>
+<td>exact reconciliation within 1e-5 AVAIL</td>
+</tr>
+</tbody>
+</table>
+<p>459 indexed token transfer rows, 459 distinct transaction hashes,
+2025-08-27 to 2026-11-07. One unrelated HEX incoming excluded. Indexed
+UI exposes amount precision in tooltips; reconciliation within ~1e-5
+token independently validates summed totals but not legal ownership,
+claims, or off-contract settlement. XAR deposit / 4 ≈ 48.407m (1.16% of
+native circulating); gross possible nominal upper bound ≈ 6.0% of
+present circulating. Explicitly distinguish pre-existing AVAIL inventory
+vs new native mint: no additional issuance attribution is proven by swap
+flows. No complete acquisition cost, team liabilities or consolidated
+revenue available. Product upside: Arcana's
+MPC/wallet/auth/chain-abstraction team and technology accelerate Nexus.
+The actual financial return requires incremental attributable net fees,
+cost and retention.</p>
+<h2 id="latest-7-dashboard-and-reproducibility">7. Dashboard and
+reproducibility</h2>
+<p>Offline interactive HTML uses historical native state, direct ETH
+snapshot, status labels, Arcana ledger, fee sample and scenario
+calculator. Source JSON and CSV accompany it. Native monthly balance
+snapshots show net movement only; complete gross transfer histories not
+retrieved. On-chain classifications are evidence-tiered. No live feed,
+no GitHub publication, no portfolio return forecast. Status:
+<strong>WAIT FOR EVIDENCE</strong> on net monetization and actual
+buyback.</p>
+<h2 id="latest-sources">Sources</h2>
+<ol type="1">
+<li><a href="https://www.availproject.org/token">Official token
+allocations</a></li>
+<li><a
+href="https://www.availproject.org/api/circulating-supply">Official
+circulating supply API</a></li>
+<li><a
+href="https://blog.availproject.org/avail-the-token-powering-blockchain-unification/">Official
+foundation allocation address</a></li>
+<li><a href="https://avail.rpc.kjnodes.com">Native archive RPC
+1</a></li>
+<li><a href="https://avail.api.onfinality.io/public">Native archive RPC
+2</a></li>
+<li><a
+href="https://avail.api.onfinality.io/rest/public/blocks/head">Sidecar
+decoded finalized blocks</a></li>
+<li><a
+href="https://avail.subscan.io/system_token_detail?unique_id=AVAIL">Subscan
+historical rich list</a></li>
+<li><a href="https://arkm.com/explorer/token/avail">Arkham AVAIL entity
+labels</a></li>
+<li><a href="https://arkm.com/explorer/entity/sevenx-ventures">Arkham
+SevenX</a></li>
+<li><a
+href="https://etherscan.io/token/0xeeb4d8400aeefafc1b2953e0094134a887c76bd8">Ethereum
+ERC20 AVAIL</a></li>
+<li><a
+href="https://etherscan.io/tx/0xef12089d533a438f369a64f6f3128a7c89e65b40b5f7fabf1dc8059a3aabb1ba">Receipt
+inspected directly</a></li>
+<li><a href="https://docs.availproject.org/docs/nexus/contracts">Nexus
+vault contracts</a></li>
+<li><a
+href="https://blog.availproject.org/how-avail-nexus-works-simplifying-multichain-fragmentation/">Nexus
+fee mechanics</a></li>
+<li><a
+href="https://docs.availproject.org/docs/nexus/concepts/solvers">Nexus
+solvers and fees</a></li>
+<li><a
+href="https://blog.availproject.org/avail-acquires-arcana-to-accelerate-multichain-scalability/">Arcana
+acquisition</a></li>
+<li><a href="https://xarswap.availproject.org/">Official swap
+portal</a></li>
+<li><a
+href="https://www.codeslaw.app/contracts/ethereum/0x384ecf4a80a71bb4aae77ae287dc78dc100c58e4">Arcana
+migration contract code</a></li>
+<li><a
+href="https://etherscan.io/tokentxns?a=0x384eCF4a80a71bB4aAe77aE287DC78Dc100c58E4&amp;ps=100&amp;p=1">Arcana
+token transfers (five pages indexed)</a></li>
+<li><a href="https://www.gate.com/announcements/article/101478">Gate
+migration notice</a></li>
+</ol>
+</article><article id="original"><p><strong>Historical baseline — earlier snapshot.</strong> Use the latest report above where dates, measurements or interpretations have been superseded. Only the Dec 23 evidence archive is included here.</p><h1 id="prior-avail--token-research--on-chain-intelligence">AVAIL —
+Token Research &amp; On-chain Intelligence</h1>
+<p><strong>Research date:</strong> 21 December 2026 |
+<strong>Researcher:</strong> Marina Rebeeva — Investment Research
+Portfolio<br />
+<strong>Scope:</strong> token economics, supply, DA usage, Nexus/Atomic,
+investor and wallet intelligence, valuation sensitivity.<br />
+<strong>Status:</strong> preliminary research; WAIT FOR EVIDENCE.
+Public-source checks, not a full RPC audit. Review before
+publication.</p>
+<h2 id="prior-1-investment-thesis-and-key-findings">1. Investment thesis
+and key findings</h2>
+<p>Avail is a modular data-availability (DA) network that has broadened
+into cross-chain deposits, intent routing and trading. It is an
+infrastructure project, not a conventional equity claim on operating
+cash flows. The key question is whether its products create sufficient
+<em>external, durable AVAIL demand</em> to offset staking issuance and
+large vesting releases.</p>
+<ul>
+<li>Near Dec 21 reference price <span
+class="math inline">0.00107989, <em>c</em><em>i</em><em>r</em><em>c</em><em>u</em><em>l</em><em>a</em><em>t</em><em>i</em><em>n</em><em>g</em><em>c</em><em>a</em><em>p</em> </span>4.490m,
+current issued supply valuation ~$12.180m. Initial supply 10bn; recent
+estimated total 11.279bn; official circulating supply 4.157bn (36.86% of
+total). Supply is not a hard-capped maximum.</li>
+<li>Announced fundraising $75m by June 2024, versus much smaller token
+valuation today. This is not net asset value or evidence of remaining
+corporate cash.</li>
+<li>Cached Cumulo near Dec 18: ~137k DA calls and 20.6k AVAIL gross
+chain fees over 30 days (~$22 at reference price). Coverage issue: some
+days show nonzero DA calls but zero bytes. Independent raw block
+reconstruction required.</li>
+<li>Nexus official token mechanics say fee revenue supports market AVAIL
+buybacks. No verified total buyback amounts, destination, burn or holder
+payouts found in public materials consulted; unknown is NOT zero.</li>
+<li>CoinGecko Dec 21 shows a 220.24m AVAIL release around Dec 23,
+matching simple official allocation math; ~5.30% current circulating
+supply. Other trackers disagree.</li>
+<li>Largest Ethereum holder is a <strong>contract</strong>, and
+transfers link it to bridging; do not classify as one beneficial
+investor. Wallet #2 sent 34.85m AVAIL to an address labeled FalconX on
+Nov 13; transfer verified by two explorer pages, sale not
+established.</li>
+<li>Spot liquidity is thin: selected 5 CEX markets have aggregate
+indicative -2% bid depth ~<span
+class="math inline">17.43<em>k</em><em>o</em><em>n</em><em>a</em><em>D</em><em>e</em><em>c</em>21<em>C</em><em>o</em><em>i</em><em>n</em><em>G</em><em>e</em><em>c</em><em>k</em><em>o</em><em>d</em><em>i</em><em>s</em><em>p</em><em>l</em><em>a</em><em>y</em>.<em>U</em><em>p</em><em>c</em><em>o</em><em>m</em><em>i</em><em>n</em><em>g</em><em>r</em><em>e</em><em>l</em><em>e</em><em>a</em><em>s</em><em>e</em><em>n</em><em>o</em><em>t</em><em>i</em><em>o</em><em>n</em><em>a</em><em>l</em> </span>238k,
+roughly 13.6x that shallow snapshot. Not an execution simulation or
+selling forecast.</li>
+</ul>
+<h2 id="prior-2-market-and-valuation-snapshot">2. Market and valuation
+snapshot</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th style="text-align: right;">Value</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reference quote</td>
+<td style="text-align: right;">$0.00107989</td>
+<td>structured crypto quote, Dec 21 intraday</td>
+</tr>
+<tr class="even">
+<td>24h change</td>
+<td style="text-align: right;">−3.97%</td>
+<td>same feed</td>
+</tr>
+<tr class="odd">
+<td>Circulating supply</td>
+<td style="text-align: right;">4,157,430,413 AVAIL</td>
+<td>official API [1]</td>
+</tr>
+<tr class="even">
+<td>Estimated total supply</td>
+<td style="text-align: right;">11,279,012,653</td>
+<td>Dec 20 CryptoSlate [2]</td>
+</tr>
+<tr class="odd">
+<td>Circulating cap</td>
+<td style="text-align: right;">$4,489,568</td>
+<td>price × official circ</td>
+</tr>
+<tr class="even">
+<td>Current-total-supply FDV proxy</td>
+<td style="text-align: right;">$12,180,093</td>
+<td>price × total; not max-supply valuation</td>
+</tr>
+<tr class="odd">
+<td>Circulating fraction</td>
+<td style="text-align: right;">36.86%</td>
+<td>calculated, mixed-date</td>
+</tr>
+<tr class="even">
+<td>FDV / cap</td>
+<td style="text-align: right;">2.713x</td>
+<td>calculated</td>
+</tr>
+<tr class="odd">
+<td>New total vs initial 10bn</td>
+<td style="text-align: right;">+1.279bn / +12.79%</td>
+<td>net change; sources of issuance require native audit</td>
+</tr>
+<tr class="even">
+<td>ATH (vendor)</td>
+<td style="text-align: right;">$0.2439236</td>
+<td>Binance [3]; other vendors ~$0.2395</td>
+</tr>
+<tr class="odd">
+<td>Drawdown</td>
+<td style="text-align: right;">−99.56%</td>
+<td>calculated</td>
+</tr>
+<tr class="even">
+<td>24h reported trading turnover</td>
+<td style="text-align: right;">~$163k</td>
+<td>Dec 20 CryptoSlate, not market depth</td>
+</tr>
+</tbody>
+</table>
+<p>Cross-check: Catapult Dec 21 09:40 UTC <span
+class="math inline">0.001075, <em>c</em><em>i</em><em>r</em><em>c</em> 4.16<em>b</em><em>n</em><em>a</em><em>n</em><em>d</em><em>t</em><em>o</em><em>t</em><em>a</em><em>l</em> 11.28<em>b</em><em>n</em>[4].<em>C</em><em>o</em><em>i</em><em>n</em><em>G</em><em>e</em><em>c</em><em>k</em><em>o</em><em>d</em><em>i</em><em>r</em><em>e</em><em>c</em><em>t</em><em>p</em><em>a</em><em>g</em><em>e</em><em>D</em><em>e</em><em>c</em>21 </span>0.001073,
+cap $4.463m, turnover $140k [5]. Use the reference quote consistently
+for calculations; market and order-book values move. Official
+total-supply API did not load previously; direct native state not
+independently queried.</p>
+<p>Selected historical structured pricing closes (sample days, not
+month-end): Aug 15 2024 $0.141296; Dec 13 2024 $0.11606; Mar 13 2025
+$0.0275683; Jun 11 $0.019708; Sep 9 $0.01287228; Dec 8 $0.00687949; Mar
+8 2026 $0.00463186; Jun 6 $0.0029077; Sep 4 $0.00260434; Dec 21 intraday
+$0.00107989. Versus start-of-year reference $0.0064842, ~83% decline. No
+causal decomposition established.</p>
+<h2 id="prior-3-venture-financing-and-corporate-runway">3. Venture
+financing and corporate runway</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Round</th>
+<th>Date</th>
+<th style="text-align: right;">Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pre-seed</td>
+<td>pre-2024</td>
+<td style="text-align: right;">$5m (reported)</td>
+</tr>
+<tr class="even">
+<td>Seed</td>
+<td>Feb 26 2024</td>
+<td style="text-align: right;">$27m</td>
+</tr>
+<tr class="odd">
+<td>Series A</td>
+<td>June 4 2024 announcement</td>
+<td style="text-align: right;">$43m</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td></td>
+<td style="text-align: right;">$75m</td>
+</tr>
+</tbody>
+</table>
+<p>Founders Fund, Dragonfly, Cyber Fund, SevenX, Figment, Nomad,
+HashKey, Mirana, Foresight among reported backers [6–8]. Seed reportedly
+structured using future-token agreements; precise instrument terms,
+investor allocations, acquisition prices and returns are not
+public/verified. Do not divide <span
+class="math inline">75<em>m</em><em>b</em><em>y</em><em>t</em><em>h</em><em>e</em>1.4125<em>b</em><em>n</em><em>i</em><em>n</em><em>v</em><em>e</em><em>s</em><em>t</em><em>o</em><em>r</em><em>a</em><em>l</em><em>l</em><em>o</em><em>c</em><em>a</em><em>t</em><em>i</em><em>o</em><em>n</em><em>t</em><em>o</em><em>i</em><em>n</em><em>f</em><em>e</em><em>r</em><em>a</em><em>l</em><em>l</em><em>r</em><em>o</em><em>u</em><em>n</em><em>d</em><em>p</em><em>r</em><em>i</em><em>c</em><em>e</em><em>s</em>.<em>N</em><em>o</em><em>c</em><em>u</em><em>r</em><em>r</em><em>e</em><em>n</em><em>t</em><em>v</em><em>e</em><em>r</em><em>i</em><em>f</em><em>i</em><em>e</em><em>d</em><em>c</em><em>o</em><em>r</em><em>p</em><em>o</em><em>r</em><em>a</em><em>t</em><em>e</em><em>c</em><em>a</em><em>s</em><em>h</em>, <em>d</em><em>e</em><em>b</em><em>t</em>, <em>c</em><em>a</em><em>s</em><em>h</em><em>b</em><em>u</em><em>r</em><em>n</em><em>o</em><em>r</em><em>r</em><em>u</em><em>n</em><em>w</em><em>a</em><em>y</em>.<em>O</em><em>l</em><em>d</em><em>e</em><em>r</em><em>S</em><em>u</em><em>b</em><em>s</em><em>c</em><em>a</em><em>n</em><em>t</em><em>r</em><em>e</em><em>a</em><em>s</em><em>u</em><em>r</em><em>y</em><em>b</em><em>a</em><em>l</em><em>a</em><em>n</em><em>c</em><em>e</em>392.745<em>m</em><em>A</em><em>V</em><em>A</em><em>I</em><em>L</em><em>w</em><em>o</em><em>u</em><em>l</em><em>d</em><em>m</em><em>a</em><em>r</em><em>k</em> </span>424k
+today but is not verified current balance or corporate fiat cash.
+Fundraising is not a price floor.</p>
+<h3
+id="prior-arcana-acquisition--additional-supply-and-operating-risk">Arcana
+acquisition — additional supply and operating risk</h3>
+<p>Official Aug 27 2025 acquisition: technology and team; 100% XAR
+supply acquired with 4 XAR : 1 AVAIL swap. Public holder release in two
+phases (50% after six months, 50% after twelve months),
+staking-equivalent rewards on locked allocation, team vesting over three
+years [9]. Gate confirmed XAR migration Sep 1 2026 [10]. Distinguish
+migration-related distribution, existing allocation grants, additional
+minting and staking rewards. Quantities actually delivered and whether
+AVAIL came from existing reserves or new issuance not verified. Do not
+add the entire XAR nominal supply to AVAIL outstanding. Announced Arcana
+developer/wallet/transaction totals are historic Arcana metrics, not
+current paid Nexus activity. The acquisition creates product upside but
+possible extra distribution and expenses.</p>
+<h2 id="prior-4-tokenomics-dilution-and-december-unlock">4. Tokenomics,
+dilution and December unlock</h2>
+<p>Original 10bn allocation from official token page [11]. Regulatory
+MiCA whitepaper identifies issuer-retained community/research +
+ecosystem total 53.875% [12].</p>
+<table>
+<thead>
+<tr class="header">
+<th>Original category</th>
+<th style="text-align: right;">Allocation</th>
+<th style="text-align: right;">Tokens</th>
+<th style="text-align: right;">TGE</th>
+<th style="text-align: right;">Cliff</th>
+<th>Vesting</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ecosystem</td>
+<td style="text-align: right;">30%</td>
+<td style="text-align: right;">3bn</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">12 months; 0%</td>
+<td>36 mo</td>
+</tr>
+<tr class="even">
+<td>Community &amp; research</td>
+<td style="text-align: right;">23.875%</td>
+<td style="text-align: right;">2.3875bn</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">12 mo; 0%</td>
+<td>36 mo</td>
+</tr>
+<tr class="odd">
+<td>Contributors</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">2bn</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">12 mo; 25%</td>
+<td>36 mo</td>
+</tr>
+<tr class="even">
+<td>Investors</td>
+<td style="text-align: right;">14.125%</td>
+<td style="text-align: right;">1.4125bn</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">12 mo; 25%</td>
+<td>18 mo</td>
+</tr>
+<tr class="odd">
+<td>Unification drop</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">.6bn</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Future public initiatives</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">.6bn</td>
+<td style="text-align: right;">100% per table</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>TGE-eligible 2.2775bn from published table; not necessarily
+distributed or circulating at TGE. Team+investor allocation 34.125%.
+Issuer-retained allocation 53.875% does not imply dispersed beneficial
+owners.</p>
+<h3 id="prior-december-2223-watch-window-updated-cross-check">December
+22–23 watch window (updated cross-check)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th style="text-align: right;">Simple monthly unlock calculation</th>
+<th style="text-align: right;">CoinGecko Dec 23</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ecosystem</td>
+<td style="text-align: right;">2.4bn / 36</td>
+<td style="text-align: right;">66.67m</td>
+</tr>
+<tr class="even">
+<td>Community &amp; research</td>
+<td style="text-align: right;">1.91bn / 36</td>
+<td style="text-align: right;">53.06m</td>
+</tr>
+<tr class="odd">
+<td>Core contributors</td>
+<td style="text-align: right;">1.5bn / 36</td>
+<td style="text-align: right;">41.67m</td>
+</tr>
+<tr class="even">
+<td>Investors</td>
+<td style="text-align: right;">1.059375bn / 18</td>
+<td style="text-align: right;">58.85m</td>
+</tr>
+<tr class="odd">
+<td>Total</td>
+<td style="text-align: right;">220.243m</td>
+<td style="text-align: right;">220.24m</td>
+</tr>
+</tbody>
+</table>
+<p>CoinGecko latest direct page [5] matches the official
+residual-allocation reconstruction. This is scheduled, not verified
+released. Blockworks [13] estimated 224.90m Dec 22 (different
+team/investor rates), Jan 22 and Feb 22 162.58m each; Catapult/CMC [4]
+earlier estimated 228.32m Dec 23; RootData different assumption 209.13m
+Dec 22. The range is a tracker methodology conflict, not four separate
+unlocks. No wallet-level actual schedule confirmed. Verify after Dec 23
+on native and EVM chain. Do not claim the investor tranche is
+permanently over solely because a tracker omits it in January.</p>
+<p>At reference price, 220.243m = ~$237,838, 5.30% of current
+circulating float and 1.95% of estimated total. Even if 100% enters
+reported float (not necessarily sold), unchanged market cap would imply
+<span class="math inline">0.00102556(−5.03</span>238k. Both are
+algebraic sensitivities, not price forecasts.</p>
+<p>TokenRadar [14] models ~2.31bn release over next 12 months including
+PoS issuance. Not circulating forecast. Catapult/CMC earlier unlocked
+estimate ~6.78bn, official circ 4.157bn: inconsistent definitions. Use
+separate released, circulating, bonded, transferable, locked and issued
+fields.</p>
+<h3 id="prior-constant-cap-12-month-dilution-test">Constant-cap 12-month
+dilution test</h3>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Fraction of 2.31bn estimated releases
+entering float</th>
+<th style="text-align: right;">Future float</th>
+<th style="text-align: right;">Price at unchanged $4.49m cap</th>
+<th style="text-align: right;">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">25%</td>
+<td style="text-align: right;">4.735bn</td>
+<td style="text-align: right;">$0.000948</td>
+<td style="text-align: right;">−12.2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">5.312bn</td>
+<td style="text-align: right;">$0.000845</td>
+<td style="text-align: right;">−21.7%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">6.467bn</td>
+<td style="text-align: right;">$0.000694</td>
+<td style="text-align: right;">−35.7%</td>
+</tr>
+</tbody>
+</table>
+<p>No additional inflation double count in this release model. Actual
+market cap, reward issuance, unlock flows and trading vary.</p>
+<h2 id="prior-5-network-health-staking-and-revenue">5. Network health,
+staking and revenue</h2>
+<p>Subscan older cache [15]: 11.244bn total issuance, 3.732bn bonded,
+3.711bn staked, 3.728bn transferable, 392.745m treasury, inflation
+3.64%, 205,539 holders and 292,447 accounts. Official landing page shows
+4.5bn+ stake, 80 validators; Cumulo near Dec 18 shows 3.64bn active
+stake, 70 validators, mean commission 16.99%, Nakamoto coefficient 24
+for &gt;33% stake [16]. Different snapshots and definitions; no
+RPC-reconciled current stake. Active stake at research quote ~<span
+class="math inline">3.93<em>m</em>, <em>n</em><em>o</em><em>t</em><em>a</em><em>t</em><em>t</em><em>a</em><em>c</em><em>k</em><em>c</em><em>o</em><em>s</em><em>t</em>.<em>O</em><em>l</em><em>d</em><em>e</em><em>r</em>3.64</span>443k.
+Not verified prospective schedule. RootData lists 5%, illustrating
+conflict; actual runtime issuance and reward data required. Staking
+guide [17] says inflation finances rewards and transaction fees accrue
+to block producers. APY is neither external profit nor passive
+tokenholder cash yield.</p>
+<h3 id="prior-da-30-day-indexed-snapshot-near-dec-18-secondary">DA
+30-day indexed snapshot (near Dec 18, secondary)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Transactions</td>
+<td style="text-align: right;">141,754</td>
+</tr>
+<tr class="even">
+<td>DA calls</td>
+<td style="text-align: right;">137,049 (96.7%)</td>
+</tr>
+<tr class="odd">
+<td>Indexed DA bytes</td>
+<td style="text-align: right;">4.78 GB</td>
+</tr>
+<tr class="even">
+<td>Gross network fees</td>
+<td style="text-align: right;">20,600 AVAIL</td>
+</tr>
+<tr class="odd">
+<td>USD at reference price</td>
+<td style="text-align: right;">$22.25</td>
+</tr>
+<tr class="even">
+<td>Annualized fees (sensitivity)</td>
+<td style="text-align: right;">250,633 AVAIL / ~$271</td>
+</tr>
+<tr class="odd">
+<td>Fees vs modeled annual inflation</td>
+<td style="text-align: right;">~0.061% in token units</td>
+</tr>
+</tbody>
+</table>
+<p>Source [16] cached explorer; live HTML did not expose underlying
+dataset previously. Not independently validated by archival RPC. Dec 6
+5,606 DA calls 217.71MB; Dec 10 5,558 and 226.19MB; Dec 11 2,978 and
+92.55MB; Dec 12 1,054 &amp; 0 bytes; Dec 14 1,241 &amp; 0; Dec 17 1,111
+&amp; 0. Possible parser/metadata/coverage issue; do not claim network
+has stopped. Version 56 in earlier Subscan vs 57 in Cumulo, not proof
+runtime changes caused anomaly. Audit raw finalized payloads and fee
+events. Conversion at current quote not realized historical USD.
+Annualized gross fees do not measure total protocol revenue, net profit
+or buybacks.</p>
+<h2 id="prior-6-product-adoption-nexus-and-value-capture">6. Product
+adoption, Nexus and value capture</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Product</th>
+<th>Function</th>
+<th>Monetization test</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DA</td>
+<td>KZG commitments, data availability sampling, rollup posting</td>
+<td>fees, byte volume, active paying apps and retention</td>
+</tr>
+<tr class="even">
+<td>Nexus</td>
+<td>Intent routing, multichain balances/deposits, solvers</td>
+<td>actual net fees after gas/bridge/solver/LP costs</td>
+</tr>
+<tr class="odd">
+<td>Atomic</td>
+<td>Trade venue routing and atomic settlement</td>
+<td>attributable routing fee and direct AVAIL linkage</td>
+</tr>
+<tr class="even">
+<td>Fusion/shared security</td>
+<td>security roadmap</td>
+<td>verified live deployments, real fees and stake</td>
+</tr>
+</tbody>
+</table>
+<p>DA mainnet 23 July 2024 [18]. Official March 2026 AVAIL token
+mechanism [19] describes Nexus protocol revenue feeding purchases of
+AVAIL. Developers integrate via Nexus SDK [20]; providers include
+Mayan/Relay and Nexus solvers. Product site testimonials mention
+QuickSwap, Clober, Bean, Atlantis, KalqiX, Space &amp; Time. Atomic July
+2026 official release names QuickSwap, KyberSwap and KalqiX [21].
+Integrations, entire partner volumes, theoretical throughput and maximum
+transfer limits are not Avail revenue. Count only transactions actually
+attributable to AVAIL.</p>
+<p>Cumulo Nexus cached dashboard [22] 17 Dec showed zero intents/volume
+and zero active chains; this conflicts with official product
+availability so likely incomplete telemetry; do <strong>not</strong>
+report global Nexus revenue/volume as zero. No reliable net revenue,
+buyback totals, destination or burn transactions identified in consulted
+sources. Search limitation ≠ proof of absence.</p>
+<p>Value capture audit path: stablecoin/user fee → separate pass-through
+gas/LP/solver/provider fees → project retained fee → wallet/contract →
+AVAIL market purchase → burn/treasury/staking/distribution → subsequent
+transfers. Avoid double-counting fees converted to AVAIL for DA, market
+purchases funded by same revenue, and treasury recycling. Buyback alone
+is not a burn or tokenholder distribution. A staking reward minted by
+inflation is not cash flow to passive holders.</p>
+<h2 id="prior-7-cross-chain-contract-verification-and-ownership">7.
+Cross-chain contract verification and ownership</h2>
+<p>Verified official addresses [23,24] (same as previously provisional
+dashboard candidates): | Chain | AVAIL contract | Representation |
+|---|---|---| | Native | Native token (not ERC-20) | Main supply | |
+Ethereum | 0xeeb4d8400aeefafc1b2953e0094134a887c76bd8 | VectorX bridge
+representation, 18 decimals | | Base |
+0xd89d90d26b48940fa8f58385fe84625d468e057a | Wormhole, 18 decimals | |
+BNB Chain | 0x39702843a6733932ec7ce0dde404e5a6dbd8c989 | bridged
+Wormhole, 18 decimals |</p>
+<p>Historic explorer caches [25–27], NOT today: Ethereum 873.08m tokens
+~3,443 holders (5 months old); Base 65.49m ~10,323 holders (4 months
+old); BSC 322.94m ~1,840 holders (5 months old). Do not sum these
+mixed-date wrapper supplies and native issuance; Base/BSC may be secured
+by Ethereum escrow already counted in Ethereum supply. Same economic
+token can be held at origin + represented at destination. Do not add
+holder counts as unique people. Query native totalIssuance and same-time
+EVM totalSupply, verify bridge lock/burn/mint accounting.</p>
+<h3 id="prior-ethereum-top-holder-audit">Ethereum top holder audit</h3>
+<p>Yieldo Dec 20 21:28 UTC [28]: 4,127 Ethereum holders, top ten 79.13%
+of Ethereum representation. Catapult Dec 20 00:18 UTC [4] 4.09k holders,
+top ten 83.06% (different data and denominator). Neither is global
+top-10 concentration. A meaningful ex-infrastructure holder measure
+requires classification first.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Holder</th>
+<th style="text-align: right;">Reported AVAIL balance (Catapult early
+Dec 20)</th>
+<th style="text-align: right;">Yieldo share (later snapshot)</th>
+<th>Classification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0x2e65520ff593b583a2e5895174ef7f40f78a90bd</td>
+<td style="text-align: right;">365.85m</td>
+<td style="text-align: right;">38.60%</td>
+<td>proxy contract confirmed by Etherscan [29]; transfer in bridge flow
+[30], likely infrastructure; exact ownership/roles needs contract
+audit</td>
+</tr>
+<tr class="even">
+<td>0x6892ba7febc703d19aebb35b79846f1fe33153c8</td>
+<td style="text-align: right;">101.83m</td>
+<td style="text-align: right;">10.76%</td>
+<td>unidentified holder; actual transfer to FalconX-labeled address
+below</td>
+</tr>
+<tr class="odd">
+<td>0xc882b111a75c0c657fc507c04fbfcd2cc984f071</td>
+<td style="text-align: right;">60.46m</td>
+<td style="text-align: right;">6.39%</td>
+<td>Gate.io 5 per Yieldo (unverified exchange label)</td>
+</tr>
+<tr class="even">
+<td>0x013f…af5591</td>
+<td style="text-align: right;">58.11m</td>
+<td style="text-align: right;">6.14%</td>
+<td>unknown</td>
+</tr>
+<tr class="odd">
+<td>0xe71f731c2b76b145354a2bd9e8216f7b0e40d555</td>
+<td style="text-align: right;">50.32m</td>
+<td style="text-align: right;">5.29%</td>
+<td>Uniswap V3 USDC/AVAIL pair confirmed Etherscan [31]</td>
+</tr>
+<tr class="even">
+<td>0x0d6f…d2c859</td>
+<td style="text-align: right;">50.11m</td>
+<td style="text-align: right;">5.29%</td>
+<td>unknown</td>
+</tr>
+<tr class="odd">
+<td>0xdee3…232dba</td>
+<td style="text-align: right;">35.22m</td>
+<td style="text-align: right;">3.72%</td>
+<td>unknown</td>
+</tr>
+</tbody>
+</table>
+<p>Different timestamp / denominator, values shown side by side only; do
+not reconstruct a false unified snapshot. If the contract, CEX label and
+LP pool are removed (38.60 + 6.39 + 5.29 = 50.28% of representation),
+remaining reported top ten hold 28.85% of gross representation; not the
+top-ten share of remaining beneficial float. Unknown contracts/wallets
+may still be infrastructure, custody or nominees. No evidence identifies
+Founders Fund/Dragonfly balances. No current native rich-list audit.</p>
+<p><strong>New transaction evidence — Nov 13 2026</strong></p>
+<ul>
+<li>Ethereum block 26,404,743; timestamp 2026-11-13 08:07:23 UTC; status
+successful.</li>
+<li>ERC-20 transfer 34,850,000 AVAIL.</li>
+<li>Sender: 0x6892bA7fEBc703D19aEBb35b79846f1fE33153c8.</li>
+<li>Recipient: 0x1157A2076b9bB22a85CC2C162f20fAB3898F4101, labeled
+FalconX Hot Wallet 1 in two explorer displays [32,33].</li>
+<li>Transaction:
+0xef12089d533a438f369a64f6f3128a7c89e65b40b5f7fabf1dc8059a3aabb1ba.</li>
+<li>At today's ref price <span
+class="math inline">37, 634; <em>t</em><em>r</em><em>a</em><em>c</em><em>k</em><em>e</em><em>r</em><em>c</em><em>o</em><em>n</em><em>t</em><em>e</em><em>m</em><em>p</em><em>o</em><em>r</em><em>a</em><em>n</em><em>e</em><em>o</em><em>u</em><em>s</em><em>U</em><em>S</em><em>D</em><em>m</em><em>a</em><em>r</em><em>k</em><em>s</em><em>d</em><em>i</em><em>f</em><em>f</em><em>e</em><em>r</em>( </span>59–61k).
+Use token count as robust evidence. 0.84% of current circulating
+(mixed-time context).</li>
+<li>Not a proven sale, insider disposal, market manipulation or
+ownership change. FalconX can be custody/OTC/liquidity; reconstruct
+preceding and subsequent transfer chains and exchange net flows. Direct
+raw RPC receipt not independently retrieved.</li>
+</ul>
+<h2 id="prior-8-market-liquidity-and-listing-risk">8. Market liquidity
+and listing risk</h2>
+<p>CoinGecko direct Dec 21 display [5], market rows rounded: | Venue |
++2% depth (<span class="math inline">)|−2</span>) | reported 24h
+turnover ($) | |---|---:|---:|---:| | Bybit | 3,374.03 | 7,568.69 |
+39,622.48 | | Gate | 586.00 | 1,411.62 | 6,637.13 | | MEXC | 94.59 |
+1,404.74 | 52,083.83 | | Ourbit | 2,798.38 | 6,181.59 | 11,665.57 | |
+KuCoin (anomaly flagged) | 322.00 | 866.05 | 12,388.00 | |
+<strong>Selected CEX total</strong> | <strong>7,175.00</strong> |
+<strong>17,432.69</strong> | <strong>122,397.01</strong> | | Uniswap V3
+ETH | 1,119.59 | 1,116.23 | 687.58 | | PancakeSwap V3 BSC (anomaly
+flagged) | 1,973.65 | 1,967.72 | 2,384.26 |</p>
+<p>This is non-atomic, secondary indexed order-book/depth data; summing
+different venues does not imply a user can execute total at same price.
+Fees, slippage, access and transfer constraints omitted. Snapshot
+measurement differs from prior day's volume and the CEX +2% depth number
+is not bid-side sell liquidity. 220.24m unlock mark ~<span
+class="math inline">237.8<em>k</em>/<em>s</em><em>e</em><em>l</em><em>e</em><em>c</em><em>t</em><em>e</em><em>d</em><em>C</em><em>E</em><em>X</em> − 2</span>17.43k
+= ~13.64x. A hypothetical 10% unlock sale mark ~$23.8k exceeds the
+selected quoted depth; not a prediction. Reported turnover is not
+executable liquidity. Phemex officially delisted AVAIL spot July 6 2026
+[34]; not proof all other listings at risk. Binance Alpha is distinct
+from Binance main spot. Yieldo Dec 21 secondary withdrawal status showed
+Bitget suspended while some others available; verify each exchange
+directly. Extremely shallow market amplifies volatility and exit
+risk.</p>
+<h2 id="prior-9-competition">9. Competition</h2>
+<p>Approximate Dec 20/21 market snapshots, different providers: | Asset
+| Circulating cap | Current-total-supply valuation | |---|---:|---:| |
+AVAIL | $4.49m | $12.18m | | Celestia TIA | $251.7m | $297.8m | |
+EigenCloud EIGEN | $94.23m | <span
+class="math inline">165.20<em>m</em>||<em>A</em><em>c</em><em>r</em><em>o</em><em>s</em><em>s</em><em>A</em><em>C</em><em>X</em>(<em>r</em><em>o</em><em>u</em><em>t</em><em>i</em><em>n</em><em>g</em><em>n</em><em>o</em><em>t</em><em>D</em><em>A</em>)| </span>29.72m
+| — |</p>
+<p>Celestia purpose-built DA; ETH blobs use Ethereum security directly;
+EigenDA uses operator/restaking security (EIGEN is broader business, not
+pure DA). Growthepie Dec 20 30d average cost/MB: TIA $0.0163, EigenDA
+$0.0228, ETH $0.187, AVAIL missing in source [35–38]. Do not compare
+partial AVAIL gross fee/byte proxy to harmonized data or use competitor
+cap as price target. Nexus competes with cross-chain intent/routing
+systems; validate fee and retention independently. ETH blob expansion
+and DA low-cost competition can commoditize supply.</p>
+<h2 id="prior-10-reverse-valuation-and-scenario-sensitivity">10. Reverse
+valuation and scenario sensitivity</h2>
+<p>No economically well-supported DCF to holders without observable net
+holder capture. Reverse calculation: annual external gross buyback flow
+/ $12.18m current-issued supply valuation. Not a promised yield or
+intrinsic value.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Gross buyback / FDV hurdle</th>
+<th style="text-align: right;">Annual purchases</th>
+<th style="text-align: right;">Monthly purchases</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">$609k</td>
+<td style="text-align: right;">$50.75k</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">$1.218m</td>
+<td style="text-align: right;">$101.5k</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">$1.827m</td>
+<td style="text-align: right;">$152.25k</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">$2.436m</td>
+<td style="text-align: right;">$203k</td>
+</tr>
+</tbody>
+</table>
+<p>At hypothetical net fee 10 bps and 50% allocation to buyback, 10%
+hurdle requires $2.436bn annual attributable routed volume. At net 2 bps
+and 50%, <span
+class="math inline">12.18<em>b</em><em>n</em><em>v</em><em>o</em><em>l</em><em>u</em><em>m</em><em>e</em>.<em>D</em><em>A</em><em>a</em><em>n</em><em>n</em><em>u</em><em>a</em><em>l</em><em>i</em><em>z</em><em>e</em><em>d</em><em>g</em><em>r</em><em>o</em><em>s</em><em>s</em><em>f</em><em>e</em><em>e</em><em>p</em><em>r</em><em>o</em><em>x</em><em>y</em> </span>271
+is &gt;4,500x smaller than $1.218m. Not all DA fees accrue to
+tokenholders.</p>
+<p>Illustrative 2027 gross buyback proxy (not price prediction): future
+supply 11.690bn at assumed 3.64% issuance; routed volume × gross fee ×
+retained share × purchase share; capitalization at hypothetical 15%
+gross purchase hurdle.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Input</th>
+<th style="text-align: right;">Bear</th>
+<th style="text-align: right;">Base</th>
+<th style="text-align: right;">Bull</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Attributable annual route volume</td>
+<td style="text-align: right;">$100m</td>
+<td style="text-align: right;">$2bn</td>
+<td style="text-align: right;">$10bn</td>
+</tr>
+<tr class="even">
+<td>Gross fee</td>
+<td style="text-align: right;">5bps</td>
+<td style="text-align: right;">10bps</td>
+<td style="text-align: right;">15bps</td>
+</tr>
+<tr class="odd">
+<td>Retained net fee share</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">40%</td>
+<td style="text-align: right;">60%</td>
+</tr>
+<tr class="even">
+<td>Buyback share of net fees</td>
+<td style="text-align: right;">25%</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">75%</td>
+</tr>
+<tr class="odd">
+<td>Modeled annual buyback</td>
+<td style="text-align: right;">$2.5k</td>
+<td style="text-align: right;">$400k</td>
+<td style="text-align: right;">$6.75m</td>
+</tr>
+<tr class="even">
+<td>Implied supply valuation</td>
+<td style="text-align: right;">$16.7k</td>
+<td style="text-align: right;">$2.667m</td>
+<td style="text-align: right;">$45m</td>
+</tr>
+<tr class="odd">
+<td>Illustrative price</td>
+<td style="text-align: right;">$0.00000143</td>
+<td style="text-align: right;">$0.000228</td>
+<td style="text-align: right;">$0.003850</td>
+</tr>
+</tbody>
+</table>
+<p>Inputs are hypotheses, not measured commercial results. Severe low
+scenario is a single-channel proxy and ignores monetary/security
+utility; gross purchases may be recycled not distributed. No defensible
+probabilities or fair price target. At current total supply $0.01
+requires $112.79m FDV, $0.05 $563.95m, $0.10 <span
+class="math inline">1.128<em>b</em><em>n</em>, <em>o</em><em>l</em><em>d</em> </span>0.2439
+high $2.75bn. Future issuance increases valuation hurdles.</p>
+<h2 id="prior-11-research-and-dashboard-priorities">11. Research and
+dashboard priorities</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Priority</th>
+<th>Gate</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P0</td>
+<td>Unlock Dec 22–23</td>
+<td>on-chain releases, balance changes, actual CEX transfers; don't
+treat release as sale</td>
+</tr>
+<tr class="even">
+<td>P0</td>
+<td>DA genuine demand</td>
+<td>finalized RPC logs, bytes and fees; app_id, payer, retention;
+investigate zero-byte anomaly</td>
+</tr>
+<tr class="odd">
+<td>P0</td>
+<td>Nexus/Atomic buyback</td>
+<td>revenue net of pass-through and traced buyback/treasury/burn
+distribution</td>
+</tr>
+<tr class="even">
+<td>P0</td>
+<td>Liquidity</td>
+<td>actual venue order books, depth, execution, listing/withdrawal
+status</td>
+</tr>
+<tr class="odd">
+<td>P1</td>
+<td>Wallet/bridge reconciliation</td>
+<td>native plus EVM totalSupply, escrow, stAVAIL; unique beneficial
+owner analysis</td>
+</tr>
+<tr class="even">
+<td>P1</td>
+<td>Token migration</td>
+<td>XAR conversion source allocation and amount, vesting/reward
+flows</td>
+</tr>
+<tr class="odd">
+<td>P1</td>
+<td>Staking</td>
+<td>runtime inflation and staking rewards, concentration, APY net of
+dilution</td>
+</tr>
+<tr class="even">
+<td>P1</td>
+<td>VC/foundation</td>
+<td>actual holdings, token unlocks, treasury, corporate cash/runway</td>
+</tr>
+</tbody>
+</table>
+<p>Data model: block height/hash and timestamp, runtime spec version,
+extrinsic/event index, call and signer, status, fee raw, app_id, payload
+bytes; daily native issuance/stake/vesting; verified chain-specific
+token transfer events keyed by chain/hash/log index; bridge escrow and
+mint/burn matching; labeled addresses with provenance; DEX and
+CEX-specific time-series; Nexus intent ID and fee/revenue separation.
+Archive raw records; exclude partial days, dedup wrapped calls, bridge
+legs, duplicate swaps. Use earlier personal AVAIL dashboard as
+specification, not evidence implementation. Public RPC endpoint guide
+[39]. No direct node run or independent dataset exported today.</p>
+<h2 id="prior-12-sources-and-audit-ledger">12. Sources and audit
+ledger</h2>
+<p>Research date 21 Dec 2026; retain snapshot dates. Source types:
+official disclosure/API, public explorer, secondary analytics. No full
+native/EVM RPC reconciliation or formal audit; direct explorer links
+sometimes return cached or incomplete outputs. No GitHub publication
+performed.</p>
+<ol type="1">
+<li>Official circulating API <a
+href="https://www.availproject.org/api/circulating-supply">https://www.availproject.org/api/circulating-supply</a>
+→ <a
+href="https://finance-apis.availproject.org/circulating-supply">https://finance-apis.availproject.org/circulating-supply</a></li>
+<li>CryptoSlate market data <a
+href="https://cryptoslate.com/coins/avail/">https://cryptoslate.com/coins/avail/</a></li>
+<li>Binance price <a
+href="https://www.binance.com/en/price/avail">https://www.binance.com/en/price/avail</a></li>
+<li>Catapult supply and Ethereum holder snapshot <a
+href="https://catapult.trade/data/coins/avail">https://catapult.trade/data/coins/avail</a></li>
+<li>CoinGecko updated market depth and unlock <a
+href="https://www.coingecko.com/en/coins/avail">https://www.coingecko.com/en/coins/avail</a></li>
+<li>Seed <a
+href="https://blog.availproject.org/avail-raises-27m-to-accelerate-the-unification-of-web3/">https://blog.availproject.org/avail-raises-27m-to-accelerate-the-unification-of-web3/</a></li>
+<li>Series A <a
+href="https://blog.availproject.org/avail-raises-a-total-of-75m-to-build-unification-layer-for-web3/">https://blog.availproject.org/avail-raises-a-total-of-75m-to-build-unification-layer-for-web3/</a></li>
+<li>Founder interview <a
+href="https://www.theblock.co/news/deals/2024-06-04-peter-thiel-founders-fund-series-a-avail-298374">https://www.theblock.co/news/deals/2024-06-04-peter-thiel-founders-fund-series-a-avail-298374</a></li>
+<li>Arcana acquisition <a
+href="https://blog.availproject.org/avail-acquires-arcana-to-accelerate-multichain-scalability/">https://blog.availproject.org/avail-acquires-arcana-to-accelerate-multichain-scalability/</a></li>
+<li>Gate migration <a
+href="https://www.gate.com/help/annlist/others/101478/gate-has-completed-arcana-network-xar-migration-to-avail-avail">https://www.gate.com/help/annlist/others/101478/gate-has-completed-arcana-network-xar-migration-to-avail-avail</a></li>
+<li>Official token and vesting <a
+href="https://www.availproject.org/token">https://www.availproject.org/token</a></li>
+<li>MiCA whitepaper <a
+href="https://www.availproject.org/mica.pdf">https://www.availproject.org/mica.pdf</a></li>
+<li>Blockworks unlocks <a
+href="https://app.blockworks.com/projects/avail/token-unlocks">https://app.blockworks.com/projects/avail/token-unlocks</a></li>
+<li>TokenRadar release model <a
+href="https://tokenradar.ai/tokens/avail/tokenomics">https://tokenradar.ai/tokens/avail/tokenomics</a></li>
+<li>Subscan <a
+href="https://avail.subscan.io/">https://avail.subscan.io/</a></li>
+<li>Cumulo DA explorer <a
+href="https://cumulo.pro/services/avail/stats">https://cumulo.pro/services/avail/stats</a></li>
+<li>Official staking <a
+href="https://blog.availproject.org/stake-avail-earn-rewards/">https://blog.availproject.org/stake-avail-earn-rewards/</a></li>
+<li>Mainnet <a
+href="https://blog.availproject.org/avail-da-mainnet-is-live/">https://blog.availproject.org/avail-da-mainnet-is-live/</a></li>
+<li>Official token mechanism <a
+href="https://blog.availproject.org/avail-the-token-powering-blockchain-unification/">https://blog.availproject.org/avail-the-token-powering-blockchain-unification/</a></li>
+<li>Nexus SDK <a
+href="https://docs.availproject.org/docs/nexus/get-started">https://docs.availproject.org/docs/nexus/get-started</a></li>
+<li>Atomic <a
+href="https://blog.availproject.org/avail-atomic-optimal-price-execution-across-clobs-and-propamms/">https://blog.availproject.org/avail-atomic-optimal-price-execution-across-clobs-and-propamms/</a></li>
+<li>Cumulo Nexus (coverage incomplete) <a
+href="https://cumulo.pro/services/avail/nexus">https://cumulo.pro/services/avail/nexus</a></li>
+<li>Official ERC-20/BEP-20 addresses <a
+href="https://blog.availproject.org/how-to-buy-the-avail-token-from-anywhere/">https://blog.availproject.org/how-to-buy-the-avail-token-from-anywhere/</a></li>
+<li>Bridge guide <a
+href="https://docs.availproject.org/docs/da/user-guides/bridge-avail/avail-ethereum">https://docs.availproject.org/docs/da/user-guides/bridge-avail/avail-ethereum</a></li>
+<li>Ethereum token <a
+href="https://etherscan.io/token/0xeeb4d8400aeefafc1b2953e0094134a887c76bd8">https://etherscan.io/token/0xeeb4d8400aeefafc1b2953e0094134a887c76bd8</a></li>
+<li>Base token <a
+href="https://basescan.org/token/0xd89d90d26b48940fa8f58385fe84625d468e057a">https://basescan.org/token/0xd89d90d26b48940fa8f58385fe84625d468e057a</a></li>
+<li>BSC token <a
+href="https://bscscan.com/token/0x39702843a6733932ec7ce0dde404e5a6dbd8c989">https://bscscan.com/token/0x39702843a6733932ec7ce0dde404e5a6dbd8c989</a></li>
+<li>Yieldo Ethereum concentration <a
+href="https://yieldo.me/coins/avail">https://yieldo.me/coins/avail</a></li>
+<li>Largest address contract <a
+href="https://etherscan.io/address/0x2e65520ff593b583a2e5895174ef7f40f78a90bd">https://etherscan.io/address/0x2e65520ff593b583a2e5895174ef7f40f78a90bd</a></li>
+<li>Bridge transfer example <a
+href="https://etherscan.io/tx/0x862469e011db038452c19871f76439be715b17bf7e3fdcaa67016a57e44e547e">https://etherscan.io/tx/0x862469e011db038452c19871f76439be715b17bf7e3fdcaa67016a57e44e547e</a></li>
+<li>Uniswap pair <a
+href="https://etherscan.io/address/0xe71f731c2b76b145354a2bd9e8216f7b0e40d555">https://etherscan.io/address/0xe71f731c2b76b145354a2bd9e8216f7b0e40d555</a></li>
+<li>FalconX transfer <a
+href="https://routescan.io/tx/0xef12089d533a438f369a64f6f3128a7c89e65b40b5f7fabf1dc8059a3aabb1ba?chainid=1">https://routescan.io/tx/0xef12089d533a438f369a64f6f3128a7c89e65b40b5f7fabf1dc8059a3aabb1ba?chainid=1</a></li>
+<li>Same tx cross-check <a
+href="https://ethscanner.io/tx/0xef12089d533a438f369a64f6f3128a7c89e65b40b5f7fabf1dc8059a3aabb1ba">https://ethscanner.io/tx/0xef12089d533a438f369a64f6f3128a7c89e65b40b5f7fabf1dc8059a3aabb1ba</a></li>
+<li>Phemex delisting <a
+href="https://phemex.com/announcements/phemex-will-delist-the-perp-usdt-spot-pair-100536">https://phemex.com/announcements/phemex-will-delist-the-perp-usdt-spot-pair-100536</a></li>
+<li>TIA market <a
+href="https://www.binance.com/en/price/celestia">https://www.binance.com/en/price/celestia</a></li>
+<li>EIGEN market <a
+href="https://www.mexc.com/price/EIGEN">https://www.mexc.com/price/EIGEN</a></li>
+<li>ACX <a
+href="https://www.coingecko.com/en/coins/across-protocol/historical_data">https://www.coingecko.com/en/coins/across-protocol/historical_data</a></li>
+<li>Growthepie <a
+href="https://www.growthepie.com/answers/what-is-data-availability">https://www.growthepie.com/answers/what-is-data-availability</a></li>
+<li>OnFinality native RPC docs <a
+href="https://onfinality.io/en/networks/avail">https://onfinality.io/en/networks/avail</a></li>
+</ol>
+<p><strong>Research conclusion:</strong> WAIT FOR EVIDENCE — no
+empirically supported holder cash-flow multiple or fair-value price
+until independent buyback and supply reconciliation. This is an
+educational research classification, not personal financial advice.</p>
+</article></main><footer>Marina Rebeeva · Investment Research Portfolio · Point-in-time data, 23 December 2026 · Independent research; not investment advice.</footer></body></html>

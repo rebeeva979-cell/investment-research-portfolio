@@ -1,0 +1,1916 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07101c"><title>EGLD research | Marina Rebeeva</title><style>
+:root{color-scheme:dark;--bg:#07101c;--panel:#0d1c2b;--line:#23394c;--txt:#e5eef7;--muted:#a6b8c9;--accent:#6ee7c8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 system-ui,sans-serif}main,header,footer{max-width:1160px;margin:auto;padding:24px 28px}header{padding-top:24px;padding-bottom:0}footer{color:var(--muted);border-top:1px solid var(--line)}a{color:var(--accent);overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;gap:14px}h1,h2,h3{line-height:1.25}h1{font-size:clamp(28px,4vw,46px);letter-spacing:-.025em}h2{margin-top:2.2rem}p,li{max-width:110ch}article, .panel{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:22px;margin:20px 0;overflow:auto}table{border-collapse:collapse;width:100%;min-width:480px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--accent)}td code,pre{overflow-wrap:anywhere}pre{white-space:pre-wrap}code{color:#c4e8df;word-break:break-word}blockquote{border-left:3px solid var(--accent);margin-left:0;padding-left:16px;color:var(--muted)}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px}.kpi{padding:16px;border:1px solid var(--line);border-radius:12px}.kpi strong{display:block;font-size:1.5rem;color:var(--accent);font-variant-numeric:tabular-nums}button,select,input{border:1px solid var(--line);border-radius:7px;padding:9px 12px;background:#13283b;color:var(--txt);font:inherit}button{cursor:pointer}input{width:100%;max-width:155px}label{display:block}.scroll{overflow-x:auto}.btn{display:inline-block;color:var(--accent);padding:8px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;margin:2px 6px 2px 0}details summary{cursor:pointer;color:var(--accent)}@media(max-width:650px){main,header,footer{padding:16px}article,.panel{padding:13px}th,td{padding:7px}}
+</style></head><body><header><nav><a href="index.html">Portfolio home</a><a href="avail-research.html">AVAIL research</a><a href="avail-onchain.html">AVAIL dashboard</a><a href="egld-research.html">EGLD research</a><a href="egld-scenarios.html">EGLD scenarios</a></nav></header><main><h1>EGLD · Fundamental &amp; On-chain Research</h1><div class="grid"><div class="kpi"><span>Issued supply</span><strong>31.452M</strong><small>Official economics API</small></div><div class="kpi"><span>Staked</span><strong>44.39%</strong><small>13.962M EGLD</small></div><div class="kpi"><span>Aggregate staking APR</span><strong>9.86%</strong><small>Not validator net margin</small></div></div><p>Latest snapshot: 23 December 2026. Monthly transaction counts and limited sender samples do not establish unique DAU. xMoney group revenue and a direct claim on EGLD holder cash flows are not verified.</p><p><a class="btn" href="egld-scenarios.html">Open 2027–2030 scenario model</a><a class="btn" href="data/avail-egld-2026-12-23/egld_scenarios.csv">Scenario CSV</a><a class="btn" href="data/avail-egld-2026-12-23/egld_monthly_analysis.csv">Monthly activity CSV</a><a class="btn" href="data/avail-egld-2026-12-23/EGLD_Validator_Adoption_Valuation_2026-12-23.md">Latest Markdown</a><a class="btn" href="data/avail-egld-2026-12-23/EGLD_Token_Research_2026-12-22.md">Full prior Markdown</a><a class="btn" href="data/avail-egld-2026-12-23/AVAIL_EGLD_Research_Evidence_2026-12-23.zip">Raw data and verification scripts (ZIP)</a></p><p><a href="#latest">Latest evidence and findings</a> · <a href="#original">Original fundamental research</a></p><article id="latest"><h1
+id="latest-egld--validator-economics-adoption-and-valuation-update">EGLD
+— Validator Economics, Adoption and Valuation Update</h1>
+<p><strong>23 December 2026 • Marina Rebeeva, Investment Research
+Portfolio</strong><br />
+Companion to EGLD_Token_Research_2026-12-22.md (extended report). Data
+as of Dec 23; scenario analysis, not intrinsic valuation.</p>
+<h2 id="latest-1-validator-economics">1. Validator economics</h2>
+<p>Direct official economics API: issued supply 31,451,505, staked
+13,961,678 (44.39%), $ 2.43 reference price, aggregate APR 9.8596%, base
+APR 11.8213%, top-up APR 7.2071%. Network gross emissions model changed
+Dec 2025: 50% staking, 20% ecosystem, 20% growth dividend, 10%
+sustainability, conditional components require actual accounting.
+Staking APR is not validator operator margin. 2,500 EGLD per validator,
+selection auction, not guaranteed active. Provider opening 1,250 EGLD
+own stake plus pooled stake; actual reward recovery post incident,
+validator rating, eligible/waiting time and fees matter. Direct node
+count filters: eligible 1,600, waiting 1,280, auction 338, online
+validator keys 3,528, validator type 3,598. These are categories/keys;
+not sum to unique operators. Providers endpoint returned 189 rows
+(requested size=100, API returned additional rows; not presumed an
+exhaustive operator list). Median reported provider APR 7.68% and
+service fee 10.0%, unweighted and not current realized payouts.</p>
+<h3
+id="latest-unit-economic-illustration-constant-price-and-base-apr-not-actual-earnings">Unit
+economic illustration (constant price and base APR, not actual
+earnings)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Self-funded base stake</td>
+<td style="text-align: right;">2,500 EGLD = $6,075.00</td>
+</tr>
+<tr class="even">
+<td>Full-rate annual rewards</td>
+<td style="text-align: right;">295.532 EGLD = $718.14</td>
+</tr>
+<tr class="odd">
+<td>Monthly gross reward equivalent</td>
+<td style="text-align: right;">$59.85</td>
+</tr>
+<tr class="even">
+<td>80% effective reward attainment</td>
+<td style="text-align: right;">$47.88/month</td>
+</tr>
+<tr class="odd">
+<td>1,250 own + 1,250 delegated, 10% service fee, full-rate</td>
+<td style="text-align: right;">162.543 EGLD = $394.98/yr</td>
+</tr>
+</tbody>
+</table>
+<p>Last illustration: operator receives 10% pooled rewards + 50% of
+remaining rewards, before expenses, tax and opportunity cost. At fixed
+11.8213% APR and full self-funded stake, hypothetical monthly cash
+operating costs <span class="math inline">40/</span>60/$100 imply reward
+break-even EGLD prices <span class="math inline">1.62/</span>2.44/$4.06,
+assuming all rewards can be monetized. Costs are illustrative inputs,
+NOT verified hosting quotes. With 80% reward attainment, thresholds rise
+by 25%. Include incident downtime, server redundancy, insurance, capital
+financing, security, delegated capital variability, slashing/jail and
+taxes. Real operator margin needs actual reward address income and
+itemized cost. Network base reward subsidy outweighs observed chain
+fees; validator exits could reduce decentralization if compression
+persists.</p>
+<h2 id="latest-2-usage-versus-real-demand">2. Usage versus real
+demand</h2>
+<p>Monthly API transaction counts from
+<code>transactions/count?after=...&amp;before=...</code>; success and
+relayed flags queried separately. 2026 Dec partial to Dec 23 00:00 UTC
+(22 days) and full-day DefiLlama records up to Dec 22. This measures
+transaction count, not unique users. On 15th of each month queried first
+1,000 transactions (asc) and counted unique senders, revealing repeat
+senders but not full DAU or comparable time duration. A full unique
+daily paid-address series is <strong>not verified</strong>. Historical
+Token Terminal definition is unique initiators per day; no matching full
+series retrieved. Relayed entries are not equivalent to bot or unpaid
+activity.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Month</th>
+<th style="text-align: right;">Tx (m)</th>
+<th style="text-align: right;">Avg tx/day</th>
+<th style="text-align: right;">Unique senders, first 1000 tx (15th)</th>
+<th style="text-align: right;">Chain fees $</th>
+<th style="text-align: right;">DEX volume $m</th>
+<th style="text-align: right;">End TVL $m</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2026-01</td>
+<td style="text-align: right;">3.811</td>
+<td style="text-align: right;">122,946</td>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">4,524</td>
+<td style="text-align: right;">9.70</td>
+<td style="text-align: right;">16.21</td>
+</tr>
+<tr class="even">
+<td>2026-02</td>
+<td style="text-align: right;">3.703</td>
+<td style="text-align: right;">132,238</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">3,508</td>
+<td style="text-align: right;">9.55</td>
+<td style="text-align: right;">13.12</td>
+</tr>
+<tr class="odd">
+<td>2026-03</td>
+<td style="text-align: right;">3.129</td>
+<td style="text-align: right;">100,941</td>
+<td style="text-align: right;">167</td>
+<td style="text-align: right;">2,804</td>
+<td style="text-align: right;">5.96</td>
+<td style="text-align: right;">12.52</td>
+</tr>
+<tr class="even">
+<td>2026-04</td>
+<td style="text-align: right;">3.500</td>
+<td style="text-align: right;">116,655</td>
+<td style="text-align: right;">154</td>
+<td style="text-align: right;">3,110</td>
+<td style="text-align: right;">5.04</td>
+<td style="text-align: right;">12.55</td>
+</tr>
+<tr class="odd">
+<td>2026-05</td>
+<td style="text-align: right;">3.457</td>
+<td style="text-align: right;">111,528</td>
+<td style="text-align: right;">145</td>
+<td style="text-align: right;">2,444</td>
+<td style="text-align: right;">5.12</td>
+<td style="text-align: right;">11.31</td>
+</tr>
+<tr class="even">
+<td>2026-06</td>
+<td style="text-align: right;">3.545</td>
+<td style="text-align: right;">118,177</td>
+<td style="text-align: right;">152</td>
+<td style="text-align: right;">2,034</td>
+<td style="text-align: right;">6.22</td>
+<td style="text-align: right;">9.14</td>
+</tr>
+<tr class="odd">
+<td>2026-07</td>
+<td style="text-align: right;">3.494</td>
+<td style="text-align: right;">112,724</td>
+<td style="text-align: right;">287</td>
+<td style="text-align: right;">1,925</td>
+<td style="text-align: right;">5.61</td>
+<td style="text-align: right;">9.14</td>
+</tr>
+<tr class="even">
+<td>2026-08</td>
+<td style="text-align: right;">3.423</td>
+<td style="text-align: right;">110,420</td>
+<td style="text-align: right;">276</td>
+<td style="text-align: right;">1,917</td>
+<td style="text-align: right;">4.81</td>
+<td style="text-align: right;">11.42</td>
+</tr>
+<tr class="odd">
+<td>2026-09</td>
+<td style="text-align: right;">3.160</td>
+<td style="text-align: right;">105,343</td>
+<td style="text-align: right;">177</td>
+<td style="text-align: right;">3,750</td>
+<td style="text-align: right;">10.69</td>
+<td style="text-align: right;">14.46</td>
+</tr>
+<tr class="even">
+<td>2026-10</td>
+<td style="text-align: right;">3.451</td>
+<td style="text-align: right;">111,336</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">2,334</td>
+<td style="text-align: right;">6.19</td>
+<td style="text-align: right;">12.52</td>
+</tr>
+<tr class="odd">
+<td>2026-11</td>
+<td style="text-align: right;">3.319</td>
+<td style="text-align: right;">110,635</td>
+<td style="text-align: right;">145</td>
+<td style="text-align: right;">1,991</td>
+<td style="text-align: right;">5.31</td>
+<td style="text-align: right;">10.38</td>
+</tr>
+<tr class="even">
+<td>2026-12*</td>
+<td style="text-align: right;">2.580</td>
+<td style="text-align: right;">117,254</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">1,551</td>
+<td style="text-align: right;">4.97</td>
+<td style="text-align: right;">9.72</td>
+</tr>
+</tbody>
+</table>
+<p>*Partial December. September DEX data has 26 reported days;
+outage/indexer coverage means no assumption that missing days are zero.
+YTD recorded indexed transactions 40,573,339; Q1 10.64m, Q2 10.50m, Q3
+10.08m, no structural improvement in transaction count. TVL Dec 23 2025
+$19.61m → Dec 22 2026 $9.72m (-50.4%). USD fees declined Jan $4,524 →
+Nov $1,991; DEX volume Jan $9.70m → Nov $5.31m; TVL affected by token
+price, not pure capital flight. LTM chain fees as indexed $33,238 (daily
+coverage 2025-12-23 through 2026-12-22). Distinguish aggregate
+application fees from chain gas; full chain burn ledger still
+unavailable. Daily active address snapshots in official explorer are
+partial-day and cannot infer historical trends. Needed next: exact
+unique fee-paying initiators, retention cohorts, relayer/gas subsidy
+identification, bot-adjusted volume and TVL token units.</p>
+<h2
+id="latest-3-project-migration-evidence--separate-exits-from-multichain-growth">3.
+Project migration evidence — separate exits from multichain growth</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Project</th>
+<th>Evidence and date</th>
+<th>Classification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Itheum</td>
+<td>MultiversX/Solana bridge and fixed-supply rebalancing audit (2024);
+Oct 2025 Aithra announced retiring MVX BiTz XP with migration to SOL XP;
+staking/bonding on both scheduled for retirement Jan 2026.</td>
+<td>Partial product migration / product sunset. Not proof all token
+holders or product usage left.</td>
+</tr>
+<tr class="even">
+<td>xMoney</td>
+<td>Sui-led $21.5m funding Sep 2025; XMN initial Sui issue Oct 2025;
+native XMN on MVX Apr 2026 with bridge.</td>
+<td>Multichain expansion, not complete departure; corporate value and
+token activity may accrue outside EGLD.</td>
+</tr>
+<tr class="odd">
+<td>Hatom</td>
+<td>Docs describe lending on MVX and TAO Bridge linking Bittensor.</td>
+<td>Cross-chain connectivity; not confirmed exit.</td>
+</tr>
+</tbody>
+</table>
+<p>No complete ecosystem project census or verified aggregate capital
+outflow reconstructed. Do not present every multi-chain deployment as a
+departure. Track historical ecosystem roster, deploy and last successful
+call dates, chain-level transfer, TVL by protocol and gas payer
+retention.</p>
+<h2 id="latest-4-xmoney-financials-and-egld-economic-linkage">4. xMoney
+financials and EGLD economic linkage</h2>
+<p>Foundation historical report declares majority equity stake in
+xMoney, not a current audited cap table. xMoney round $21.5m strategic
+funding announced Sep 30 2025 led by Sui Foundation; financing is not
+revenue. XMN MiCA white paper v3 April 22 2026 A.16: xMoney Labs AG
+incorporated 21 Nov 2024, first fiscal period through 31 Dec 2025: |
+Legal entity | Reported incomes | Expenses incl taxes | Loss |
+|---|---:|---:|---:| | xMoney Labs AG (token issuer; initial fiscal
+period) | EUR 35,778 | EUR 55,342 | EUR (18,564) | These are
+issuer-level figures, not consolidated processor group revenue.
+Secondary financial filing aggregator reports Romanian Capital Financial
+Services SA / Twispay 2025 turnover RON 3.6m (~EUR 709k), -48.3% YoY;
+not independently checked at official registry, not consolidated.
+Binance partner release: 20k merchant network access, not active paying
+merchants or realized TPV. Domino Greece fiat roll-out Feb 2026
+indicates product distribution, not revenue. No audited xMoney
+consolidated 2024–26 revenue, payment volumes, gross take rate, EBITDA
+or FCF available from checked documents. Avoid estimating from partner
+network counts or market TAM. xMoney issuer H.5 says no additional XMN
+transfer fees imposed by issuer on Sui or MultiversX; ordinary chain gas
+follows chain. White paper roadmap directs part of sponsorship/treasury
+inflows to XMN buyback and redistribution, not EGLD. XMN lives on both
+Sui and MVX and is not equity. EGLD economic link: gas on MVX, DEX and
+liquidity collateral, possible indirect benefit via Foundation's equity
+returns if actually realized/allocated; no holder dividend or
+enforceable claim. Neither xMoney revenue nor equity valuation belongs
+in EGLD DCF. Measure fraction of actual transactions settled on MVX ×
+measured EGLD fee and actual verified EGLD purchases, not all xMoney
+TPV.</p>
+<h2 id="latest-5-forward-scenario-valuation-20272030">5. Forward
+scenario valuation, 2027–2030</h2>
+<p>Initial 31,451,505 issued EGLD, Dec 23 direct API. Illustrative
+effective NET annual growth after any burns, not exact runtime rate.
+Bear rates 8.5%, 8.25%, 8%, 7.75%; Base 6% each year; Bull 4%, 3%, 2.5%,
+2%. Illustrative cap inputs reflect hypothesized demand, not
+statistically fitted prices or probabilities. In Bull lower net issuance
+means strong realized offsets or policy change, not an established
+trajectory. No fair value DCF without verifiable holder economics. Price
+= assumed cap / projected supply. No staking rewards included in price
+returns. | Scenario | Year | Net supply growth | Supply m | Assumed cap
+$m | Implied price $ | Annual gross fees at 100x cap $m |
+|---|---:|---:|---:|---:|---:|---:| | Bear | 2027 | 8.50% | 34.125 | 15
+| 0.44 | 0.15 | | Bear | 2028 | 8.25% | 36.940 | 13 | 0.35 | 0.13 | |
+Bear | 2029 | 8.00% | 39.895 | 12 | 0.30 | 0.12 | | Bear | 2030 | 7.75%
+| 42.987 | 10 | 0.23 | 0.10 | | Base | 2027 | 6.00% | 33.339 | 80 | 2.40
+| 0.80 | | Base | 2028 | 6.00% | 35.339 | 110 | 3.11 | 1.10 | | Base |
+2029 | 6.00% | 37.459 | 150 | 4.00 | 1.50 | | Base | 2030 | 6.00% |
+39.707 | 200 | 5.04 | 2.00 | | Bull | 2027 | 4.00% | 32.710 | 250 | 7.64
+| 2.50 | | Bull | 2028 | 3.00% | 33.691 | 400 | 11.87 | 4.00 | | Bull |
+2029 | 2.50% | 34.533 | 650 | 18.82 | 6.50 | | Bull | 2030 | 2.00% |
+35.224 | 1000 | 28.39 | 10.00 |</p>
+<p>100x cap / annual gross fees is an analyst-selected reverse hurdle,
+not a fair valuation multiple or P/E. Bull 2030 $1bn cap requires $10m
+gross annual fees at that hurdle (~301x LTM $33,238); actual net holder
+capture would be lower. Lower net issuance requires separately proven
+burn/offset, not just market optimism. Price targets purely
+conditional.</p>
+<h2 id="latest-6-thesis-criteria-and-monitoring">6. Thesis criteria and
+monitoring</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Test</th>
+<th>Analyst-selected confirmation</th>
+<th>Falsification / escalation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reliability</td>
+<td>≥90 days without major network interruption, external remediation
+evidence</td>
+<td>another severe security outage/withdrawal suspension</td>
+</tr>
+<tr class="even">
+<td>Adoption</td>
+<td>≥3 successive months growth in independently deduped paying active
+users and 30d retention; not yet measured</td>
+<td>decline in paid-user retention/fee-paying activity over 3
+months</td>
+</tr>
+<tr class="odd">
+<td>Liquidity</td>
+<td>TVL in native units and USD rises; sustainable monthly DEX volume ≥
+Jan 2026 ~$9.7m for 3 months</td>
+<td>multiple months DEX and native unit TVL contract; liquidity
+exits</td>
+</tr>
+<tr class="even">
+<td>Monetization</td>
+<td>measured chain fee growth &gt;10x 2026 LTM pace (~$332k annualized)
+AND an auditable burn ledger</td>
+<td>fees remain at current low run-rate, burns remain unverifiable</td>
+</tr>
+<tr class="odd">
+<td>Economics</td>
+<td>reconciliation issuance vs burns; annual net growth ≤5% with
+sustainable validator participation</td>
+<td>&gt;8% persistently while fee demand stagnates; participation
+concentrated or exits</td>
+</tr>
+<tr class="even">
+<td>xMoney link</td>
+<td>on-chain MVX transaction share and identifiable fees/purchases
+attributable to XMN usage</td>
+<td>most settlement outside MVX without verifiable EGLD capture</td>
+</tr>
+</tbody>
+</table>
+<p>These are chosen research gates, not empirically calibrated
+investment triggers or guarantees. Report status WAIT FOR EVIDENCE.
+Thesis centered on verifiable paid demand and capture, not ATH or
+nominal token price.</p>
+<h2 id="latest-sources">Sources</h2>
+<ol type="1">
+<li><a href="https://api.multiversx.com/economics">Official economics
+API</a></li>
+<li><a href="https://api.multiversx.com/providers?size=100">Official
+provider API</a></li>
+<li><a href="https://api.multiversx.com/docs">Official
+transactions/count, docs</a></li>
+<li><a href="https://supernova.multiversx.com/validators">Official node
+mechanics</a></li>
+<li><a
+href="https://docs.multiversx.com/validators/system-requirements/">Validator
+requirements</a></li>
+<li><a
+href="https://docs.multiversx.com/economics/staking-providers-apr/">Provider
+APR methodology</a></li>
+<li><a
+href="https://multiversx.com/release/release-economics-update-phase-1-v1-11-1">Staking
+V5 release</a></li>
+<li><a
+href="https://api.llama.fi/summary/fees/multiversx?dataType=dailyFees">DefiLlama
+chain fees</a></li>
+<li><a
+href="https://api.llama.fi/overview/dexs/MultiversX?excludeTotalDataChart=false&amp;excludeTotalDataChartBreakdown=true">DefiLlama
+DEX history</a></li>
+<li><a
+href="https://api.llama.fi/v2/historicalChainTvl/MultiversX">DefiLlama
+TVL history</a></li>
+<li><a
+href="https://tokenterminal.com/explorer/projects/elrond/metrics/active-addresses-daily">Token
+Terminal DAU definition</a></li>
+<li><a
+href="https://docs.itheum.io/product-docs/protocol/token-bridge">Itheum
+bridge</a></li>
+<li><a
+href="https://docs.itheum.io/product-docs/protocol/token-bridge/usditheum-token-multi-chain-max-supply-rebalancing-transactions-audit">Itheum
+rebalancing audit</a></li>
+<li><a
+href="https://www.linkedin.com/posts/itheum_growth-means-focus-as-we-launch-itheum-activity-7387455931661520898-7sJA">Itheum
+2025 retirement and SOL XP</a></li>
+<li><a href="https://docs.hatom.com/getting-started">Hatom network and
+Bittensor bridge</a></li>
+<li><a
+href="https://www.globenewswire.com/news-release/2025/09/30/3158480/0/en/xMoney-secures-21-5m-strategic-funding-led-by-Sui-Foundation.html">xMoney
+Sui-led round</a></li>
+<li><a href="https://www.xmoney.com/blog/xmn-live-on-multiversx">XMN
+live on MultiversX</a></li>
+<li><a
+href="https://www.xmoney.com/legal/white-paper-xmn-3-0---xmoney-token">XMN
+MiCA white paper v3, A.16 and H.5</a></li>
+<li><a
+href="https://files.multiversx.com/MultiversxX-State-of-the-Foundation-Report.pdf">Foundation
+majority stake disclosure</a></li>
+<li><a
+href="https://www.xmoney.com/blog/turning-fees-into-assets-with-xmoney-merchant-rewards">xMoney
+merchant rewards</a></li>
+<li><a
+href="https://www.binance.com/en/blog/payments/5256567926212098720">Partner-reported
+merchant network, not active clients</a></li>
+<li><a href="https://saas-analytics.com/companies/twispay">Romanian
+Twispay entity secondary filing summary</a></li>
+<li><a
+href="https://www.xmoney.com/blog/payments-that-deliver-now-in-greece">xMoney
+Domino Greece 2026</a></li>
+<li><a href="https://www.xmoney.com/token">xMoney official
+token</a></li>
+</ol>
+</article><article id="original"><p><strong>Historical baseline — earlier snapshot.</strong> Use the latest report above where dates, measurements or interpretations have been superseded. Only the Dec 23 evidence archive is included here.</p><h1
+id="prior-egld--multiversx-token-research--on-chain-intelligence">EGLD —
+MultiversX Token Research &amp; On-chain Intelligence</h1>
+<p><strong>As of:</strong> 22 December 2026 |
+<strong>Portfolio:</strong> Marina Rebeeva — Investment Research
+Portfolio<br />
+<strong>Research status:</strong> extended public-source and direct API
+audit, WAIT FOR EVIDENCE | <strong>Risk:</strong> high /
+turnaround<br />
+<strong>Scope:</strong> supply, economic regime, staking, network
+adoption, event study, valuation sensitivity, research dashboard.
+Reviewed public sources; not a full node/RPC audit. Draft for review
+before public publication.</p>
+<blockquote>
+<p><strong>Revision note:</strong> Part I preserves the early Dec 22
+snapshot. Part II adds direct chain audit, later supply and wallet data,
+funding, Foundation disclosures, derivatives and peer benchmarks. Later
+figures supersede time-sensitive early snapshot values.</p>
+</blockquote>
+<h2 id="prior-1-executive-summary">1. Executive summary</h2>
+<p>MultiversX is a proof-of-stake smart-contract L1. EGLD pays for
+computation, secures the chain through stake and supports governance.
+The investment question is whether sustained fee-paying demand and value
+capture can offset new issuance and compensate for ecosystem and
+security risk. Token ownership is not equity ownership or a claim on
+Foundation cash.</p>
+<ul>
+<li><strong>Structural change:</strong> the fixed historical cap of
+31,415,926 EGLD has been superseded by tail inflation. Current total
+supply ~31.444m already exceeds it by 28,384. This invalidates a
+fixed-cap scarcity thesis [1–4].</li>
+<li><strong>Event catalyst:</strong> after the September network
+incident and five-day outage, Upbit lifted its warning designation on
+December 17, following its review of the team's response [5–7]. The
+December rally coincided with exchange-risk relief; it is not proof of a
+causal fundamental re-rating.</li>
+<li><strong>Economics:</strong> DeFiLlama reports $9.49m TVL, $5.73m DEX
+volume and $1,850 chain fees over 30 days. Annualized fees at the
+observed pace are $22,200 versus a same-source market cap of $71.55m
+[8]. Low fees can be valuable to users while producing little token
+value capture.</li>
+<li><strong>Tech:</strong> Supernova activated September 10, reducing
+the block interval to 600ms. This is a capability change, not evidence
+of customer demand [6].</li>
+<li><strong>Staking:</strong> 13.95m EGLD (~44.36%) staked, explorer
+average staking APR 9.87%. Reward yield is not dollar profit or
+guaranteed income [1].</li>
+<li><strong>Conclusion:</strong> a speculative recovery case rather than
+proven intrinsic undervaluation. On-chain issuance, security
+remediation, sustainable usage, and liquidity should be verified before
+changing the research status.</li>
+</ul>
+<h2 id="prior-2-market-snapshot-and-data-reconciliation">2. Market
+snapshot and data reconciliation</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th style="text-align: right;">Snapshot</th>
+<th>Source / qualification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reference price</td>
+<td style="text-align: right;">$2.36</td>
+<td>MultiversX Explorer, Dec 22 [1]</td>
+</tr>
+<tr class="even">
+<td>Official displayed supply</td>
+<td style="text-align: right;">31,444,310</td>
+<td>Explorer labels circulating [1]</td>
+</tr>
+<tr class="odd">
+<td>Third-party total supply</td>
+<td style="text-align: right;">31,444,310</td>
+<td>Binance / CMC [2]</td>
+</tr>
+<tr class="even">
+<td>Third-party circulating</td>
+<td style="text-align: right;">31,439,154</td>
+<td>Binance / CMC [2]</td>
+</tr>
+<tr class="odd">
+<td>Circulating cap (calculated)</td>
+<td style="text-align: right;">~$74.20m</td>
+<td>$2.36 × vendor circulating</td>
+</tr>
+<tr class="even">
+<td>Current-total-supply valuation proxy</td>
+<td style="text-align: right;">~$74.21m</td>
+<td>$2.36 × total; not long-run max-supply FDV</td>
+</tr>
+<tr class="odd">
+<td>CEX/aggregator turnover</td>
+<td style="text-align: right;">$13.52m</td>
+<td>explorer 24h, not bid depth [1]</td>
+</tr>
+<tr class="even">
+<td>ATH</td>
+<td style="text-align: right;">$542.58, Nov 23 2021</td>
+<td>Binance / CMC [2]</td>
+</tr>
+<tr class="odd">
+<td>Drawdown vs ATH</td>
+<td style="text-align: right;">-99.565%</td>
+<td>$2.36 / $542.58 - 1</td>
+</tr>
+<tr class="even">
+<td>Vendor ATL</td>
+<td style="text-align: right;">~$1.65, Dec 2026</td>
+<td>Binance / CMC [2]</td>
+</tr>
+<tr class="odd">
+<td>Staked</td>
+<td style="text-align: right;">13,950,056 EGLD</td>
+<td>explorer [1]</td>
+</tr>
+<tr class="even">
+<td>Stake ratio</td>
+<td style="text-align: right;">44.36%</td>
+<td>explorer [1]</td>
+</tr>
+<tr class="odd">
+<td>Marked stake value</td>
+<td style="text-align: right;">~$32.92m</td>
+<td>stake × price, not attack cost</td>
+</tr>
+<tr class="even">
+<td>Staking users</td>
+<td style="text-align: right;">98,967</td>
+<td>explorer, addresses / accounts not verified unique humans [1]</td>
+</tr>
+<tr class="odd">
+<td>APR</td>
+<td style="text-align: right;">9.87%</td>
+<td>explorer average, variable [1]</td>
+</tr>
+<tr class="even">
+<td>Lifetime transactions</td>
+<td style="text-align: right;">644,677,224</td>
+<td>explorer; counters include heterogeneous operations [1]</td>
+</tr>
+<tr class="odd">
+<td>Lifetime accounts</td>
+<td style="text-align: right;">9,312,664</td>
+<td>not distinct humans [1]</td>
+</tr>
+<tr class="even">
+<td>Today transactions / active addresses</td>
+<td style="text-align: right;">164,221 / 83,915</td>
+<td>partial day; definitions require audit [1]</td>
+</tr>
+</tbody>
+</table>
+<p>Do not mix asynchronous vendor quotes into a return series. Some
+explorers show different circulating/total labels and validator counts;
+reconcile supply from native chain state and count eligible, active,
+waiting and total validator keys separately. Binance lists near-equal
+current-supply FDV and cap; this does <strong>not</strong> establish
+absence of future dilution. A vendor page still displaying the old cap
+is stale if it contradicts the new protocol config. Market price is not
+available as execution liquidity.</p>
+<h2 id="prior-3-tokenomics-cap-removal-issuance-and-staking">3.
+Tokenomics: cap removal, issuance and staking</h2>
+<p>The historical economic design started with 20m genesis EGLD and
+contemplated decreasing issuance to a ~31.416m maximum subject to fee
+offsets. The new model was activated at epoch 1951 on December 2, 2025
+[3,4]. Protocol configuration: start-year inflation 0.08757, decay
+parameter 0.0025, floor 0.02 [4]. The Foundation's 2025 report, page 14,
+describes an annual reduction of 0.25 percentage point and a 2% floor.
+Earlier governance discussion contemplated a 2–5% floor; do not confuse
+the proposal with the report/config [3,9].</p>
+<table>
+<thead>
+<tr class="header">
+<th>Emission category</th>
+<th style="text-align: right;">Allocation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Network staking rewards</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr class="even">
+<td>Ecosystem Growth Fund</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr class="odd">
+<td>Growth Dividend</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr class="even">
+<td>Protocol sustainability</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table>
+<p>Foundation says 60% annual emission is guaranteed; conditional
+release of the remaining 40% depends on growth metrics. This is a
+governance description rather than a reconciled ledger of minted,
+locked, distributed and burned tokens. Do not treat the 40% conditional
+component as zero issued by default; actual minting and circulating
+treatment must be audited separately. The advertised inflation ceiling
+is also not actual trailing twelve-month net inflation.</p>
+<p>At the December 22 total supply S = 31,444,310, a static one-year
+illustrative 8.507% maximum-rate case (8.757% - 0.25 percentage point;
+validate exact runtime epoch/supply basis) produces ~2.675m EGLD gross
+theoretical issuance. At 60% of that envelope, ~1.605m EGLD. The
+equivalent notionals at <span
+class="math inline">2.36<em>a</em><em>r</em><em>e</em> </span>6.31m and
+~$3.79m. Neither is a prediction of actual minting or selling. For an
+illustrative future supply model, apply the effective net supply growth
+rate after all burns and lock/release treatment.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Assumed net supply increase (12mo)</th>
+<th style="text-align: right;">New supply</th>
+<th style="text-align: right;">Price at unchanged starting cap of
+$74.21m</th>
+<th style="text-align: right;">Dilution effect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;">32.073m</td>
+<td style="text-align: right;">$2.314</td>
+<td style="text-align: right;">-1.96%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">33.017m</td>
+<td style="text-align: right;">$2.248</td>
+<td style="text-align: right;">-4.76%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">8.5%</td>
+<td style="text-align: right;">34.117m</td>
+<td style="text-align: right;">$2.175</td>
+<td style="text-align: right;">-7.83%</td>
+</tr>
+</tbody>
+</table>
+<p>Formulas: S1 = S0 × (1 + g), P1 = cap / S1. Constant-cap test only;
+it is not a forecast and cannot independently establish the impact of
+selling. Circulating and total are near-equal now but may diverge
+through conditional funding pools.</p>
+<p>Staking dilution-adjusted ownership growth = (1 + staking reward
+rate) / (1 + net supply growth) - 1. At 9.87% nominal APR and 8.507%
+hypothetical net growth, ~1.26% increase in the holder's share of
+supply, before provider charges, taxes, withdrawal constraints and token
+price moves. At 5.1042% net growth, ~4.53%. APR and future emission
+could change; use the non-compounded annual illustration. Official
+staking page lists a ten-day unbonding period [10]. Verify
+provider-specific fee and risk.</p>
+<h3 id="prior-fee-burn">Fee burn</h3>
+<p>Phase 1 notes specify a future base-fee split after Supernova:
+initial 90% to builders and 10% burned, evolving toward 50/50 over eight
+years, priority fees to validators, and burn of non-contract/failed
+transaction fees [11]. Mainnet Supernova is confirmed live; exact
+activation flag/epoch for the new fee regime and realized burn are
+<strong>not independently confirmed in this memo</strong>. The
+Foundation report anticipated the change about one month after the
+upgrade. Do not treat proposed allocation as measured revenue or claim
+that all gas goes to holders. Protocol economics config and per-epoch
+fee distribution need reconciliation.</p>
+<h2 id="prior-4-network-activity-and-economics--december-22">4. Network
+activity and economics — December 22</h2>
+<p>Same-vendor DefiLlama snapshot [8]:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DeFi TVL</td>
+<td style="text-align: right;">$9.49m</td>
+</tr>
+<tr class="even">
+<td>DEX volume 24h / 7d / 30d</td>
+<td style="text-align: right;">$149,911 / $2.41m / $5.73m</td>
+</tr>
+<tr class="odd">
+<td>Chain fees 24h / 7d / 30d</td>
+<td style="text-align: right;">$58 / $545 / $1,850</td>
+</tr>
+<tr class="even">
+<td>Chain revenue 30d under vendor methodology</td>
+<td style="text-align: right;">$0</td>
+</tr>
+<tr class="odd">
+<td>Market cap</td>
+<td style="text-align: right;">$71.55m</td>
+</tr>
+<tr class="even">
+<td>Market cap / TVL</td>
+<td style="text-align: right;">7.54x</td>
+</tr>
+<tr class="odd">
+<td>Annualized chain fees, 30-day × 12</td>
+<td style="text-align: right;">$22,200</td>
+</tr>
+<tr class="even">
+<td>Market cap / annualized gross fees</td>
+<td style="text-align: right;">~3,223x</td>
+</tr>
+<tr class="odd">
+<td>Gross fees / market cap</td>
+<td style="text-align: right;">~0.031% per year</td>
+</tr>
+</tbody>
+</table>
+<p>At $2.36, $22,200 = ~9,407 EGLD/year at constant price. In an
+intentionally optimistic illustration, even burning 100% of this
+measured fee run-rate (not actual burn) would offset only ~0.35–0.59% of
+the 1.605–2.675m illustrative gross issuance envelope. In USD terms,
+gross fees would need to rise ~171–284x at the same price and 100% burn
+to match it. Actual capture can be lower, and the vendor's chain-fee
+series may omit flows. A low-price token does not mechanically imply low
+valuation relative to monetization.</p>
+<p>DefiLlama lists Hatom (TVL <span
+class="math inline">7.88<em>m</em>), <em>x</em><em>E</em><em>x</em><em>c</em><em>h</em><em>a</em><em>n</em><em>g</em><em>e</em>(</span>2.86m),
+XOXNO (~<span
+class="math inline">876<em>k</em>), <em>A</em><em>s</em><em>h</em><em>s</em><em>w</em><em>a</em><em>p</em>( </span>654k).
+The component values are not additive to chain TVL due to category
+exclusions, double-counting and reconciliation differences. Protocol
+fees (e.g. xExchange) ≠ base chain fees ≠ EGLD holder revenue.
+Stablecoin market cap displayed $0; coverage gap possible; verify
+canonical bridged stablecoins instead of asserting no stablecoins. Track
+TVL both in USD and units of underlying tokens and isolate price
+effects.</p>
+<h2 id="prior-5-technology-competition-and-security">5. Technology,
+competition and security</h2>
+<p>Supernova activated September 10, 2026; 6s to 600ms block interval,
+advertised sub-250ms finality within a shard and ~2.4s cross-shard
+settlement [6]. Actual performance and adoption require independent
+measurement. Dec 2 Patch 7 implements smart-contract limits, VM
+hardening and API changes [12]. Competitive set: Solana, Sui, Aptos,
+Avalanche, Ethereum and its L2s; compare quarterly <em>real</em> paid
+users/cohort retention, adjusted transactions, fee capture, liquidity,
+DEX volume, stablecoin supply, developer activity and reliability. Do
+not compare theoretical TPS to actual rival throughput.</p>
+<p>September 19 VM security incident led to a five-day network pause, a
+coordinated hard fork and checkpoint recovery; production resumed
+September 24. December 16 post-mortem v1.25 reports invalid credits were
+removed and Ethereum bridge resumed September 25, with no illegitimate
+transfer through it. This is the project's own investigation; off-chain
+exchange positions and residual trust/security effects differ from
+on-chain restored balances [7]. Upbit's 17 December review lifted its
+warning designation, however future review/delisting remains possible
+[5]. Avoid equating restored chain balances with absence of economic
+loss or future risk.</p>
+<h2 id="prior-6-event-study-december-recovery-rally">6. Event study:
+December recovery rally</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Date (2026)</th>
+<th style="text-align: right;">Price (close unless noted)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dec 4</td>
+<td style="text-align: right;">$1.73</td>
+</tr>
+<tr class="even">
+<td>Dec 16</td>
+<td style="text-align: right;">$1.78</td>
+</tr>
+<tr class="odd">
+<td>Dec 17</td>
+<td style="text-align: right;">$2.36</td>
+</tr>
+<tr class="even">
+<td>Dec 18</td>
+<td style="text-align: right;">$2.51</td>
+</tr>
+<tr class="odd">
+<td>Dec 19</td>
+<td style="text-align: right;">$2.51</td>
+</tr>
+<tr class="even">
+<td>Dec 20</td>
+<td style="text-align: right;">$2.75</td>
+</tr>
+<tr class="odd">
+<td>Dec 20 intraday high (Yahoo)</td>
+<td style="text-align: right;">$3.1668</td>
+</tr>
+<tr class="even">
+<td>Dec 21</td>
+<td style="text-align: right;">$2.37</td>
+</tr>
+<tr class="odd">
+<td>Dec 22 reference quote</td>
+<td style="text-align: right;">$2.36</td>
+</tr>
+</tbody>
+</table>
+<p>CoinGecko historical close series [13], Yahoo OHLC [14]. Approx
++77.9% from Dec 16 close to Dec 20 high, then -25.5% high to reference.
+Yahoo volume: Dec 16 $2.73m; Dec 17 $52.42m; Dec 18 $53.26m; Dec 20
+$67.57m. Different aggregators vary in coverage. Avoid mixed-date market
+cap calculations. Upbit warning removal is a verified coincident event;
+short covering, KRW-market premium and new investors are hypotheses, not
+established causes. Test using venue-level trades, KRW premium, spot vs
+perp volumes, funding, OI, liquidations, exchange deposits / withdrawals
+and benchmark-adjusted returns. Open interest and actual liquidation
+amounts not verified.</p>
+<h2
+id="prior-7-forward-valuation-sensitivities--not-fair-value-estimates">7.
+Forward valuation sensitivities — not fair value estimates</h2>
+<p>Use 34m EGLD as an illustrative end-2027 supply denominator (about
+8.1% above current total; not a forecast). Model terminal network
+capitalization as a scenario input rather than discounting corporate FCF
+to token holders. Range endpoints intentionally judgment-based; no
+probabilities assigned because adoption and emissions data are
+insufficient.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Scenario</th>
+<th style="text-align: right;">Assumed capitalization</th>
+<th style="text-align: right;">Implied EGLD price</th>
+<th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bear</td>
+<td style="text-align: right;">$15–40m</td>
+<td style="text-align: right;">$0.44–1.18</td>
+<td>Adoption declines or security/exchange risks recur; issuance exceeds
+durable demand</td>
+</tr>
+<tr class="even">
+<td>Base</td>
+<td style="text-align: right;">$60–120m</td>
+<td style="text-align: right;">$1.76–3.53</td>
+<td>Network stability, modest liquidity and usage recovery; issuance
+continues</td>
+</tr>
+<tr class="odd">
+<td>Bull</td>
+<td style="text-align: right;">$200–500m</td>
+<td style="text-align: right;">$5.88–14.71</td>
+<td>Sustained paid activity, meaningful new liquidity/apps, measured
+value capture; improved security confidence</td>
+</tr>
+</tbody>
+</table>
+<p>A <span
+class="math inline">10<em>E</em><em>G</em><em>L</em><em>D</em><em>r</em><em>e</em><em>q</em><em>u</em><em>i</em><em>r</em><em>e</em><em>s</em> </span>340m
+capitalization at this denominator; $50 requires $1.7bn; old <span
+class="math inline">542.58<em>A</em><em>T</em><em>H</em><em>w</em><em>o</em><em>u</em><em>l</em><em>d</em><em>r</em><em>e</em><em>q</em><em>u</em><em>i</em><em>r</em><em>e</em> </span>18.45bn.
+None is a justified forecast. Supply and market cap jointly determine
+price. A reverse-valuation stress test: at $74.21m valuation and target
+gross-fee multiple 100x, annual gross fees would need $742k (~33x
+observed run-rate); 20x requires $3.71m (~167x). Since gross fees are
+not holder revenue, this is a generous demand benchmark, not intrinsic
+fair value or a recommendation.</p>
+<h2 id="prior-8-comparison-with-avail">8. Comparison with AVAIL</h2>
+<p>Previous portfolio memo dated Dec 21: AVAIL cap ~<span
+class="math inline">4.49<em>m</em>, <em>t</em><em>o</em><em>t</em><em>a</em><em>l</em> 11.279<em>b</em><em>n</em>, <em>o</em><em>f</em><em>f</em><em>i</em><em>c</em><em>i</em><em>a</em><em>l</em><em>c</em><em>i</em><em>r</em><em>c</em><em>u</em><em>l</em><em>a</em><em>t</em><em>i</em><em>n</em><em>g</em> 4.157<em>b</em><em>n</em>( 36.86</span>22)
+with coverage gaps. EGLD has near-equal current circulating and total
+supply but ongoing tail issuance, far higher measured chain fees and a
+recent security incident. <strong>Do not rank valuations based on unlike
+fees</strong> (DA-specific indexed fees vs L1 chain fees) or infer
+AVAIL's future circulating release as actual sold supply. Both carry
+monetization and dilution risk. AVAIL has distinct large scheduled
+vesting risk; EGLD has changed scarcity regime and chain reliability
+risk.</p>
+<h2 id="prior-9-research-roadmap--portfolio-dashboard-specification">9.
+Research roadmap / portfolio dashboard specification</h2>
+<ol type="1">
+<li><strong>Supply ledger</strong> by epoch: total issued, incremental
+mint, locked emission buckets, actual payouts, burn, net total supply
+change, effective circulating. Verify identity against start/end
+balance; separate staking release (old supply) from minting (new).
+Retrieve official API /economics and node config/state; archive raw JSON
+and timestamps. API direct retrieval failed in this web session.</li>
+<li><strong>Validator economics and ownership:</strong> stake
+distribution by provider, active vs eligible nodes, operator clustering,
+concentration and governance ballots; avoid counting pool contracts as
+independent people. Compute top-10 stake share, Nakamoto threshold by
+operator cluster, net staking flow, unbonding queue. Identify
+Foundation/DAO funding wallets only by evidence.</li>
+<li><strong>Fee capture:</strong> reconcile fee ledger in native EGLD
+(base, priority, dev, validator, burn, protocol, failed), cross-check
+actual fee-regime activation and effective fees separately from
+application fees. Record 7/30/90d fee and burn vs issuance ratios.</li>
+<li><strong>Adoption:</strong> daily paid transactions, distinct paying
+signers, 7/30d retention, fee per payer, stablecoin settlement, adjusted
+DEX turnover and TVL, excluding bots/self-trade when identifiable. Audit
+explorer account/transaction definition.</li>
+<li><strong>Market microstructure:</strong> same-venue OHLCV, CEX depth
+±2%, KRW premium, holdings by labelled exchange, inflows and outflows,
+perp funding/OI, liquidations; do not infer trades from transfers
+alone.</li>
+<li><strong>Security/event timeline:</strong> links to post-mortem
+versions, recovery releases, audit evidence, Upbit notice, live exchange
+access and independent security review. Maintain a chronology with UTC
+dates.</li>
+<li><strong>Funding and team:</strong> reconstruct equity/SAFT/token
+rounds from official sources, treasury assets and obligations; no
+present verified cash burn, runway, investor cost basis or Foundation
+treasury valuation in this memo. Do not treat token market cap as
+corporate valuation.</li>
+<li><strong>Valuation sheet:</strong> link supply assumptions to
+price/cap matrix; reverse-implied required monetization; compute
+concentration/staking-adjusted dilution; include data quality and
+timestamp labels.</li>
+</ol>
+<p>Research promotion criteria (analyst-chosen, not mechanically
+backtested): 90 days of stable chain operation; sustained fee-paying
+user, fees and stablecoin/DEX liquidity growth over at least three
+monthly observations; transparent emission and burn reconciliation; no
+material exchange warning recurrence; credible evidence of security
+remediation. Until then WAIT FOR EVIDENCE. A low nominal price and
+historic ATH do not establish investment value.</p>
+<h2 id="prior-10-sources-and-audit-notes">10. Sources and audit
+notes</h2>
+<p>Primary: official explorer, governance, protocol config, Foundation
+reports, release notes and exchange notice. Secondary: aggregators for
+market price, volume and DeFi classification. All retrieved December 22,
+2026 unless document date specified. Values are snapshots and may
+change. No wallet/RPC audit, verified full historical supply, exact fee
+activation flag, current Foundation treasury/VC ownership or
+independently audited probabilities. No investment advice.</p>
+<p>[1] MultiversX Explorer: <a
+href="https://explorer.multiversx.com/?origin=mvx.tools">https://explorer.multiversx.com/?origin=mvx.tools</a>
+; statistics <a
+href="https://explorer.multiversx.com/statistics">https://explorer.multiversx.com/statistics</a></p>
+<p>[2] Binance EGLD/USDT, CMC data: <a
+href="https://www.binance.com/en/trade/EGLD_USDT?contentId=399814445959800">https://www.binance.com/en/trade/EGLD_USDT?contentId=399814445959800</a></p>
+<p>[3] MultiversX Foundation, State of the Foundation Report 2025,
+pp.14,26: <a
+href="https://files.multiversx.com/MultiversX-State-of-the-Foundation-Report-2025.pdf">https://files.multiversx.com/MultiversX-State-of-the-Foundation-Report-2025.pdf</a></p>
+<p>[4] Mainnet economics config: <a
+href="https://github.com/multiversx/mx-chain-mainnet-config/blob/master/economics.toml">https://github.com/multiversx/mx-chain-mainnet-config/blob/master/economics.toml</a>
+; terminology <a
+href="https://docs.multiversx.com/welcome/terminology/">https://docs.multiversx.com/welcome/terminology/</a></p>
+<p>[5] Upbit Thailand, Investment Warning (EGLD) Lifted, 17 Dec 2026: <a
+href="https://th.upbit.com/service_center/notice?id=a3c92ef1-96db-443a-ab6d-40e2ebe9125e">https://th.upbit.com/service_center/notice?id=a3c92ef1-96db-443a-ab6d-40e2ebe9125e</a></p>
+<p>[6] Supernova activation calendar: <a
+href="https://supernova.multiversx.com/calendar">https://supernova.multiversx.com/calendar</a>
+; release <a
+href="https://multiversx.com/release/release-supernova-v2-0-6">https://multiversx.com/release/release-supernova-v2-0-6</a></p>
+<p>[7] MultiversX post-mortem v1.25, Dec 16 2026: <a
+href="https://cdn.multiversx.com/webflow/MultiversX_Post-Mortem_Incident_Report_v1.25.pdf">https://cdn.multiversx.com/webflow/MultiversX_Post-Mortem_Incident_Report_v1.25.pdf</a></p>
+<p>[8] DefiLlama: <a
+href="https://defillama.com/chain/multiversx">https://defillama.com/chain/multiversx</a></p>
+<p>[9] Agora, Economic Evolution proposal: <a
+href="https://agora.multiversx.com/t/1-the-economic-evolution-from-scarcity-to-sustainability/531">https://agora.multiversx.com/t/1-the-economic-evolution-from-scarcity-to-sustainability/531</a>
+; fee proposal <a
+href="https://agora.multiversx.com/t/2-updated-fee-market-and-burn-mechanism/532">https://agora.multiversx.com/t/2-updated-fee-market-and-burn-mechanism/532</a></p>
+<p>[10] Staking: <a
+href="https://multiversx.com/staking">https://multiversx.com/staking</a></p>
+<p>[11] Phase 1 release, Staking V5 and new emissions: <a
+href="https://multiversx.com/release/release-economics-update-phase-1-v1-11-1">https://multiversx.com/release/release-economics-update-phase-1-v1-11-1</a></p>
+<p>[12] Supernova patch 7: <a
+href="https://multiversx.com/release/release-supernova-patch-7-v2-1-11">https://multiversx.com/release/release-supernova-patch-7-v2-1-11</a></p>
+<p>[13] CoinGecko history: <a
+href="https://www.coingecko.com/en/coins/multiversx/historical_data">https://www.coingecko.com/en/coins/multiversx/historical_data</a></p>
+<p>[14] Yahoo Finance OHLCV: <a
+href="https://ca.finance.yahoo.com/quote/EGLD-USD/history/">https://ca.finance.yahoo.com/quote/EGLD-USD/history/</a></p>
+<p>[15] Project token description: <a
+href="https://multiversx.com/egld">https://multiversx.com/egld</a></p>
+<p>[16] Companion AVAIL portfolio memo, December 21, 2026:
+AVAIL_Token_Research_2026-12-21.md (internal comparative reference).</p>
+<hr />
+<h1
+id="prior-part-ii--extended-due-diligence-and-direct-on-chain-audit">Part
+II — Extended due diligence and direct on-chain audit</h1>
+<p><strong>Revision:</strong> 22 December 2026, after the initial
+intraday report. The figures in Part I are preserved as the earlier
+snapshot; the direct API results below supersede those values for
+supply, stake, emission, and wallet concentration. Public-chain data and
+independently calculated metrics are not independently audited financial
+statements. See the accompanying offline dashboard and raw evidence
+package.</p>
+<h2 id="prior-11-funding-history-investors-and-initial-distribution">11.
+Funding history, investors and initial distribution</h2>
+<p>Binance Launchpad and the project's June 19, 2019 announcement
+identify the initial capital raising:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Period</th>
+<th>Round</th>
+<th style="text-align: right;">Raised</th>
+<th style="text-align: right;">ERD-equivalent terms (converted to
+EGLD)</th>
+<th style="text-align: right;">Allocation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apr–May 2019, announced June 19</td>
+<td>Private sale</td>
+<td style="text-align: right;">$1.90m</td>
+<td style="text-align: right;">$0.50 / EGLD</td>
+<td style="text-align: right;">3.8m EGLD</td>
+</tr>
+<tr class="even">
+<td>July 2, 2019</td>
+<td>Binance Launchpad sale</td>
+<td style="text-align: right;">$3.25m</td>
+<td style="text-align: right;">$0.65 / EGLD</td>
+<td style="text-align: right;">5.0m EGLD</td>
+</tr>
+<tr class="odd">
+<td>Total documented token-sale proceeds</td>
+<td></td>
+<td style="text-align: right;">$5.15m</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">8.8m (44% of genesis allocation)</td>
+</tr>
+</tbody>
+</table>
+<p>Binance Labs, Electric Capital, NGC Partners, Maven 11, Woodstock and
+geographically dispersed angels were listed by the project; Binance's
+own release additionally mentions Authorito Capital. Individual amounts,
+purchases after the initial round, remaining positions, hedges and
+realized exits are unknown. The original unit was ERD; migration at
+1,000 ERD = 1 EGLD completed on Binance September 1, 2020. Do not count
+both ERD and EGLD as separate tokens. At the earlier reference quote
+$2.36 private-sale cost compares to 4.72x and public-sale to 3.63x; not
+realized returns. At ATH $542.58 the theoretical multiple is
+1,085x/835x.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Genesis category</th>
+<th style="text-align: right;">EGLD</th>
+<th style="text-align: right;">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Launchpad</td>
+<td style="text-align: right;">5,000,000</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr class="even">
+<td>Private sale</td>
+<td style="text-align: right;">3,800,000</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr class="odd">
+<td>Team</td>
+<td style="text-align: right;">3,800,000</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr class="even">
+<td>Reserve</td>
+<td style="text-align: right;">3,400,000</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr class="odd">
+<td>Advisors</td>
+<td style="text-align: right;">500,000</td>
+<td style="text-align: right;">2.5%</td>
+</tr>
+<tr class="even">
+<td>Ecosystem rewards</td>
+<td style="text-align: right;">1,400,000</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr class="odd">
+<td>Marketing</td>
+<td style="text-align: right;">1,700,000</td>
+<td style="text-align: right;">8.5%</td>
+</tr>
+<tr class="even">
+<td>Community</td>
+<td style="text-align: right;">400,000</td>
+<td style="text-align: right;">2%</td>
+</tr>
+</tbody>
+</table>
+<p>Original schedule final team release Jan 4 2023 brought scheduled
+genesis allocation availability to 20m. This is the vesting schedule,
+not a chain-observed sale or proof of current ownership [17–21].</p>
+<p>xMoney (separate business) announced $21.5m strategic funding
+September 30 2025, led by Sui Foundation with MultiversX support. xMoney
+has expanded to Sui and introduced its own XMN. This is
+equity/product-ecosystem financing, not an EGLD token round or
+guaranteed EGLD fee capture. Earlier strategic acquisition history:
+TwistPay Oct 2021; Utrust Jan 2022, per project timeline. No
+comprehensive later corporate raise terms or investor cost bases were
+verified [22–24].</p>
+<h2 id="prior-12-foundation-finance-and-potential-runway">12. Foundation
+finance and potential runway</h2>
+<p>October 2025 Foundation report states around $105m of assets (65%
+shares and equity, 30% crypto including EGLD and other assets, 5%
+stablecoins and fiat). Computed $68.25m equity / $31.5m crypto / $5.25m
+liquid fiat and stablecoins at that historical mark. The report claimed
+&gt;10y runway (under own assumptions, $0.5m monthly operating burn). It
+does not provide an independently verified current balance sheet,
+asset-level marks, liens, liquidity or token-holder rights. April 2026
+edition reports spending $9.1m FY2024, $7.7m FY2025, $3.6m FY2026E;
+$0.3m/mo expected operating run-rate, ~50 people vs 85 in 2025. Majority
+holdings in xMoney and xPortal; independent management. Annual expenses
+and cash burn are distinct; 2026 estimate is not actual FY result
+[25–26].</p>
+<p>Conditional liquid runway: $5.25m historical liquid bucket / $0.3m
+estimated monthly spend = 17.5 months, / $0.5m = 10.5 months. This is a
+static stress test with old asset data, not runway from Dec 2026.
+Illiquid investments, crypto revaluation, liabilities and actual
+spending remain unresolved. Tokenholders lack a demonstrated claim on
+Foundation assets. A treasury mark above token cap is not NAV
+arbitrage.</p>
+<h3
+id="prior-named-native-accounts-actual-balances-api-result-near-1822-utc-dec-22">Named
+native accounts: actual balances (API result near 18:22 UTC, Dec
+22)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Label</th>
+<th style="text-align: right;">Native EGLD on Dec 22 snapshot</th>
+<th style="text-align: right;">Oct 31 2025 (00:00 UTC previous
+event)</th>
+<th style="text-align: right;">Dec 31 2025 (00:00 UTC)</th>
+<th>Address</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MultiversX Foundation</td>
+<td style="text-align: right;">5,152.479</td>
+<td style="text-align: right;">5,152.478</td>
+<td style="text-align: right;">5,152.478</td>
+<td>erd195fe57d7fm5h33585sc7wl8trqhrmy85z3dg6f6mqd0724ymljxq3zjemc</td>
+</tr>
+<tr class="even">
+<td>MultiversX Foundation</td>
+<td style="text-align: right;">1.430</td>
+<td style="text-align: right;">64.223</td>
+<td style="text-align: right;">3,091.386</td>
+<td>erd1vup7q384decm8l8mu4ehz75c5mfs089nd32fteru95tm8d0a8dqs8g0yst</td>
+</tr>
+<tr class="odd">
+<td>MultiversX Foundation: Protocol Treasury</td>
+<td style="text-align: right;">0.005</td>
+<td style="text-align: right;">0.005</td>
+<td style="text-align: right;">0.005</td>
+<td>erd16rp9ur5crj6lcjyttr0ftft8vspmcgq3kk00wmzkv6p7lnqg3v8quhqhh5</td>
+</tr>
+<tr class="even">
+<td>Protocol Sustainability Fund</td>
+<td style="text-align: right;">5,767.791</td>
+<td style="text-align: right;">280.780</td>
+<td style="text-align: right;">0.702</td>
+<td>erd1qqqqqqqqqqqqqpgqfgn5rprsz2hz2rcdmgq7zcz7kzz0g8lnpfzqntl2g3</td>
+</tr>
+<tr class="odd">
+<td>Growth Dividend Fund for Users</td>
+<td style="text-align: right;">524,556.620</td>
+<td style="text-align: right;">not sampled</td>
+<td style="text-align: right;">not sampled</td>
+<td>erd1qqqqqqqqqqqqqpgqhh54y3z2srvvclhfgt6dmtrc6l4tua0fjmlskl58yg</td>
+</tr>
+<tr class="even">
+<td>Ecosystem Growth Fund for Builders</td>
+<td style="text-align: right;">524,556.620</td>
+<td style="text-align: right;">not sampled</td>
+<td style="text-align: right;">not sampled</td>
+<td>erd1qqqqqqqqqqqqqpgqa9unh4m4j3nyg3l7cvlw8wshumx58m6089pspt29xm</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: direct <code>/accounts?name=Foundation</code>,
+<code>?name=Sustainability</code>, <code>/accounts?size=100</code>,
+<code>/accounts/{address}/history?before=timestamp&amp;size=1</code>;
+protocol config confirms the three fund addresses [27–29]. Exclude
+PeerMe council and XOXNO Foundation from the Foundation's native wallet
+total. The two explicitly labeled Foundation accounts and treasury sum
+to only ~5,154 native EGLD; this is <strong>not</strong> total
+Foundation assets, not exhaustive, excludes staked/delegated assets,
+ESDTs, cross-chain, equity, fiat and unlabelled addresses. Accounting
+for 2025 report's $105m would require a complete map and asset/liability
+disclosure. One labelled address's decrease from ~3,091 to ~1.43 EGLD is
+not evidence of sales. Protocol sustainability can distribute rewards
+independently; do not conflate with corporate treasury. The 2 incentive
+contracts together hold 1,049,113 EGLD (3.34% of snapshot supply). They
+rose from 515,901.578 each just before Dec 17 to 524,556.620 each at
+snapshot, +17,310 combined; not proof of KPI-gated releases or
+beneficial ownership. Historic first-party release confirmed 20% for
+each fund; their balances are already issued, not additionally added as
+future dilution.</p>
+<h2
+id="prior-13-actual-supply-history-from-epoch-start-meta-blocks-direct-api">13.
+Actual supply history from epoch-start meta blocks (direct API)</h2>
+<p>Fetched 54 selected start-of-epoch meta blocks, including all 31
+boundaries 2302–2332 for the 30-epoch interval. The gateway endpoint
+<code>/internal/json/startofepoch/metablock/by-epoch/{epoch}</code>
+returns <code>epochStart.economics.totalSupply</code> and
+<code>totalNewlyMinted</code> in atomic 10^18 units. Parsed JSON numbers
+with decimal arithmetic; the gateway internal representation can round
+large numbers. Verified current epoch against standard node block
+response and <code>/network/economics</code> string fields. The full
+annual gross-mint and burn-event series was not downloaded; annual
+changes below are exact-to-rounded precision <strong>net supply
+changes</strong>, not annual gross issuance.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Date (UTC, sampled epoch start)</th>
+<th style="text-align: right;">Epoch</th>
+<th style="text-align: right;">Supply EGLD</th>
+<th style="text-align: right;">Net change vs prior row</th>
+<th style="text-align: right;">Growth</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Genesis July 2020</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">20,000,000</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="even">
+<td>2020-12-31</td>
+<td style="text-align: right;">154</td>
+<td style="text-align: right;">20,913,050</td>
+<td style="text-align: right;">913,050</td>
+<td style="text-align: right;">4.57%</td>
+</tr>
+<tr class="odd">
+<td>2021-12-31</td>
+<td style="text-align: right;">519</td>
+<td style="text-align: right;">22,969,202</td>
+<td style="text-align: right;">2,056,153</td>
+<td style="text-align: right;">9.83%</td>
+</tr>
+<tr class="even">
+<td>2022-12-31</td>
+<td style="text-align: right;">884</td>
+<td style="text-align: right;">24,796,382</td>
+<td style="text-align: right;">1,827,180</td>
+<td style="text-align: right;">7.96%</td>
+</tr>
+<tr class="odd">
+<td>2023-12-31</td>
+<td style="text-align: right;">1249</td>
+<td style="text-align: right;">26,400,533</td>
+<td style="text-align: right;">1,604,151</td>
+<td style="text-align: right;">6.47%</td>
+</tr>
+<tr class="even">
+<td>2024-12-31</td>
+<td style="text-align: right;">1615</td>
+<td style="text-align: right;">27,775,830</td>
+<td style="text-align: right;">1,375,297</td>
+<td style="text-align: right;">5.21%</td>
+</tr>
+<tr class="odd">
+<td>2025-12-31</td>
+<td style="text-align: right;">1980</td>
+<td style="text-align: right;">29,029,663</td>
+<td style="text-align: right;">1,253,834</td>
+<td style="text-align: right;">4.51%</td>
+</tr>
+<tr class="even">
+<td>2026-12-22 16:35</td>
+<td style="text-align: right;">2332</td>
+<td style="text-align: right;">31,451,505</td>
+<td style="text-align: right;">2,421,842</td>
+<td style="text-align: right;">8.34% YTD</td>
+</tr>
+</tbody>
+</table>
+<p>Dates have intraday epoch boundaries, not exact 23:59 UTC closes; two
+partial calendar years. Epoch 1951 (Dec 2 2025) minted 2,783.41 EGLD;
+epoch 1952 (Dec 3) minted 6,592.07. This confirms a discontinuity in
+actual issuance around the regime activation. Former maximum 31,415,926
+crossed at epoch 2328; epoch 2327 supply 31,415,599.87, epoch 2328
+31,422,754.13. Updated overshoot 35,579.11 EGLD on Dec 22 epoch 2332.
+Post-genesis supply growth 57.26%. Do not double count genesis unlocks
+as mint [28–30].</p>
+<h3 id="prior-30-epoch-reconciliation">30-epoch reconciliation</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th style="text-align: right;">Measurement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Opening supply (epoch 2302, 22 Nov 16:35 UTC)</td>
+<td style="text-align: right;">31,236,953.6448 EGLD</td>
+</tr>
+<tr class="even">
+<td>Closing supply (epoch 2332, 22 Dec 16:35 UTC)</td>
+<td style="text-align: right;">31,451,505.1076 EGLD</td>
+</tr>
+<tr class="odd">
+<td>Gross newly minted (epochs 2303–2332)</td>
+<td style="text-align: right;">214,551.4628 EGLD</td>
+</tr>
+<tr class="even">
+<td>Net issuance = close − open</td>
+<td style="text-align: right;">214,551.4628 EGLD</td>
+</tr>
+<tr class="odd">
+<td>Residual = gross − net</td>
+<td style="text-align: right;">~0 within API numeric precision</td>
+</tr>
+<tr class="even">
+<td>Net supply growth</td>
+<td style="text-align: right;">0.68685%</td>
+</tr>
+<tr class="odd">
+<td>Simple annualized 30d growth</td>
+<td style="text-align: right;">8.35669%</td>
+</tr>
+<tr class="even">
+<td>Reward distribution less new mint</td>
+<td style="text-align: right;">908.0218 EGLD</td>
+</tr>
+<tr class="odd">
+<td>Observed residual / gross mint</td>
+<td style="text-align: right;">~0%</td>
+</tr>
+<tr class="even">
+<td>Actual burn ratio (event-verified)</td>
+<td style="text-align: right;">N/A; not independently determined</td>
+</tr>
+</tbody>
+</table>
+<p>All 30 epochs reconcile to rounding precision for supply delta vs
+newly minted. This is not proof of zero burn: the header's newly minted
+field may already be net of certain offsets, and burn events and exact
+chain rules need verification. Difference between totalToDistribute and
+totalNewlyMinted is a distribution/issuance difference, not tokens
+burned. Current fetched config lists staking model split and old fee
+model settings; no confirmed phase-2 fee-burn activation in the sampled
+config. Do not label unused proposal targets actual burns.</p>
+<p>Latest API /economics snapshot: total &amp; reported circulating
+31,451,505; quote $2.28; cap $71.709m; stake 13,952,849 (~44.36%), APR
+9.8641%, base APR 11.8241%, top-up APR 7.2111%. Node economy total
+supply exact 31,451,505.107591001406543207 EGLD. Staking
+ownership-adjusted yield using nominal APR and simple annualized current
+30d net rate = (1+.098641)/(1+.083566924)-1 = <strong>1.39%</strong>
+(illustration only). This is not USD return. Older quote/market metrics
+in Part I are kept with their original timing [27–30].</p>
+<h2 id="prior-14-wallet-concentration-and-on-chain-event-study">14.
+Wallet concentration and on-chain event study</h2>
+<p>Direct <code>/accounts?size=100&amp;withAssets=true</code> returns
+indexed native balances sorted by balance; snapshot at about 18:22 UTC.
+Calculated raw top10 72.21%, top20 79.94%, top100 87.50%; ten
+exchange-tagged addresses among top100 total 5.502m EGLD (17.49% of
+total). These are address balances, NOT independently owned whales.
+Native staked custody, exchange customer deposits, wrapped token
+collateral and smart contracts are separate categories. Do not add
+staking pool receipts or wrapped EGLD again.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rank (snapshot)</th>
+<th>Label</th>
+<th style="text-align: right;">EGLD</th>
+<th style="text-align: right;">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Staking Module</td>
+<td style="text-align: right;">13,952,848</td>
+<td style="text-align: right;">44.36%</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Binance Staking</td>
+<td style="text-align: right;">2,000,000</td>
+<td style="text-align: right;">6.36%</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Upbit</td>
+<td style="text-align: right;">1,959,444</td>
+<td style="text-align: right;">6.23%</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Unlabelled (erd18mv...)</td>
+<td style="text-align: right;">1,229,994</td>
+<td style="text-align: right;">3.91%</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Unlabelled (erd1ts0...)</td>
+<td style="text-align: right;">1,082,049</td>
+<td style="text-align: right;">3.44%</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Binance.com</td>
+<td style="text-align: right;">624,313</td>
+<td style="text-align: right;">1.99%</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Growth Dividend Fund</td>
+<td style="text-align: right;">524,557</td>
+<td style="text-align: right;">1.67%</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Ecosystem Growth Fund</td>
+<td style="text-align: right;">524,557</td>
+<td style="text-align: right;">1.67%</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Unlabelled (erd1a2t...)</td>
+<td style="text-align: right;">432,262</td>
+<td style="text-align: right;">1.37%</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Unlabelled (erd1y27...)</td>
+<td style="text-align: right;">381,532</td>
+<td style="text-align: right;">1.21%</td>
+</tr>
+</tbody>
+</table>
+<p>No assumption about whether unlabeled addresses are internal
+exchange, project, investor or market-maker. Historical top 100
+membership not reconstructed; these histories track selected
+<em>current</em> ranked wallets, not historical ranked
+concentration.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Selected address</th>
+<th style="text-align: right;">Dec 10 00:00</th>
+<th style="text-align: right;">Dec 17 00:00</th>
+<th style="text-align: right;">Dec 20 00:00</th>
+<th style="text-align: right;">Dec 22 00:00</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Upbit</td>
+<td style="text-align: right;">1,119,579</td>
+<td style="text-align: right;">1,119,582</td>
+<td style="text-align: right;">1,941,566</td>
+<td style="text-align: right;">1,994,438</td>
+</tr>
+<tr class="even">
+<td>Binance.com (rank 6)</td>
+<td style="text-align: right;">1,954,313</td>
+<td style="text-align: right;">1,954,313</td>
+<td style="text-align: right;">624,313</td>
+<td style="text-align: right;">624,313</td>
+</tr>
+<tr class="odd">
+<td>Binance Staking</td>
+<td style="text-align: right;">2,000,000</td>
+<td style="text-align: right;">2,000,000</td>
+<td style="text-align: right;">2,000,000</td>
+<td style="text-align: right;">2,000,000</td>
+</tr>
+<tr class="even">
+<td>Unlabelled #4</td>
+<td style="text-align: right;">1,229,994</td>
+<td style="text-align: right;">1,229,994</td>
+<td style="text-align: right;">1,229,994</td>
+<td style="text-align: right;">1,229,994</td>
+</tr>
+<tr class="odd">
+<td>Unlabelled #5</td>
+<td style="text-align: right;">90,397</td>
+<td style="text-align: right;">64,390</td>
+<td style="text-align: right;">879,470</td>
+<td style="text-align: right;">1,053,095</td>
+</tr>
+<tr class="even">
+<td>Bybit</td>
+<td style="text-align: right;">424,276</td>
+<td style="text-align: right;">435,981</td>
+<td style="text-align: right;">260,496</td>
+<td style="text-align: right;">269,691</td>
+</tr>
+<tr class="odd">
+<td>Growth Dividend Fund</td>
+<td style="text-align: right;">505,826</td>
+<td style="text-align: right;">515,902</td>
+<td style="text-align: right;">520,228</td>
+<td style="text-align: right;">523,113</td>
+</tr>
+<tr class="even">
+<td>Ecosystem Growth Fund</td>
+<td style="text-align: right;">505,826</td>
+<td style="text-align: right;">515,902</td>
+<td style="text-align: right;">520,228</td>
+<td style="text-align: right;">523,113</td>
+</tr>
+</tbody>
+</table>
+<h3 id="prior-binance-133m-transfer-cluster">Binance 1.33m transfer
+cluster</h3>
+<p>Four success transactions from
+<code>erd1ylwuswz9zuk4acuq4aa6d0x9ys293yhlpwg6vpuwntndyej4u44q896zlz</code>
+(Binance.com) to
+<code>erd1ts0g6r0hn2tme5t53epyp9lurm7893v52c30xp5zur05mm92r4hqx6jd26</code>
+(unlabelled current rank 5) on December 17 UTC:</p>
+<table>
+<thead>
+<tr class="header">
+<th>UTC</th>
+<th style="text-align: right;">EGLD</th>
+<th>Hash</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>08:06:07</td>
+<td style="text-align: right;">30,000</td>
+<td>4dbc477a5998777611a2006deb08b57089216e10db8a586975d616a21b43bcfa</td>
+</tr>
+<tr class="even">
+<td>09:52:31</td>
+<td style="text-align: right;">100,000</td>
+<td>022f5de857bd4839dfa57c71159b55b26c4c1d9b363152a48c369a00daeac8d3</td>
+</tr>
+<tr class="odd">
+<td>10:36:55</td>
+<td style="text-align: right;">500,000</td>
+<td>bb786ad10b5c02b67c5f7b94d0ff277de4b62784c5cf0728b3ae5e8059f83070</td>
+</tr>
+<tr class="even">
+<td>15:01:30</td>
+<td style="text-align: right;">700,000</td>
+<td>d878538ad7b9216f4891032d6fd4da227e418da65435a716190be7057cdb056d</td>
+</tr>
+</tbody>
+</table>
+<p>Total 1.33m EGLD (~4.23% of current total). Only the smallest
+transfer precedes the 09:30 UTC notice cutoff; avoid claiming all came
+before the rally. Three tiny inbound 0.0001 EGLD transfers into Binance
+also observed; fee/amount distinction. Large outbound wallet movement
+may represent inventory management, customer withdrawals, or internal
+reorganization, not established buying. Chain address ownership
+unidentified. Confirm links individually in explorer
+<code>https://explorer.multiversx.com/transactions/&lt;hash&gt;</code>.</p>
+<h3 id="prior-exchange-wallet-flows">Exchange-wallet flows</h3>
+<p>Data pulled via address transfers endpoint with
+<code>status=success</code>, both time boundaries, size and independent
+count. Count coverage matched retrieved rows for 10 address-period
+combinations. Filtered direct normal Transaction rows of positive native
+value; excluded self transfers and duplicate hashes. All 733 Upbit and
+993 Bybit entries in the post period were retrieved; gross values are
+direct native transfers only. The universe is five known addresses (3
+Binance incl. staking, Upbit, Bybit); NOT all exchange wallets or
+economic deposits/withdrawals. Transaction flow differs from balance
+change by fees, indexing, staking/internal operations and possible
+custody transfers. Do not sum both sides of the same interexchange
+transfer as economic flow.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Address</th>
+<th style="text-align: right;">Dec 10–16 in / out / net (EGLD)</th>
+<th style="text-align: right;">Dec 17–21 in / out / net (EGLD)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Upbit</td>
+<td style="text-align: right;">3.01 / 0 / +3.01</td>
+<td style="text-align: right;">984,856.35 / 110,000 / +874,856.35</td>
+</tr>
+<tr class="even">
+<td>Binance rank 6</td>
+<td style="text-align: right;">0 / 0 / 0</td>
+<td style="text-align: right;">0.0003 / 1,330,000 / −1,330,000</td>
+</tr>
+<tr class="odd">
+<td>Binance staking rank 2</td>
+<td style="text-align: right;">0 / 0 / 0</td>
+<td style="text-align: right;">0 / 0 / 0</td>
+</tr>
+<tr class="even">
+<td>Binance rank 14</td>
+<td style="text-align: right;">0 / 0 / 0</td>
+<td style="text-align: right;">0 / 0 / 0</td>
+</tr>
+<tr class="odd">
+<td>Bybit</td>
+<td style="text-align: right;">28,001.15 / 16,296.44 / +11,704.72</td>
+<td style="text-align: right;">439,138.38 / 605,427.96 /
+−166,289.59</td>
+</tr>
+</tbody>
+</table>
+<p>Upbit split Dec 17 (analysis cutoff 09:30 UTC per Korean notice
+reporting [31]): pre notice 43,001.76 EGLD from 3 transactions; after
+619,850.14 from 377. Dec 18 140,723.24; Dec 19 18,408.57; Dec 20
+139,694.56; Dec 21 23,178.07 incoming. Trading access and exchange
+deposits had been restricted; queued credits and wallet operations can
+explain concentrations. One Bybit→unlabelled address at 09:30:14 UTC
+sent ~13,362.57 EGLD; that same address transferred ~28,608.49 EGLD to
+Upbit at 09:32:46. Amounts are different, so do not assert exact trace
+of identical coins; this suggests a route worth testing. No proof of
+coordinated trading or manipulation. Check full tx hashes in bundled
+CSV.</p>
+<h2 id="prior-15-futures-funding-and-liquidation-risk">15. Futures,
+funding and liquidation risk</h2>
+<p>Coinranking historical aggregated futures figures (provider-native
+funding column; interval/aggregation not confirmed, do not annualize)
+[32]:</p>
+<table>
+<thead>
+<tr class="header">
+<th>UTC date</th>
+<th style="text-align: right;">Close (provider)</th>
+<th style="text-align: right;">OI USD</th>
+<th style="text-align: right;">Volume USD</th>
+<th style="text-align: right;">Funding reported</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dec 15</td>
+<td style="text-align: right;">$1.78</td>
+<td style="text-align: right;">$2.99m</td>
+<td style="text-align: right;">$3.74m</td>
+<td style="text-align: right;">+0.0071%</td>
+</tr>
+<tr class="even">
+<td>Dec 16</td>
+<td style="text-align: right;">$1.79</td>
+<td style="text-align: right;">$3.02m</td>
+<td style="text-align: right;">$2.60m</td>
+<td style="text-align: right;">+0.0091%</td>
+</tr>
+<tr class="odd">
+<td>Dec 17</td>
+<td style="text-align: right;">$2.33</td>
+<td style="text-align: right;">$13.52m</td>
+<td style="text-align: right;">$138.76m</td>
+<td style="text-align: right;">−0.75%</td>
+</tr>
+<tr class="even">
+<td>Dec 18</td>
+<td style="text-align: right;">$2.50</td>
+<td style="text-align: right;">$19.06m</td>
+<td style="text-align: right;">$238.34m</td>
+<td style="text-align: right;">−0.31%</td>
+</tr>
+</tbody>
+</table>
+<p>OI expanded 6.31x over two days; reported futures volume 91.67x. OI
+USD rises with price, so rough OI token-equivalent grew ~4.52x from
+<span class="math inline">3.02<em>m</em>/</span>1.79 to <span
+class="math inline">19.06<em>m</em>/</span>2.50. Not exact contract
+count. Negative funding normally means shorts pay longs. Short squeeze
+can amplify moves, but OI is a paired notional, not isolated long/short
+interest; rising OI also means new positions. Do not infer actual
+direction of traders or a squeeze from negative funding alone.</p>
+<p>Cross-check: Kraken Dec 20 20:19 (as displayed; timezone unspecified)
+EGLD perpetual OI ~<span
+class="math inline">276.7<em>k</em>, <em>f</em><em>u</em><em>n</em><em>d</em><em>i</em><em>n</em><em>g</em> − 0.0013777</span>524.8k
+positions liquidated in preceding 24h to Dec 21 01:52 UTC; not
+entire-market liquidations [35]. CoinGlass Dec 22 snapshot OI $15.53m,
+24h futures volume $36.26m, spot $7.70m, funding −0.0626% as displayed,
+24h liquidation <span
+class="math inline">145.29<em>k</em><em>w</em><em>i</em><em>t</em><em>h</em>86</span>717.9k
+[36]. Snapshot inconsistent with exact same-time total/FDV definitions;
+use only derivative metrics. Net inflow vendor classification not the
+same as on-chain direct wallet transfer. Cannot establish complete daily
+Dec 17–20 aggregate short liquidation series; no sum of disjoint windows
+or competing aggregators. Interpret rally as exchange-risk relief +
+elevated leveraged activity with potential squeeze amplification, not
+established new investment.</p>
+<h2 id="prior-16-peer-comparison--same-source-defillama-22-dec-2026">16.
+Peer comparison — same-source DefiLlama 22 Dec 2026</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Chain</th>
+<th style="text-align: right;">Cap ($m)</th>
+<th style="text-align: right;">DeFi TVL ($m)</th>
+<th style="text-align: right;">DEX volume 30d ($m)</th>
+<th style="text-align: right;">Chain fees 30d ($m)</th>
+<th style="text-align: right;">Cap/TVL</th>
+<th style="text-align: right;">Cap/annualized gross fees</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MultiversX</td>
+<td style="text-align: right;">71.67</td>
+<td style="text-align: right;">9.49</td>
+<td style="text-align: right;">5.73</td>
+<td style="text-align: right;">0.00185</td>
+<td style="text-align: right;">7.55x</td>
+<td style="text-align: right;">3,228x</td>
+</tr>
+<tr class="even">
+<td>Solana</td>
+<td style="text-align: right;">33,946</td>
+<td style="text-align: right;">3,933</td>
+<td style="text-align: right;">34,028</td>
+<td style="text-align: right;">9.79</td>
+<td style="text-align: right;">8.63x</td>
+<td style="text-align: right;">289x</td>
+</tr>
+<tr class="odd">
+<td>Sui</td>
+<td style="text-align: right;">2,272</td>
+<td style="text-align: right;">330.02</td>
+<td style="text-align: right;">666.21</td>
+<td style="text-align: right;">0.12245</td>
+<td style="text-align: right;">6.88x</td>
+<td style="text-align: right;">1,546x</td>
+</tr>
+<tr class="even">
+<td>Aptos</td>
+<td style="text-align: right;">298.52</td>
+<td style="text-align: right;">26.79</td>
+<td style="text-align: right;">84.80</td>
+<td style="text-align: right;">0.071019</td>
+<td style="text-align: right;">11.14x</td>
+<td style="text-align: right;">350x</td>
+</tr>
+<tr class="odd">
+<td>Avalanche</td>
+<td style="text-align: right;">2,480</td>
+<td style="text-align: right;">402.73</td>
+<td style="text-align: right;">1,410</td>
+<td style="text-align: right;">0.397951</td>
+<td style="text-align: right;">6.16x</td>
+<td style="text-align: right;">519x</td>
+</tr>
+</tbody>
+</table>
+<p>Dashboard snapshots have slightly asynchronous timestamps and data
+coverage. Gross fees annualized 30d ×12, not earnings. Native token
+captures differ (burn, staking, priority tips, MEV, fee economics); this
+is not apples-to-apples P/E. DEX volume/TVL (30d) 0.60x EGLD vs SOL
+8.65x, SUI 2.02x, APT 3.17x, AVAX 3.50x. EGLD smaller than peers by
+capitalization but its fee-adjusted valuation is more demanding on these
+observations; its low fees may also reflect cheap execution. Value
+capture, paid user retention, liquidity and security matter more than
+nominal token price. Stablecoin coverage for EGLD unconfirmed.
+Cross-check peer indexers before comparing transactions or revenue
+[37].</p>
+<h2 id="prior-17-dashboard-and-reproducible-research-evidence">17.
+Dashboard and reproducible research evidence</h2>
+<p>Deliverables:</p>
+<ul>
+<li>EGLD_Onchain_Dashboard_2026-12-22.html — offline, interactive
+snapshot (not live API refresh); annual supply and 30-epoch chart,
+labelled-wallet history and flows, peers, funding and staking dilution
+calculator.</li>
+<li>EGLD_Onchain_Audit_2026-12-22.zip — CSV inputs, raw gateway meta
+blocks, native-account histories and transfers, source links, method
+notes; independently auditable. Public chain data only.</li>
+</ul>
+<p>Key formulas, in native EGLD not USD:</p>
+<ul>
+<li>Net issuance = end total supply − start total supply.</li>
+<li>Gross newly minted = sum of epoch-specific totalNewlyMinted on
+(start epoch, end epoch].</li>
+<li>Reconciliation residual = gross mint − net supply change.
+<strong>Not event-verified burn.</strong> Actual Burn Ratio =
+independently enumerated native burn / gross issuance, N/A if coverage
+or denominator invalid. Mark residual-derived proxy separately.</li>
+<li>Net supply growth = net issuance / opening total; simple annualized
+(30d ×365/30).</li>
+<li>Staking rate = total native staked / total supply (dated); staking
+ownership yield = (1+nominal APR)/(1+assumed net supply-growth
+rate)−1.</li>
+<li>Exchange wallet flow = sum direct successful native-value transfers
+in − out. For exchange cluster compute internal transfers once and net
+external edges only after cluster verification.</li>
+<li>Concentration = sum current native balances / same-date native
+total; never mix beneficiary and custody counts.</li>
+<li>Distinguish asset timestamp, last balance change timestamps and
+extraction timestamp. Account API uses smallest 10^18 units. Fractions /
+high-precision figures must be Decimal (not binary float) for
+reconciliation; displayed values rounded.</li>
+</ul>
+<p>QA: 31 consecutive epoch boundaries, validated sequence and
+reconciliation within encoding precision; 44 selected historical wallet
+points, 10 count-checked address-period flow windows, 100 ranked current
+addresses. API labels are not verified beneficial ownership. Latest
+event timestamp in account response is not date of API extraction.
+Native total through latest epoch is not necessarily instant outstanding
+at every later block. No authenticated private data, corporate accounts,
+all-exchange clustering, burn events or actual realized investor returns
+obtained.</p>
+<p>Updated status: <strong>WAIT FOR EVIDENCE</strong>, not a
+recommendation. The audit now establishes accelerated actual net supply
+growth, significant specific exchange-wallet movements, and a
+high-leverage futures event. It does not establish that early VCs are
+buying, that Foundation sold, or that EGLD has a current floor based on
+corporate assets.</p>
+<h2 id="prior-18-supplemental-sources">18. Supplemental sources</h2>
+<p>[17] <a
+href="https://medium.com/elrondnetwork/elrond-secures-1-9-million-in-private-funding-round-press-release-9d0cfe87a56c">https://medium.com/elrondnetwork/elrond-secures-1-9-million-in-private-funding-round-press-release-9d0cfe87a56c</a>
+[18] <a
+href="https://www.binance.com/en/research/projects/multiversx">https://www.binance.com/en/research/projects/multiversx</a>
+[19] <a
+href="https://www.binance.com/en/blog/all/352715414882172928">https://www.binance.com/en/blog/all/352715414882172928</a>
+[20] <a
+href="https://www.binance.com/en/support/announcement/detail/24feffc4fccf446f9c97fe527cf379be">https://www.binance.com/en/support/announcement/detail/24feffc4fccf446f9c97fe527cf379be</a>
+[21] <a
+href="https://files.multiversx.com/multiversx-token-metrics.pdf">https://files.multiversx.com/multiversx-token-metrics.pdf</a>
+[22] <a
+href="https://www.xmoney.com/blog/xmoney-strategic-funding-round?dc03bac9_page=1">https://www.xmoney.com/blog/xmoney-strategic-funding-round?dc03bac9_page=1</a>
+[23] <a
+href="https://www.xmoney.com/blog/xmoney-expanding-to-sui">https://www.xmoney.com/blog/xmoney-expanding-to-sui</a>
+[24] <a
+href="https://multiversx.com/transformation">https://multiversx.com/transformation</a>
+[25] <a
+href="https://files.multiversx.com/MultiversxX-State-of-the-Foundation-Report.pdf">https://files.multiversx.com/MultiversxX-State-of-the-Foundation-Report.pdf</a>
+(Oct 2025, p.4) [26] <a
+href="https://files.multiversx.com/MultiversX-State-of-the-Foundation-Report-2025.pdf">https://files.multiversx.com/MultiversX-State-of-the-Foundation-Report-2025.pdf</a>
+(Apr 2026, pp.4–8,14) [27] <a
+href="https://api.multiversx.com/economics">https://api.multiversx.com/economics</a>
+and <a
+href="https://api.multiversx.com/accounts?size=100&amp;withAssets=true">https://api.multiversx.com/accounts?size=100&amp;withAssets=true</a>
+(direct retrieval and archived bytes) [28] <a
+href="https://gateway.multiversx.com/network/economics">https://gateway.multiversx.com/network/economics</a>
+and <a
+href="https://gateway.multiversx.com/block/4294967295/by-nonce/46061394">https://gateway.multiversx.com/block/4294967295/by-nonce/46061394</a>
+[29] <a
+href="https://raw.githubusercontent.com/multiversx/mx-chain-mainnet-config/master/economics.toml">https://raw.githubusercontent.com/multiversx/mx-chain-mainnet-config/master/economics.toml</a>
+; <a
+href="https://raw.githubusercontent.com/multiversx/mx-chain-mainnet-config/master/enableEpochs.toml">https://raw.githubusercontent.com/multiversx/mx-chain-mainnet-config/master/enableEpochs.toml</a>
+(mutable branches archived in ZIP) [30] <a
+href="https://gateway.multiversx.com/internal/json/startofepoch/metablock/by-epoch/2332">https://gateway.multiversx.com/internal/json/startofepoch/metablock/by-epoch/2332</a>
+(other epochs via path substitution; see epochs.csv) and <a
+href="https://docs.multiversx.com/sdk-and-tools/indices/es-index-blocks/">https://docs.multiversx.com/sdk-and-tools/indices/es-index-blocks/</a>
+[31] <a
+href="https://th.upbit.com/service_center/notice?id=a3c92ef1-96db-443a-ab6d-40e2ebe9125e">https://th.upbit.com/service_center/notice?id=a3c92ef1-96db-443a-ab6d-40e2ebe9125e</a>
+; <a
+href="https://coinyong.com/en/news/egld-1217-upbit-caution-lifted">https://coinyong.com/en/news/egld-1217-upbit-caution-lifted</a>
+[32] <a
+href="https://coinranking.com/coin/omwkOTglq%2Bmultiversx-egld/futures">https://coinranking.com/coin/omwkOTglq%2Bmultiversx-egld/futures</a>
+[33] <a
+href="https://www.kraken.com/pro/perps/crypto-perpetuals/multiversx/usdt">https://www.kraken.com/pro/perps/crypto-perpetuals/multiversx/usdt</a>
+[34] <a
+href="https://marketlight.ai/crypto/multiversx/funding">https://marketlight.ai/crypto/multiversx/funding</a>
+[35] <a
+href="https://perpguard.com/binance-liquidation-heatmap/EGLDUSDT">https://perpguard.com/binance-liquidation-heatmap/EGLDUSDT</a>
+[36] <a
+href="https://www.coinglass.com/currencies/EGLD">https://www.coinglass.com/currencies/EGLD</a>
+[37] <a
+href="https://defillama.com/chain/multiversx">https://defillama.com/chain/multiversx</a>
+; <a
+href="https://defillama.com/chain/solana">https://defillama.com/chain/solana</a>
+; <a
+href="https://defillama.com/chain/sui">https://defillama.com/chain/sui</a>
+; <a
+href="https://defillama.com/chain/aptos">https://defillama.com/chain/aptos</a>
+; <a
+href="https://defillama.com/chain/avalanche">https://defillama.com/chain/avalanche</a></p>
+</article></main><footer>Marina Rebeeva · Investment Research Portfolio · Point-in-time data, 23 December 2026 · Independent research; not investment advice.</footer></body></html>
