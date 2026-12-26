@@ -44,6 +44,11 @@ EXPECTED_PAGES = [
     "services.html",
     "method.html",
     "cv.html",
+    "getcourse.html",
+    "zrx.html",
+    "tenbagger.html",
+    "tenbagger-screener.html",
+    "financial-modeling.html",
 ]
 
 REQUIRED_ASSETS = [

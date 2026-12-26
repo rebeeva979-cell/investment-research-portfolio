@@ -1,0 +1,10 @@
+source_id,title,source_type,url,use_in_research,date_or_accessed,evidence_quality
+S01,0x official docs — Addresses,Primary,https://docs.0xprotocol.org/en/latest/basics/addresses.html,Contract address; token/staking contract directory,Current docs page; accessed 2026-12-25,High for published addresses
+S02,0x Support — Governance and staking status,Primary,https://help.0x.org/articles/3953981845-how-to-get-support-for-0x-protocol-0x-governance-or-zrx-staking-questions,Governance dormant after Settler deployment; staking withdrawal guidance,Last updated 2026-06-18; accessed 2026-12-25,High for stated current status
+S03,0x Staking interface,Primary,https://governance.0xprotocol.org/staking,Protocol fees paused; weekly rewards display 0.00 ETH,Accessed 2026-12-25,High for UI state; not a full on-chain audit
+S04,0x Protocol Fees documentation,Primary,https://docs.0xprotocol.org/en/latest/basics/protocol_fees.html,Legacy fees removed for Exchange V3/V4 from 2021-09-29,Accessed 2026-12-25,High for historical protocol change
+S05,0x protocol staking specification,Primary technical specification,https://github.com/0xProject/0x-protocol-specification/blob/master/staking/staking-specification.md,Historical staking and governance design,Accessed 2026-12-25,High for design; not current activation
+S06,0x DAO treasury,Primary,https://governance.0xprotocol.org/treasury,Treasury purpose and ZRX-holder governance design,Accessed 2026-12-25,High for interface/design; balances need snapshot
+S07,DefiLlama — 0x,Aggregator,https://defillama.com/protocol/0x,DEX aggregator volume snapshot,Accessed 2026-12-25,Medium; methodology/attribution caveats
+S08,Etherscan — ZRX token,Explorer,https://etherscan.io/token/0xE41d2489571d322189246DaFA5ebDe1F4699F498,Token contract and supply/holder explorer,Accessed 2026-12-25,Primary chain explorer; dynamic metrics need timestamp
+S09,Kraken UK Crypto Asset Statement (2026-09-27),Secondary disclosure,https://assets-cms.kraken.com/files/51n36hrp/facade/80cf470844ae7258fd2dcb5a86695e2a1cf65522.pdf,"Protocol scale, networks, trade count/value, token description",Dated 2026-09-27,Secondary; issuer/venue disclosure

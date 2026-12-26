@@ -1,0 +1,43 @@
+{
+  "publication_date": "2026-12-26",
+  "base_main": "1e5be2b",
+  "research_dates": {
+    "GetCourse": "2026-12-25",
+    "ZRX": "2026-12-25",
+    "Tenbagger_report": "2026-12-24",
+    "Tenbagger_market_references": "2026-12-23",
+    "Financial_AI_Audit": "fictional training assumptions"
+  },
+  "deduplicated": {
+    "SmallCap_package": "11 supplied files already present byte-identically in main",
+    "GetCourse_workbook": "separate workbook identical to archive/model workbook; published once"
+  },
+  "changes": [
+    "Excluded ZRX bytecode caches; regenerated package MANIFEST",
+    "Retained original research text and status labels",
+    "Retained all Financial AI Audit workbook cell content and formula logic; recalculated 110 formula caches",
+    "Adapted public screener sorting to group currencies; original HTML retained in source package"
+  ],
+  "checks": [
+    "make build and make check passed",
+    "public_site_check passed (10 pre-existing stale-data warnings)",
+    "ZRX supplied validator and 2 unit tests passed",
+    "Excel 110 formulas: no errors; 9 independent arithmetic comparisons passed",
+    "Desktop 1440px and mobile 390px: five new pages and homepage; one h1; no horizontal document overflow; screener interaction checks passed"
+  ],
+  "files": {
+    "docs/data/publications/Tenbagger_Research_Report.md": "45b1c03d353c338928ca55c9a4e3944c8b7c3f826b20e8a67d1136ff7a6b93ff",
+    "docs/data/publications/Business_Planning_Financial_Modeling_Study_Guide.docx": "9ca11f19b90659a58b1cf3f5c5c6cf0795dcde80fca3daca14dc6e97e1bdc66f",
+    "docs/data/publications/GetCourse_Research_2026-12-25.zip": "3b7978d2ceccfef0bce481c24f7f2dfe50bdc9597246f6c98c242d3802ca1aa8",
+    "docs/data/publications/Financial_AI_Audit_Financial_Model_Template.xlsx": "dc00032d43014d9a2a1066ea58b46ab1a7210441ca98dda7763e36078c2ce139",
+    "docs/data/publications/GetCourse_DCF_Workbook.xlsx": "bb79e30c23e8ef2b702a799661122dfda86c35562d0a26851e130cf7c26e4329",
+    "docs/data/publications/ZRX_Research_2026-12-25.zip": "d97b438eb1cf2795c6f9f6f9298f5830d5694cf8b0b1a714ba763766c23dbeb6",
+    "docs/data/publications/SmallCap_Tenbagger_Research_2026-12-26.zip": "fd02b4e2358a0c1b60f286c242c5f1ed5ceb6995533598c40d17ebb28d277684",
+    "docs/data/publications/Financial_Modeling_Study_Pack.zip": "de107daddbe8e66b5450b57e874755db76ba064d51e1b454a8225163fd297f58",
+    "docs/getcourse.html": "4d9128e44d0c237f9c917e34dad06783ef7c4cc8322e8211faff78bf762ae793",
+    "docs/zrx.html": "5c6bad92eae7d5b30d2946f79ee570ce3edff18b78d0067d1e1498320dc07190",
+    "docs/tenbagger.html": "5afc65ff371a7fbd1c4c7978eafcae24530c1dcf41d79e21777fc340c44898ea",
+    "docs/tenbagger-screener.html": "38286bdb49fc85bfcff5831b5278aca63df6a32ebcf57eeb8d9d1fc044a93aed",
+    "docs/financial-modeling.html": "d76c190138387c19c5619d3915174b397a28248cdf6263ebfd88e03be8b94e07"
+  }
+}

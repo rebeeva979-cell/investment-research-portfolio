@@ -52,6 +52,15 @@ Full numbers, sources and limitations: [`04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_202
 | [ANT](05_OTHER_ASSETS/ANTHROPIC_RESEARCH_BRIEF.md) | `2026-11-22` | IPO valuation, dilution and compute commitments | `wait` |
 | [HNT](07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md) | `2026-11-22` | Carrier usage, DC burn, BME and HIP-149 dilution | `wait` |
 
+## Research additions — published 26 December 2026
+
+- **GetCourse (research cut-off 25 Dec):** [read case](docs/getcourse.html) · [research files](21_GETCOURSE_RESEARCH_2026-12-25/README_RU.md). Earnings quality and group perimeter; consolidation and final DCF are incomplete.
+- **ZRX / 0x (25 Dec):** [read report](docs/zrx.html) · [evidence and validation code](22_ZRX_RESEARCH_2026-12-25/README.md). Preliminary WATCH, not a completed on-chain audit.
+- **Tenbagger (23–24 Dec):** [full report](docs/tenbagger.html) · [interactive screener](docs/tenbagger-screener.html). Original 23 Dec package retained; 24 Dec report and supplementary sources added separately.
+- **Financial modeling study pack:** [read guide and download DOCX/XLSX](docs/financial-modeling.html) · [source files](23_FINANCIAL_MODELING_STUDY/README.md). Fictional training business, not actual operating results.
+
+Publication dates are distinct from research/data dates. Supplied source labels are retained; publication does not assert a fresh audit of the underlying financial or on-chain data. All new pages have downloadable packages. The Financial AI Audit workbook has recalculated formula caches; GetCourse's workbook is intentionally an unfilled valuation template.
+
 ## Small-cap tenbagger screening pack (2026-12-23)
 
 Preliminary screening of six assets (COMP, VSEH, ZRX, ROSE, LRC, SBER) with evidence labels, a scorecard template and the reverse-valuation methodology: [`20_SMALLCAP_TENBAGGER_RESEARCH_2026-12-23/`](20_SMALLCAP_TENBAGGER_RESEARCH_2026-12-23/README.md).

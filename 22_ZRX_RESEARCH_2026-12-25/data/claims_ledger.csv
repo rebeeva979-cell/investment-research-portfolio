@@ -1,0 +1,9 @@
+claim_id,claim,verification_status,source_ids,evidence_note,limitation_or_next_check
+C01,ZRX Ethereum token contract is 0xe41d...9f498,Verified_primary_docs,S01,Contract address is listed in official 0x docs.,No historical state audit included.
+C02,"ZRX max supply is 1,000,000,000",Secondary_disclosure_pending_onchain_recheck,S09;S08,Kraken statement says hard cap 1bn; Etherscan token page lists max total supply.,Re-run totalSupply() at a pinned block before public finalization.
+C03,0x governance is dormant,Verified_official_statement,S02,0x support article updated 2026-06-18 explicitly describes governance as dormant.,Statement-level verification; check latest proposals and on-chain votes.
+C04,Staking UI says protocol fees are paused and weekly rewards are 0.00 ETH,Verified_official_UI_snapshot,S03,Current official staking interface displays paused fees and 0.00 ETH weekly rewards.,UI snapshot is not a complete on-chain reward-flow audit.
+C05,Legacy protocol fees were removed for Exchange V3/V4 in 2021,Verified_official_docs,S04,Official docs state fees removed from 2021-09-29.,Do not generalize to every current API/product revenue stream.
+C06,30d DEX aggregator volume was $501.69m,Aggregator_snapshot,S07,DefiLlama displayed the stated 30d metric when accessed.,Dynamic metric; preserve timestamp and methodology; not revenue.
+C07,ZRX holders receive current cash flow from protocol activity,Not_verified,S02;S03;S04,No active holder distribution established in this pass.,"Must not be assumed; verify contracts, governance and actual transfers."
+C08,ZRX circulating supply and holder concentration are fully reconciled,Not_done,S08,No wallet classification or supply reconciliation included.,Requires block-pinned RPC/explorer dataset.

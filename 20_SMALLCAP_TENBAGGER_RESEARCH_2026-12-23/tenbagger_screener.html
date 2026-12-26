@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tenbagger Research Screener</title>
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--ink:#17212b;--muted:#64748b;--line:#dbe2ea;--accent:#176b55}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:32px auto;padding:0 18px}.hero{padding:28px;border-radius:18px;background:#102a27;color:#fff}
+h1{margin:0 0 8px;font-size:30px}.sub{color:#d1e4de;max-width:850px}.controls,.grid{display:grid;gap:12px}.controls{grid-template-columns:2fr 1fr 1fr;margin:18px 0}
+input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.grid{grid-template-columns:repeat(3,1fr)}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h2{margin:0;font-size:21px}.meta{color:var(--muted);font-size:13px}.price{font-size:24px;font-weight:700;margin:10px 0}
+.pill{display:inline-block;padding:4px 9px;border-radius:20px;background:#e8f2ee;color:#176b55;font-size:12px}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:600}
+.scenarios{display:grid;gap:7px;margin-top:8px}.scenarios div{font-size:13px}.scenarios b{display:inline-block;width:48px}
+footer{color:var(--muted);font-size:12px;margin:22px 0}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.controls{grid-template-columns:1fr 1fr}.controls input{grid-column:1/-1}}
+@media(max-width:560px){.grid,.controls{grid-template-columns:1fr}}
+</style></head><body><main>
+<section class="hero"><h1>Tenbagger Research Screener</h1><div class="sub">Скрининг фундаментальных гипотез, value capture, dilution и Bear / Base / Bull. Это исследовательский инструмент, не сигнал на покупку. Непроверенные значения не маскируются под оценки.</div></section>
+<section class="controls">
+<input id="q" placeholder="Поиск по тикеру, названию или тезису…">
+<select id="type"><option value="all">Все классы активов</option><option value="equity">Акции</option><option value="token">Токены</option></select>
+<select id="sort"><option value="order">Порядок исследования</option><option value="price">Цена: по возрастанию</option><option value="cap">Капитализация: по возрастанию</option><option value="name">Название A–Я</option></select>
+</section>
+<div id="grid" class="grid"></div>
+<footer>Снимок исходных ориентиров: 23–24 декабря 2026 г. Котировки не live. Капитализация для токенов в USD млн, для акций в RUB млн. Для публикации обновите дату, котировки и shares/supply.</footer>
+</main>
+<script>
+const data = [
+{t:"COMP",n:"Compound",type:"token",p:9.70,cap:97,unit:"USD",cat:"Operating protocol / value-capture gap",th:"Протокол работает, но денежный поток держателям COMP не подтверждён.",b:"TVL падает; fee capture не появляется.",base:"Протокол сохраняет нишу; COMP остаётся governance-only.",u:"Восстановление TVL и юридически/технически действующий fee/buyback capture."},
+{t:"VSEH",n:"ВсеИнструменты.ру",type:"equity",p:75,cap:37500,unit:"RUB",cat:"Potential compounder / margin expansion",th:"10x требует многолетнего роста прибыли, а не только переоценки мультипликатора.",b:"Выручка и маржа разочаровывают; FCF ухудшается.",base:"Прибыль около гайденса, FCF остаётся положительным.",u:"Прибыль достигает ₽19–25 млрд при устойчивом P/E 15–20x."},
+{t:"ZRX",n:"0x Protocol",type:"token",p:.063,cap:53.5,unit:"USD",cat:"Product exists / token capture unproven",th:"Монетизация API не равна доходу держателя ZRX.",b:"Governance dormant; rewards остаются нулевыми.",base:"API развивается, токен слабо связан с бизнесом.",u:"Появляются проверяемые права токена и устойчивые выплаты."},
+{t:"ROSE",n:"Oasis Network",type:"token",p:.0034,cap:28.4,unit:"USD",cat:"Adoption option",th:"Нужны платящие пользователи, а не только активные приложения и узлы.",b:"Мало платящих приложений; эмиссия давит.",base:"Инфраструктура растёт медленно; комиссии ограничены.",u:"Масштабное платное использование Sapphire/ROFL."},
+{t:"LRC",n:"Loopring",type:"token",p:.0053,cap:7.3,unit:"USD",cat:"Distressed / speculative",th:"DEX и relayer остановлены; фундаментальная экономика не работает.",b:"Делистинги, неликвидность, риск почти полной потери.",base:"Вторичная спекулятивная торговля без протокольного cash flow.",u:"Подтверждённый перезапуск, права токена и повторяющийся спрос."},
+{t:"SBER",n:"Сбербанк",type:"equity",p:273.4,cap:6170000,unit:"RUB",cat:"Large-cap dividend / quality benchmark",th:"Не small-cap tenbagger; анализировать total return и дивиденды.",b:"Кредитный риск растёт; ROE и P/B снижаются.",base:"Умеренный рост прибыли и дивидендов.",u:"Устойчивый высокий ROE и снижение премии за риск."}
+];
+const fmt=(x)=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:3}).format(x);
+function render(){
+ const q=document.getElementById("q").value.toLowerCase(),type=document.getElementById("type").value,sort=document.getElementById("sort").value;
+ let rows=data.filter(x=>(type==="all"||x.type===type)&&[x.t,x.n,x.cat,x.th].join(" ").toLowerCase().includes(q));
+ if(sort==="price")rows.sort((a,b)=>a.p-b.p); if(sort==="cap")rows.sort((a,b)=>a.cap-b.cap); if(sort==="name")rows.sort((a,b)=>a.n.localeCompare(b.n,"ru"));
+ document.getElementById("grid").innerHTML=rows.map(x=>`<article class="card"><div class="meta">${x.type==="equity"?"АКЦИЯ":"ТОКЕН"} · ${x.t}</div><h2>${x.n}</h2><span class="pill">${x.cat}</span><div class="price">${fmt(x.p)} ${x.unit}</div><div class="meta">Ориентир капитализации: ${fmt(x.cap)} млн ${x.unit}</div><p>${x.th}</p><details><summary>Bear / Base / Bull</summary><div class="scenarios"><div><b>Bear</b>${x.b}</div><div><b>Base</b>${x.base}</div><div><b>Bull</b>${x.u}</div></div></details></article>`).join("")||"<p>Ничего не найдено.</p>";
+}
+["q","type","sort"].forEach(id=>document.getElementById(id).addEventListener("input",render));render();
+</script></body></html>

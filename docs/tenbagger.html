@@ -1,0 +1,486 @@
+<!doctype html><html lang="ru" data-lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Small-Cap &amp; Tenbagger — шесть исследовательских гипотез — Marina Rebeeva</title><meta name="description" content="COMP, VSEH, ZRX, ROSE, LRC и SBER: спрос, value capture, размытие и обратная оценка."><link rel="canonical" href="https://rebeeva979-cell.github.io/investment-research-portfolio/tenbagger.html"><meta name="theme-color" content="#07101c"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="Small-Cap &amp; Tenbagger — шесть исследовательских гипотез"><meta property="og:description" content="COMP, VSEH, ZRX, ROSE, LRC и SBER: спрос, value capture, размытие и обратная оценка."><meta property="og:url" content="https://rebeeva979-cell.github.io/investment-research-portfolio/tenbagger.html"><meta property="og:image" content="https://rebeeva979-cell.github.io/investment-research-portfolio/assets/og-cover.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://rebeeva979-cell.github.io/investment-research-portfolio/assets/og-cover.png"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/research-publications.css"></head><body><nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="monogram">MR</span>
+      <span>Marina Rebeeva<small class="ru">investment &amp; digital assets research</small><small class="en">investment &amp; digital assets research</small></span>
+    </a>
+    <div class="navlinks">
+      <a href="index.html#work"><span class="ru">Кейсы</span><span class="en">Work</span></a>
+      <a href="screen.html"><span class="ru">Скрининг</span><span class="en">Screen</span></a>
+      <a href="dex-landscape.html"><span class="ru">Секторы</span><span class="en">Sectors</span></a>
+      <a href="onchain-sql.html"><span class="ru">SQL / RPC</span><span class="en">SQL / RPC</span></a>
+      <a href="ai-evaluation.html"><span class="ru">AI-бенчмарк</span><span class="en">AI Eval</span></a>
+      <a href="services.html"><span class="ru">Услуги</span><span class="en">Services</span></a>
+      <a href="method.html"><span class="ru">Методика</span><span class="en">Method</span></a>
+      <a class="keep" href="cv.html">CV</a>
+      <a href="index.html#contact"><span class="ru">Контакты</span><span class="en">Contact</span></a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-setlang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-setlang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</nav><main class="wrap publication"><header class="publication-head"><p class="eyebrow">RESEARCH LIBRARY · опубликовано 26.12.2026</p><h1>Small-Cap &amp; Tenbagger — шесть исследовательских гипотез</h1><p class="lede">COMP, VSEH, ZRX, ROSE, LRC и SBER: спрос, value capture, размытие и обратная оценка.</p><p class="publication-note">Полный отчёт: срез 24.12.2026; исходные рыночные ориентиры — 23.12.2026, несинхронные и не текущие котировки. Базовый пакет от 23 декабря сохранён; полный отчёт и дополнения опубликованы отдельными файлами. Балл не является вероятностью 10x.</p><div class="publication-actions"><a class="btn" href="tenbagger-screener.html">Открыть интерактивный скринер</a><a class="btn" href="data/publications/SmallCap_Tenbagger_Research_2026-12-26.zip">Скачать полный пакет ZIP</a><a class="btn" href="data/publications/Tenbagger_Research_Report.md">Отчёт Markdown</a><a class="btn" href="https://github.com/rebeeva979-cell/investment-research-portfolio/tree/main/20_SMALLCAP_TENBAGGER_RESEARCH_2026-12-23">Исследования на GitHub</a></div></header><div class="publication-body"><h2>Tenbagger Research Portfolio — Research Pack</h2>
+<p><strong>Дата среза:</strong> 24 декабря 2026 г.<br />
+<strong>Статус:</strong> аналитическая версия 1.0; не является списком покупок или инвестиционной рекомендацией.</p>
+<h3>Executive summary</h3>
+<p>Исследуем шесть активов в установленном порядке: COMP → VSEH → ZRX → ROSE → LRC → SBER. Сначала определяем, существует ли жизнеспособный бизнес/протокол и механизм создания стоимости; только затем оцениваем вероятность многократного роста цены.</p>
+<p><strong>Главный вывод скрининга:</strong> наличие растущего продукта не означает, что токен получает денежный поток. Это особенно важно для COMP и ZRX. VSEH демонстрирует улучшение маржи, чистую денежную позицию и сильный ROCE по данным эмитента, но 10x требует радикального роста прибыли. ROSE имеет работающую инфраструктуру, но публичные метрики активных приложений ещё не доказывают значимый платёжный спрос. LRC после закрытия DEX/relayer не проходит фундаментальный фильтр. Сбер — крупный прибыльный банк и дивидендный актив, но не типичный small-cap tenbagger.</p>
+<h3>1. Первичный скрининг</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Актив</th>
+<th style="text-align: right;">Цена / капитализация из рабочего снимка 23.12.26</th>
+<th style="text-align: right;">Условие цены 10x без изменения предложения</th>
+<th>Тип кейса</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COMP</td>
+<td style="text-align: right;">$9.70 / ~$97 млн</td>
+<td style="text-align: right;">~$97</td>
+<td>Работающий lending-протокол; token value capture</td>
+</tr>
+<tr>
+<td>VSEH</td>
+<td style="text-align: right;">~75 ₽ / ~37.5 млрд ₽</td>
+<td style="text-align: right;">~750 ₽</td>
+<td>Рост прибыли и нормализация маржи</td>
+</tr>
+<tr>
+<td>ZRX</td>
+<td style="text-align: right;">$0.063 / ~$53.5 млн</td>
+<td style="text-align: right;">~$0.63</td>
+<td>API-бизнес против прав держателя токена</td>
+</tr>
+<tr>
+<td>ROSE</td>
+<td style="text-align: right;">$0.0034 / ~$28.4 млн</td>
+<td style="text-align: right;">~$0.034</td>
+<td>Confidential computing / Sapphire / ROFL</td>
+</tr>
+<tr>
+<td>LRC</td>
+<td style="text-align: right;">~$0.0053 / ~$7.3 млн</td>
+<td style="text-align: right;">~$0.053</td>
+<td>Distressed / post-shutdown special situation</td>
+</tr>
+<tr>
+<td>SBER</td>
+<td style="text-align: right;">~273.4 ₽ / ~6.17 трлн ₽ с учётом SBERP</td>
+<td style="text-align: right;">~2,734 ₽</td>
+<td>Крупный банк; benchmark качества и дивидендов</td>
+</tr>
+</tbody>
+</table></div>
+<p>Цены и капитализации — несинхронные ориентиры из исходного скрининга, не текущая котировка для сделки. Для VSEH в расчётах использовано 500 млн акций. Для SBER исходный расчёт капитализации включает оба класса акций. Крипто-цены и market caps округлены.</p>
+<h3>2. Методология Tenbagger Research</h3>
+<h4>2.1 Жёсткие фильтры до скоринга</h4>
+<ol>
+<li>Продукт/протокол реально работает и его статус подтверждается независимыми данными.</li>
+<li>Есть доказуемый спрос: клиенты, заёмщики, транзакции, платные приложения или повторяемая выручка.</li>
+<li>Понятно, кто получает экономическую выгоду: акционер, токен, валидатор, маркет-мейкер, DAO, команда или интегратор.</li>
+<li>Учитываются долг, аренда, обязательства, ликвидность, unlocks, инфляция, концентрация владения.</li>
+<li>Есть практическая возможность выхода: листинги, глубина рынка, контрагентский и кастодиальный риск.</li>
+<li>Есть проверяемый сценарий роста капитализации, а не ссылка на прошлый ATH.</li>
+</ol>
+<p>Если продукт закрыт, токен не имеет работающей полезности или ликвидность/платёжеспособность под угрозой — актив идёт в Distressed/Speculative и не смешивается с фундаментальными кандидатами.</p>
+<h4>2.2 Скоринг 0–100</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Блок</th>
+<th style="text-align: right;">Вес</th>
+<th>Что проверяем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Жизнеспособность и финансовая устойчивость</td>
+<td style="text-align: right;">20</td>
+<td>продукт, runway, долговая нагрузка, отчётность, безопасность</td>
+</tr>
+<tr>
+<td>Доказанный спрос и масштабируемость</td>
+<td style="text-align: right;">20</td>
+<td>клиенты, активность, удержание, TAM, рост</td>
+</tr>
+<tr>
+<td>Юнит-экономика и захват стоимости</td>
+<td style="text-align: right;">20</td>
+<td>маржа, FCF, доход держателя токена, buyback/fee switch</td>
+</tr>
+<tr>
+<td>Размытие и концентрация</td>
+<td style="text-align: right;">15</td>
+<td>новые акции/токены, unlocks, инсайдеры, казна</td>
+</tr>
+<tr>
+<td>Реалистичность reverse valuation</td>
+<td style="text-align: right;">15</td>
+<td>требуемая прибыль/выручка/капитализация против рынка</td>
+</tr>
+<tr>
+<td>Катализаторы и ликвидность</td>
+<td style="text-align: right;">10</td>
+<td>события, сроки, глубина торгов, возможность выхода</td>
+</tr>
+</tbody>
+</table></div>
+<p>Неизвестные значения маркируются N/A и не превращаются в ноль. Балл — оценка качества доказательств и фундаментальных характеристик, не вероятность 10x.</p>
+<h4>2.3 Тест 10x</h4>
+<p>Для акции:
+<code>P(T)/P(0) = [NI(T)/NI(0)] × [PE(T)/PE(0)] × [Shares(0)/Shares(T)]</code></p>
+<p>Для токена:
+<code>P(T)/P(0) = [MC(T)/MC(0)] × [CirculatingSupply(0)/CirculatingSupply(T)]</code></p>
+<p>Если предложение токена вырастет на 50%, для 10x цены капитализация должна вырасти в 15x. 10x за 5 лет требует CAGR цены около 58.5%; за 10 лет — 25.9%.</p>
+<h4>2.4 Категории</h4>
+<ul>
+<li><strong>Hidden Compounder:</strong> длительное наращивание прибыли/FCF и реинвестирование.</li>
+<li><strong>Turnaround:</strong> восстановление маржи, баланса и спроса.</li>
+<li><strong>Special Situation:</strong> корпоративное событие, реструктуризация или изменение прав.</li>
+<li><strong>Value Trap:</strong> низкий мультипликатор без реалистичного механизма улучшения.</li>
+<li><strong>Distressed / Speculative:</strong> продукт/права/ликвидность нарушены; возможен полный убыток.</li>
+</ul>
+<hr />
+<h3>3. COMP — Compound</h3>
+<h4>Что подтверждено</h4>
+<p>На срезе DefiLlama 24 декабря 2026 Compound V3 показывал около <strong>$985 млн TVL</strong>, <strong>$1.26 млн Fees за 30 дней</strong> и <strong>$35.7 тыс. Revenue за 30 дней</strong>. Это разные показатели: fees не равны выручке протокола, а revenue не равна распределению денег держателям COMP. Динамика TVL показывает снижение с ~$2.3 млрд в сентябре 2025 до ~$0.97–0.99 млрд в декабре 2026.</p>
+<p>На token-value-capture странице DefiLlama у COMP указаны governance utility, fee switch off, отсутствие buybacks/dividends/burns и неизвестный equity revenue capture. Это ключевой разрыв между бизнесом и токеном.</p>
+<h4>Экономика и конкуренция</h4>
+<ul>
+<li><strong>Compound:</strong> зрелый lending protocol с широкой интеграцией, но текущий TVL заметно ниже пиков 2025 года.</li>
+<li><strong>Aave:</strong> более крупный конкурент с широкой мультичейн-экосистемой и сильным брендом в lending.</li>
+<li><strong>Morpho:</strong> конкурентная модель рынков/изолированных vaults; может отбирать капитал и пользователей за счёт гибкости и эффективности.</li>
+<li>Для корректного сравнения нужно унифицировать TVL, active loans, fees, protocol revenue, bad debt, net interest margin и цепочки. Нельзя сравнивать TVL одного проекта с revenue другого.</li>
+</ul>
+<h4>Казна, эмиссия, держатель токена</h4>
+<p>Максимальное предложение COMP — 10 млн; исходный рабочий снимок предполагал около 10 млн в обращении. Governance может влиять на параметры протокола, но сам факт права голоса не создаёт обязательного права на денежный поток. До появления действующего механизма распределения/выкупа токен оценивается скорее как governance option, а не акция с FCF.</p>
+<h4>Reverse valuation</h4>
+<p>При капитализации около $97 млн цена 10x означает около $970 млн при неизменном предложении. При условном терминальном мультипликаторе 20x потребовалось бы около <strong>$48.5 млн годового денежного потока держателям токена</strong>. Сейчас подтверждённый holders revenue — $0 по DefiLlama token page. Это не означает, что Compound не зарабатывает; это означает, что денежный поток не показан как доход владельцев COMP.</p>
+<h4>Bear / Base / Bull</h4>
+<ul>
+<li><strong>Bear:</strong> TVL продолжает сокращаться, конкуренты отбирают долю, fee switch остаётся выключенным; протокол жив, токен теряет стоимость.</li>
+<li><strong>Base:</strong> Compound сохраняет существенную нишу, TVL стабилизируется, но COMP остаётся governance-токеном без значимого cash-flow capture.</li>
+<li><strong>Bull:</strong> Compound возвращает рост TVL и доли рынка, governance вводит устойчивый механизм value capture, который юридически и технически доходит до токена; капитализация получает фундаментальное обоснование.</li>
+</ul>
+<p><strong>Что опровергнет bull:</strong> 4–6 кварталов роста TVL без роста protocol revenue и без улучшения прав COMP; ухудшение bad debt/резервов; отсутствие исполнения governance-решений.</p>
+<p><strong>Статус:</strong> работающий протокол, но tenbagger-тезис по COMP не подтверждён без изменения механизма захвата стоимости.</p>
+<hr />
+<h3>4. VSEH — ВсеИнструменты.ру</h3>
+<h4>Бизнес и IPO</h4>
+<p>VSEH — российская публичная DIY/e-commerce платформа. Торги на MOEX начались 5 июля 2024 года; IPO привлекло около ₽14.5 млрд, стартовый free float был около 12%, крупнейший акционер сохранил контроль.</p>
+<h4>9M 2026 — подтверждённые показатели эмитента</h4>
+<p>По презентации эмитента:
+- Выручка 9M 2026 — <strong>₽142.1 млрд</strong>, +5.8% г/г.
+- Валовая прибыль — <strong>₽47.6 млрд</strong>, валовая маржа 33.5%.
+- Чистая прибыль — <strong>₽4.7 млрд</strong> против ₽1.4 млрд за 9M 2025.
+- FCF — <strong>₽10.6 млрд</strong> против ₽8.6 млрд.
+- EBITDA 3Q 2026 — ₽5.6 млрд, +17% г/г; маржа 10.6%.
+- Чистый финансовый долг (без аренды, по определению эмитента) — <strong>минус ₽9.8 млрд</strong>, то есть чистая денежная позиция; ЧФД/EBITDA IAS 17 = -0.8x.
+- Гайдэнс 2026: чистая прибыль <strong>₽5.5–6.5 млрд</strong>, рост выручки не менее 6.5%.
+- Эмитент сообщает ROCE 60% и ROE 128% на 30.09.2026. Эти высокие коэффициенты требуют проверки методики, средней базы капитала и влияния небольшой балансовой базы собственного капитала.</p>
+<p>Важно: ранее в черновом скрининге фигурировал FCF ₽10.6 млрд, что подтверждается презентацией; операционный денежный поток и capex — отдельные строки, не следует их путать с FCF. Чистый долг необходимо считать и с арендными обязательствами, и без них.</p>
+<h4>Владение и капитал</h4>
+<p>Исходный рабочий cap table использует 500 млн акций. Контроль основателя после IPO подтверждён материалами IPO; точную актуальную долю каждого акционера на декабрь 2026 нужно сверить по последнему раскрытию/списку аффилированных лиц. Free float на старте около 12% — не текущая доля free float.</p>
+<h4>Reverse valuation</h4>
+<p>Исходная капитализация при цене ₽75 — около ₽37.5 млрд. При цене ₽750 капитализация будет около ₽375 млрд.</p>
+<p>При условной нормализованной прибыли ₽6 млрд:
+- текущий P/E ≈ 6.25x;
+- чтобы оправдать ₽375 млрд при P/E 10x, нужна прибыль ₽37.5 млрд;
+- при P/E 15x — ₽25 млрд;
+- при P/E 20x — ₽18.75 млрд.</p>
+<p>При P/E 15x прибыль ₽25 млрд — это рост в 4.17 раза от ₽6 млрд, CAGR около 33% в течение пяти лет. Если выручка достигнет ₽400 млрд, чистая маржа должна составить 6.25%. Это требование сценария, не прогноз.</p>
+<h4>Bear / Base / Bull</h4>
+<ul>
+<li><strong>Bear:</strong> рост выручки слабый, маржа не удерживается, оборотный капитал и аренда съедают FCF; мультипликатор сжимается.</li>
+<li><strong>Base:</strong> выручка растёт умеренно, чистая прибыль выходит в район гайдэнса, FCF остаётся положительным; бизнес качественный, но 10x не достигается.</li>
+<li><strong>Bull:</strong> устойчивый рост B2B/B2C, повышение доли повторных заказов и private label/сервиса, рост валовой и чистой маржи, прибыль движется к ₽19–25 млрд; для ₽750 нужна комбинация роста прибыли и терминального P/E 15–20x.</li>
+</ul>
+<p><strong>Что проверить дальше:</strong> 2022–2025 полные финансовые ряды; динамику среднего чека, заказов, активных B2B-клиентов; долю повторных заказов; оборотный капитал; аренду IFRS 16; структуру долга и cash; актуальный free float; сделки инсайдеров; дивидендную политику.</p>
+<p><strong>Статус:</strong> наиболее понятная из малых компаний в этом наборе по раскрытию финансовых показателей; tenbagger требует длительного роста прибыли, а не только восстановления мультипликатора.</p>
+<hr />
+<h3>5. ZRX — 0x Protocol</h3>
+<h4>Бизнес не равен токену</h4>
+<p>0x предоставляет API для агрегации ликвидности и маршрутизации swap. Текущая публичная pricing-страница указывает 0.15% fee на определённые операции EVM, cross-chain и gasless; также предусмотрена монетизация приложения интегратора. Это подтверждает коммерческую модель API, но не доказывает, что соответствующая выручка поступает в ZRX.</p>
+<h4>Токен и governance</h4>
+<ul>
+<li>Историческая staking-модель связывала ZRX с liquidity rewards и голосованием.</li>
+<li>Документация 0x указывает, что protocol fees были удалены из Exchange V3/V4 в 2021 году.</li>
+<li>Страница staking показывает, что protocol fees paused вследствие голосования ZRX; weekly rewards — 0 ETH.</li>
+<li>Справка 0x от 18 июня 2026 говорит, что governance dormant после развёртывания Settler в 2024 году, а Exchange Proxy был фактически deprecated.</li>
+</ul>
+<h4>Reverse valuation</h4>
+<p>При исходной капитализации ~$53.5 млн 10x означает ~$535 млн; при максимальном предложении 1 млрд токенов цена $0.63 соответствовала бы FDV ~$630 млн. Это всё ещё не отвечает на вопрос, почему владелец токена должен получать экономическую выгоду от роста API.</p>
+<h4>Bear / Base / Bull</h4>
+<ul>
+<li><strong>Bear:</strong> API-конкуренция усиливается, доход интеграторов/компании не отражается в ZRX, staking/governance остаются неактивными.</li>
+<li><strong>Base:</strong> 0x продолжает обслуживать интеграторов и генерировать коммерческую активность, но токен остаётся слабо связанным с бизнесом.</li>
+<li><strong>Bull:</strong> появляются подтверждённые новые права/механизм fee capture для ZRX, governance снова действует, staking rewards финансируются устойчивыми протокольными потоками.</li>
+</ul>
+<p><strong>Статус:</strong> коммерческий продукт есть; инвестиционная гипотеза на ZRX как токен пока не доказана. Критический риск — отсутствие value capture.</p>
+<hr />
+<h3>6. ROSE — Oasis Network, Sapphire и ROFL</h3>
+<h4>Продукт и adoption</h4>
+<p>Sapphire — EVM-совместимая сеть с конфиденциальным состоянием и зашифрованными транзакциями. ROFL позволяет запускать приложения на Oasis nodes внутри Trusted Execution Environment (TEE), управлять приложениями и биллингом; это инфраструктурный use case для приватных ботов, AI, оракулов и других приложений.</p>
+<p>На момент просмотра Oasis Explorer показывал 37 активных узлов Sapphire и пять ROFL-приложений со статусом Active. Это сигнал работающей инфраструктуры, но не доказательство масштаба платящих пользователей: количество приложений, реплик, транзакций и доходов нужно учитывать отдельно. В снимке последних блоков Sapphire были блоки без транзакций — нельзя делать вывод о нулевой активности сети по одному блоку.</p>
+<h4>Tokenomics</h4>
+<p>Официальная документация Oasis указывает:
+- максимум предложения — <strong>10 млрд ROSE</strong>;
+- около <strong>2.3 млрд ROSE</strong> зарезервировано для staking rewards;
+- utility: network fees, staking и delegation;
+- в 2018–2020 Oasis привлёк более <strong>$45 млн</strong> от backers.</p>
+<p>Старые allocation/release schedules следует перепроверять по актуальному circulating supply и фактическим on-chain transfers. Максимальный supply не равен текущему обращению.</p>
+<h4>Bear / Base / Bull</h4>
+<ul>
+<li><strong>Bear:</strong> ROFL/Sapphire остаются нишевой инфраструктурой, платящих приложений мало, эмиссия и staking rewards давят на цену.</li>
+<li><strong>Base:</strong> растёт число разработчиков и работающих приложений, но платёжный спрос и доход сети пока ограничены; цена в основном зависит от общего рынка.</li>
+<li><strong>Bull:</strong> появляются устойчивые приложения с внешними пользователями, регулярными платежами за конфиденциальные вычисления, ростом комиссий и использованием ROSE; спрос поглощает эмиссию.</li>
+</ul>
+<p><strong>Что измерять ежемесячно:</strong> активные ROFL apps, активные реплики, уникальные плательщики, фактические комиссии Sapphire, транзакции на приложение, удержание приложений 90/180 дней, circulating supply, staking rewards, unlocks, долю Foundation/backers.</p>
+<p><strong>Статус:</strong> реальная техническая инфраструктура есть; доказательства коммерческого adoption пока недостаточны для фундаментального tenbagger-тезиса.</p>
+<hr />
+<h3>7. LRC — Loopring post-mortem</h3>
+<p>Kraken Crypto Asset Statement от 4 октября 2026 сообщает, что Loopring прекратил работу: smart wallet был discontinued в 2025 году, DEX и relayer остановлены 28 июня 2026 года; прежние функции LRC больше не активны, токен торгуется на вторичном рынке без работающего underlying protocol. The Block сообщает, что команда объясняла закрытие отсутствием meaningful adoption, ограничениями прежней архитектуры и давлением внешней среды.</p>
+<h4>Что осталось</h4>
+<p>Не следует считать остаточную рыночную капитализацию стоимостью работающего бизнеса. Нужно отдельно проверить:
+- завершены ли возвраты активов пользователей и нет ли неразрешённых обязательств;
+- какие контракты/бриджи/адреса остаются активными и кто ими управляет;
+- есть ли юридически и технически действующие права LRC;
+- есть ли остаточная казна, кому она принадлежит и какие обязательства имеет;
+- сохраняется ли ликвидность и возможность вывода на конкретных биржах.</p>
+<h4>Bear / Base / Bull</h4>
+<ul>
+<li><strong>Bear:</strong> делистинги, падение ликвидности, отсутствие команды/продукта и экономических прав; возможна потеря почти всей стоимости.</li>
+<li><strong>Base:</strong> токен остаётся торгуемым спекулятивным активом, но фундаментального денежного потока нет.</li>
+<li><strong>Bull:</strong> только при подтверждённом перезапуске/новом продукте, работающих контрактах, юридически ясных правах и устойчивом спросе. Одного объявления о планах недостаточно.</li>
+</ul>
+<p><strong>Статус:</strong> Distressed / Speculative; исключить из фундаментальной корзины tenbagger до появления проверяемого нового бизнеса и прав токена.</p>
+<hr />
+<h3>8. SBER — Сбербанк</h3>
+<h4>Десятилетняя финансовая история: доступные опорные точки</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Период</th>
+<th style="text-align: right;">Чистая прибыль</th>
+<th style="text-align: right;">ROE</th>
+<th>Источник/оговорка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2016</td>
+<td style="text-align: right;">₽542 млрд</td>
+<td style="text-align: right;">20.8%</td>
+<td>опубликованный исторический ряд</td>
+</tr>
+<tr>
+<td>2017</td>
+<td style="text-align: right;">₽749 млрд</td>
+<td style="text-align: right;">24.2%</td>
+<td>опубликованный исторический ряд</td>
+</tr>
+<tr>
+<td>2018</td>
+<td style="text-align: right;">₽832 млрд</td>
+<td style="text-align: right;">23.1%</td>
+<td>опубликованный исторический ряд</td>
+</tr>
+<tr>
+<td>2019</td>
+<td style="text-align: right;">₽845 млрд</td>
+<td style="text-align: right;">20.5%</td>
+<td>опубликованный исторический ряд</td>
+</tr>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">₽760 млрд</td>
+<td style="text-align: right;">16.1%</td>
+<td>опубликованный исторический ряд</td>
+</tr>
+<tr>
+<td>2021–2023</td>
+<td style="text-align: right;">N/A</td>
+<td style="text-align: right;">N/A</td>
+<td>требуется единая сверка годовых IFRS-отчётов</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">₽1,580.3 млрд</td>
+<td style="text-align: right;">24.0%</td>
+<td>официальный IFRS</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">₽1,705.9 млрд</td>
+<td style="text-align: right;">22.7%</td>
+<td>официальный IFRS</td>
+</tr>
+<tr>
+<td>9M 2026</td>
+<td style="text-align: right;">₽1,529.9 млрд</td>
+<td style="text-align: right;">24.0%</td>
+<td>промежуточный период, не полный год</td>
+</tr>
+</tbody>
+</table></div>
+<p>Это намеренно неполный десятилетний ряд: годы 2021–2023 не заполняются догадками. Для финальной публикации их нужно восстановить из годовых отчётов IFRS в одинаковом периметре группы.</p>
+<h4>Текущая экономика</h4>
+<p>За 9M 2026:
+- чистая прибыль — ₽1,529.9 млрд, +17% г/г;
+- ROE — 24.0%;
+- EPS — ₽70 за 9 месяцев;
+- кредитный портфель — ₽55.0 трлн;
+- средства клиентов — ₽51.7 трлн;
+- достаточность капитала банковской группы Н20.0 — 13.7% после снижения на 1.4 п.п. за квартал на фоне дивидендной выплаты.</p>
+<p>Дивиденды за 2025 год утверждены в размере ₽37.64 на акцию; для сравнения: ₽34.84 за 2024 и ₽33.30 за 2023. При цене ₽273.4 исторически объявленный дивиденд ₽37.64 соответствует примерно 13.8% к цене, но выплата за 2025 уже прошла; это не текущая форвардная доходность.</p>
+<h4>Оценка P/B через ROE</h4>
+<p>Упрощённая формула устойчивого P/B:
+<code>P/B ≈ (ROE − g) / (CoE − g)</code></p>
+<p>где ROE — устойчивый ROE, g — долгосрочный рост, CoE — требуемая доходность капитала. При ROE 24%, g 5%, CoE 18% теоретический P/B ≈ 1.46x. При CoE 22% — около 1.12x. При CoE 26% — около 0.90x. Это чувствительная модель, а не целевая цена: CoE должен включать страновой, валютный, санкционный, регуляторный и корпоративный риск.</p>
+<p>На грубом рабочем снимке капитализация около ₽6.17 трлн и собственный капитал группы около ₽9.0 трлн дают P/B порядка 0.69x. Перед публикацией нужно синхронизировать капитализацию, периметр капитала (собственный капитал акционеров группы, а не все обязательства) и дату цены.</p>
+<h4>Почему не tenbagger</h4>
+<p>Десятикратный рост от капитализации около ₽6.17 трлн означал бы капитализацию порядка ₽61.7 трлн. Это уже не гипотеза малой капитализации. Для SBER полезнее оценивать совокупную доходность через прибыль, дивиденды, устойчивость капитала, мультипликатор и валюту инвестора, а не присваивать ему ярлык small-cap tenbagger.</p>
+<h4>Bear / Base / Bull</h4>
+<ul>
+<li><strong>Bear:</strong> рост стоимости риска, ухудшение качества кредитов, падение ROE, рост CoE и сжатие P/B.</li>
+<li><strong>Base:</strong> ROE нормализуется ниже пиковых значений, прибыль растёт умеренно, дивиденды остаются существенной частью total return.</li>
+<li><strong>Bull:</strong> высокая операционная эффективность, контроль риска, устойчивый ROE и дивидендные выплаты; рынок снижает премию за риск и переоценивает P/B.</li>
+</ul>
+<p><strong>Статус:</strong> контрольный крупный бизнес и дивидендный benchmark, а не кандидат из малой капитализации.</p>
+<hr />
+<h3>9. Сценарная матрица — качественные условия, не прогноз цен</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Актив</th>
+<th>Bear</th>
+<th>Base</th>
+<th>Bull: что должно произойти</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COMP</td>
+<td>потеря доли, fee capture не появляется</td>
+<td>протокол жив, токен governance-only</td>
+<td>сильный рост рынка + подтверждённое распределение стоимости COMP</td>
+</tr>
+<tr>
+<td>VSEH</td>
+<td>слабый рост, сжатие маржи, падение FCF</td>
+<td>прибыль около гайденса и положительный FCF</td>
+<td>прибыль ₽19–25 млрд и P/E 15–20x на горизонте нескольких лет</td>
+</tr>
+<tr>
+<td>ZRX</td>
+<td>dormant governance, rewards=0</td>
+<td>API развивается, токен без cash flow</td>
+<td>новые юридически/технически действующие права ZRX на доход</td>
+</tr>
+<tr>
+<td>ROSE</td>
+<td>низкий paid adoption, dilution</td>
+<td>экосистема развивается медленно</td>
+<td>масштабные платящие ROFL/Sapphire apps и рост использования ROSE</td>
+</tr>
+<tr>
+<td>LRC</td>
+<td>делистинг/неликвидность/потеря стоимости</td>
+<td>вторичный спекулятивный рынок</td>
+<td>подтверждённый новый продукт, права токена и ликвидный спрос</td>
+</tr>
+<tr>
+<td>SBER</td>
+<td>рост CoR и сжатие P/B</td>
+<td>прибыль/дивиденды растут умеренно</td>
+<td>высокий устойчивый ROE и снижение премии за риск</td>
+</tr>
+</tbody>
+</table></div>
+<p>Для численной модели Bear/Base/Bull нужны единые входы: дата котировки, shares/supply на конец каждого года, финансовая база, горизонт (3/5/7 лет), терминальные мультипликаторы и вероятности. Вероятности не выставляются без статистической базы. В Screener эти значения оставлены редактируемыми.</p>
+<h3>10. Инвестиционные триггеры и опровержение тезиса</h3>
+<ul>
+<li><strong>COMP:</strong> ежемесячно TVL, active loans, protocol revenue, reserves, bad debt, COMP holders revenue, governance proposals, treasury.</li>
+<li><strong>VSEH:</strong> квартально выручка, gross margin, EBITDA margin, net income, FCF, lease-adjusted debt, working capital, active B2B clients, order frequency.</li>
+<li><strong>ZRX:</strong> 0x API volumes, monetized volume, revenue recipient wallets, staking rewards, governance status, token supply.</li>
+<li><strong>ROSE:</strong> Sapphire fees, ROFL active apps and paying users, active replicas, ROSE supply/unlocks, staking share.</li>
+<li><strong>LRC:</strong> status of contracts, official refund completion, treasury/legal claims, listings and order-book depth, verified restart.</li>
+<li><strong>SBER:</strong> IFRS net income, ROE, NIM, cost of risk, NPL, capital adequacy, dividend payout, CoE and P/B.</li>
+</ul>
+<h3>11. Источники</h3>
+<h4>Первичные и инфраструктурные</h4>
+<ul>
+<li><a href="https://ir.vseinstrumenti.ru/otchetnost-i-rezultaty">VSEH — отчётность и результаты</a></li>
+<li><a href="https://cdn.vseinstrumenti.ru/res/content/documents/IFRS_2026_9m_Results_v12.pdf">VSEH — презентация 9M 2026</a></li>
+<li><a href="https://www.moex.com/n70985?nt=106">MOEX — старт торгов VSEH и IPO, 05.07.2024</a></li>
+<li><a href="https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&amp;lang=ru&amp;newsID=82812c67-6834-41db-a137-a71b465535ef&amp;regionID=77&amp;type=NEWS">Сбер — IFRS 9M 2026</a></li>
+<li><a href="https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&amp;lang=ru&amp;newsID=106c6b8d-0a92-4233-8864-1b4606aa8f90&amp;regionID=23&amp;type=NEWS">Сбер — IFRS 2025</a></li>
+<li><a href="https://www.sberbank.com/ru/investor-relations/retail-shareholder-information/faq/6642">Сбер — дивиденды за 2025/2024/2023</a></li>
+<li><a href="https://defillama.com/protocol/compound-v3">Compound V3 — DefiLlama</a></li>
+<li><a href="https://defillama.com/token/COMP">COMP — DefiLlama token value capture</a></li>
+<li><a href="https://docs.compound.finance/">Compound governance docs</a></li>
+<li><a href="https://0x.org/pricing">0x API pricing</a></li>
+<li><a href="https://docs.0xprotocol.org/en/development/basics/protocol_fees.html">0x protocol fee documentation</a></li>
+<li><a href="https://governance.0xprotocol.org/staking">0x staking dashboard</a></li>
+<li><a href="https://help.0x.org/articles/3953981845-how-to-get-support-for-0x-protocol-0x-governance-or-zrx-staking-questions">0x support: governance status, 18.06.2026</a></li>
+<li><a href="https://docs.oasis.io/build/rofl/">Oasis ROFL docs</a></li>
+<li><a href="https://docs.oasis.io/general/oasis-network/token-metrics-and-distribution/">Oasis token metrics and distribution</a></li>
+<li><a href="https://explorer.oasis.io/">Oasis Explorer</a></li>
+<li><a href="https://assets-cms.kraken.com/files/51n36hrp/facade/9bba763b7717e758aa564b10fb0733fb3f18134d.pdf">Kraken — LRC Crypto Asset Statement, 04.10.2026</a></li>
+<li><a href="https://www.theblock.co/news/defi/2026-06-29-loopring-sunsets-dex-406492">The Block — Loopring DEX shutdown, 29.06.2026</a></li>
+</ul>
+<h4>Ограничения качества данных</h4>
+<ul>
+<li>Текущие цены в первичном скрининге — исторические ориентиры, не live quotes.</li>
+<li>COMP fees, revenue и holders revenue — разные метрики. DefiLlama не является аудированной финансовой отчётностью.</li>
+<li>У ZRX выручка 0x API не должна приписываться токену без доказанного механизма.</li>
+<li>ROSE explorer snapshot не заменяет полноценную метрику платящих пользователей и комиссий.</li>
+<li>По LRC нельзя оценивать токен как долю в работающем протоколе после остановки.</li>
+<li>VSEH ROE/ROCE взяты из методологии эмитента; нужно пересчитать независимо и сопоставить IFRS 16/IAS 17.</li>
+<li>По SBER ряд 2021–2023 пока не заполнен: это осознанный N/A, а не пропуск, который можно закрыть оценкой.</li>
+<li>Сценарии — условные причинно-следственные модели, не прогнозы и не индивидуальная инвестиционная рекомендация.</li>
+</ul>
+<h3>12. Что считать завершением аудита</h3>
+<ol>
+<li>Восстановить полные годовые ряды VSEH и SBER из официальных IFRS statements.</li>
+<li>Проверить cap table VSEH и актуальные free float/insider holdings.</li>
+<li>Снять на одну дату COMP/Aave/Morpho: TVL, loans, fees, revenue, bad debt, treasury.</li>
+<li>Верифицировать ZRX fee/staking contracts и адреса получателей.</li>
+<li>Построить ROSE monthly on-chain dashboard: fees, paying users, app retention, supply.</li>
+<li>Проверить LRC refund completion, treasury and legal claims.</li>
+<li>Заполнить численные сценарии на 3/5/7 лет и независимый sensitivity analysis.</li>
+<li>После проверки загрузить файлы в GitHub Pages/репозиторий. Этот Research Pack создан локально и не был опубликован в GitHub.</li>
+</ol><section><h2>Дополнительная методика</h2><h2>Tenbagger Research — methodology</h2>
+<ol>
+<li>Hard filters: operating product, evidence of demand, legal/economic rights, solvency, supply/dilution, liquidity.</li>
+<li>Score 0–100: resilience 20; demand/scalability 20; unit economics/value capture 20; dilution/concentration 15; reverse valuation 15; catalysts/liquidity 10.</li>
+<li>Unknown = N/A, never zero by default. Score is not a probability of 10x.</li>
+<li>Equity reverse valuation: price multiple = earnings growth × terminal/current P/E × share-count adjustment.</li>
+<li>Token reverse valuation: price multiple = market-cap growth × current/future circulating supply.</li>
+<li>Bear/Base/Bull must specify operating drivers, financial outcomes, supply, terminal multiple, horizon and falsification triggers.</li>
+<li>Separate Hidden Compounder, Turnaround, Special Situation, Value Trap, Distressed/Speculative.</li>
+<li>Compare failed/delisted assets to reduce survivorship bias.</li>
+</ol><h2>Sources</h2>
+<ul>
+<li>VSEH IR reporting hub: https://ir.vseinstrumenti.ru/otchetnost-i-rezultaty</li>
+<li>VSEH 9M 2026 presentation: https://cdn.vseinstrumenti.ru/res/content/documents/IFRS_2026_9m_Results_v12.pdf</li>
+<li>MOEX VSEH IPO: https://www.moex.com/n70985?nt=106</li>
+<li>Sber IFRS 9M 2026: https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&amp;lang=ru&amp;newsID=82812c67-6834-41db-a137-a71b465535ef&amp;regionID=77&amp;type=NEWS</li>
+<li>Sber IFRS 2025: https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&amp;lang=ru&amp;newsID=106c6b8d-0a92-4233-8864-1b4606aa8f90&amp;regionID=23&amp;type=NEWS</li>
+<li>Sber dividend history: https://www.sberbank.com/ru/investor-relations/retail-shareholder-information/faq/6642</li>
+<li>Compound V3: https://defillama.com/protocol/compound-v3</li>
+<li>COMP token capture: https://defillama.com/token/COMP</li>
+<li>0x pricing: https://0x.org/pricing</li>
+<li>0x protocol fees: https://docs.0xprotocol.org/en/development/basics/protocol_fees.html</li>
+<li>0x staking: https://governance.0xprotocol.org/staking</li>
+<li>0x governance status: https://help.0x.org/articles/3953981845-how-to-get-support-for-0x-protocol-0x-governance-or-zrx-staking-questions</li>
+<li>Oasis ROFL: https://docs.oasis.io/build/rofl/</li>
+<li>Oasis tokenomics: https://docs.oasis.io/general/oasis-network/token-metrics-and-distribution/</li>
+<li>Oasis explorer: https://explorer.oasis.io/</li>
+<li>Kraken LRC statement: https://assets-cms.kraken.com/files/51n36hrp/facade/9bba763b7717e758aa564b10fb0733fb3f18134d.pdf</li>
+<li>The Block Loopring shutdown: https://www.theblock.co/news/defi/2026-06-29-loopring-sunsets-dex-406492</li>
+</ul></section></div><footer class="publication-footer"><a href="index.html#research-library">Все новые материалы</a> · <a href="index.html#contact">Обсудить проект</a></footer></main><script src="assets/app.js"></script></body></html>

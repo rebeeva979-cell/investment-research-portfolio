@@ -1,0 +1,16 @@
+﻿parameter,value,unit,status,comment
+Forecast start year,2027,year,to_be_set,Forecast horizon 2027-2031
+Forecast end year,2031,year,to_be_set,Forecast horizon 2027-2031
+Tax rate,,%,to_be_verified,Use normalized cash tax rate
+WACC,,%,to_be_estimated,Do not reuse 22% as verified market input
+Terminal growth,,%,to_be_estimated,Must be below WACC and justified
+Revenue growth - Bear,,%,to_be_estimated,Driver-based scenario
+Revenue growth - Base,,%,to_be_estimated,Driver-based scenario
+Revenue growth - Bull,,%,to_be_estimated,Driver-based scenario
+EBIT margin,,%,to_be_estimated,Normalize operating expenses first
+D&A,,RUB_mn,to_be_verified,Separate depreciation and amortization
+CAPEX,,RUB_mn,to_be_verified,Cash capex; exclude equity contributions unless justified
+Change in NWC,,RUB_mn,to_be_verified,Operating NWC only
+Excess cash,,RUB_mn,to_be_verified,Exclude restricted/operational cash
+Interest-bearing debt,,RUB_mn,to_be_verified,Include debt-like liabilities as appropriate
+Non-controlling interests,,RUB_mn,to_be_calculated,After consolidation perimeter is confirmed
