@@ -9,6 +9,7 @@ build:
 	cd $(ONCHAIN) && $(PYTHON) build_outputs.py
 	cp $(ONCHAIN)/data/*.csv docs/data/
 	cp $(ONCHAIN)/assets/*.svg docs/assets/
+	$(PYTHON) scripts/build_research_catalog.py
 
 refresh:
 	cd $(ONCHAIN) && $(PYTHON) fetch_onchain.py --refresh

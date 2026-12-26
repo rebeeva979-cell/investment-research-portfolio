@@ -7,6 +7,8 @@
 
 ## Start here
 
+- **Search all research and models:** [`docs/research.html`](docs/research.html) · [catalog CSV](docs/data/research_catalog.csv). Filter by work type and readiness; labels describe the material, not a new investment verdict.
+
 - **Live bilingual portfolio (RU/EN):** https://rebeeva979-cell.github.io/investment-research-portfolio/
 - **Venture & Sector Research #01 (DEX Landscape):** [`docs/dex-landscape.html`](docs/dex-landscape.html) · [full memo](12_DEX_LANDSCAPE/DEX_INVESTMENT_LANDSCAPE_2026-11-30.md)
 - **Cross-asset & DeFi screening matrix:** [`docs/screen.html`](docs/screen.html)

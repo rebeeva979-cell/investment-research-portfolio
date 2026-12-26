@@ -10,6 +10,8 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parents[1] / "docs"
 
+CATALOG_NOTE = '<aside class="card" id="catalog-context" style="margin-bottom:26px"><p><span class="ru">Эта матрица сохраняет исходный срез 30.11.2026. Более поздние разборы, предварительные кейсы и учебные модели собраны в каталоге. Данные и статусы матрицы при обновлении навигации не пересчитывались.</span><span class="en">This matrix retains its original 30 Nov 2026 snapshot. The catalog includes later research, preliminary cases and learning models. Matrix data and verdicts were not recalculated during this navigation update.</span></p><a class="btn" href="research.html"><span class="ru">Все исследования и модели</span><span class="en">All research and models</span> →</a></aside>'
+
 ROWS = [
     # ticker, link, mcap, fm, hold90_ann, mult, badge_cls, status, note_ru, note_en
     ("SKY", "sky.html", "$1.10B", "1.01", "$87.7M", "12.7× FDV", "live", "ADD · STAGED",
@@ -147,6 +149,7 @@ def main() -> None:
 </div></header>
 
 <main class="wrap" style="padding-top:34px">
+  {CATALOG_NOTE}
   <div class="table-wrap"><table>
     <thead><tr>
       <th>{bi('Актив', 'Asset')}</th>

@@ -44,6 +44,7 @@ EXPECTED_PAGES = [
     "services.html",
     "method.html",
     "cv.html",
+    "research.html",
     "getcourse.html",
     "zrx.html",
     "tenbagger.html",

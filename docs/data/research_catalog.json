@@ -1,0 +1,379 @@
+{
+  "catalog_updated": "2026-12-26",
+  "scope": "Navigation metadata only. Readiness is not an investment recommendation or a new verification of underlying data.",
+  "entries": [
+    {
+      "id": "ethfi",
+      "title_ru": "ETHFI — путь выкупа и права держателя",
+      "title_en": "ETHFI — buyback flows and holder economics",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Кошельки, сделки, предложение токена и сверка источников.",
+      "summary_en": "Wallets, trades, token supply and source reconciliation.",
+      "href": "ethfi.html",
+      "links": [
+        {
+          "href": "onchain-sql.html",
+          "label_ru": "SQL / RPC",
+          "label_en": "SQL / RPC"
+        }
+      ],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "zntl",
+      "title_ru": "Zentalis — клиника, капитал и rNPV",
+      "title_en": "Zentalis — clinical risk, financing and rNPV",
+      "kind": "equity",
+      "readiness": "snapshot",
+      "summary_ru": "Связь денежных средств, выпуска акций и сценарной стоимости.",
+      "summary_en": "Cash, new shares and scenario-based per-share value.",
+      "href": "zntl.html",
+      "links": [
+        {
+          "href": "zntl-dashboard.html",
+          "label_ru": "Модель rNPV",
+          "label_en": "rNPV model"
+        }
+      ],
+      "dates_ru": "Исследование 20.12.2026; даты финансовых строк указаны отдельно",
+      "dates_en": "Research 20 Dec 2026; financial inputs have separate dates"
+    },
+    {
+      "id": "getcourse",
+      "title_ru": "GetCourse — качество прибыли и периметр группы",
+      "title_en": "GetCourse — earnings quality and group perimeter",
+      "kind": "company",
+      "readiness": "preliminary",
+      "summary_ru": "Standalone-отчётность и связанные компании; консолидация и итоговый DCF не завершены.",
+      "summary_en": "Standalone statements and related entities; consolidation and final DCF remain incomplete.",
+      "href": "getcourse.html",
+      "links": [
+        {
+          "href": "data/publications/GetCourse_DCF_Workbook.xlsx",
+          "label_ru": "Шаблон DCF · XLSX",
+          "label_en": "DCF template · XLSX"
+        }
+      ],
+      "dates_ru": "Исследовательский срез 25.12.2026",
+      "dates_en": "Research cut-off 25 Dec 2026"
+    },
+    {
+      "id": "zrx",
+      "title_ru": "ZRX / 0x — использование продукта и value capture",
+      "title_en": "ZRX / 0x — product usage and value capture",
+      "kind": "token",
+      "readiness": "preliminary",
+      "summary_ru": "Реестр доказательств и пробелы в оценке прав держателя токена.",
+      "summary_en": "Evidence register and unresolved token-holder economics.",
+      "href": "zrx.html",
+      "links": [
+        {
+          "href": "data/publications/ZRX_Research_2026-12-25.zip",
+          "label_ru": "Данные и код · ZIP",
+          "label_en": "Data and code · ZIP"
+        }
+      ],
+      "dates_ru": "Исследовательский срез 25.12.2026",
+      "dates_en": "Research cut-off 25 Dec 2026"
+    },
+    {
+      "id": "tenbagger",
+      "title_ru": "Tenbagger — шесть исследовательских гипотез",
+      "title_en": "Tenbagger — six research hypotheses",
+      "kind": "screening",
+      "readiness": "preliminary",
+      "summary_ru": "COMP, VSEH, ZRX, ROSE, LRC и SBER: фильтры доказательств и обратная оценка.",
+      "summary_en": "COMP, VSEH, ZRX, ROSE, LRC and SBER: evidence filters and reverse valuation.",
+      "href": "tenbagger.html",
+      "links": [
+        {
+          "href": "tenbagger-screener.html",
+          "label_ru": "Интерактивный скринер",
+          "label_en": "Interactive screener"
+        }
+      ],
+      "dates_ru": "Отчёт 24.12; рыночные ориентиры 23.12.2026",
+      "dates_en": "Report 24 Dec; market references 23 Dec 2026"
+    },
+    {
+      "id": "modeling",
+      "title_ru": "Бизнес-планирование и финансовое моделирование",
+      "title_en": "Business planning and financial modeling",
+      "kind": "learning",
+      "readiness": "educational",
+      "summary_ru": "Учебник и модель на 12 месяцев. Вымышленный бизнес Financial AI Audit.",
+      "summary_en": "Study guide and 12-month model for the fictional Financial AI Audit business.",
+      "href": "financial-modeling.html",
+      "links": [
+        {
+          "href": "data/publications/Financial_AI_Audit_Financial_Model_Template.xlsx",
+          "label_ru": "Учебная модель · XLSX",
+          "label_en": "Training model · XLSX"
+        }
+      ],
+      "dates_ru": "Все числа — учебные допущения",
+      "dates_en": "All figures are fictional training assumptions"
+    },
+    {
+      "id": "uni",
+      "title_ru": "UNI — предложение и сжигание",
+      "title_en": "UNI — supply and burns",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Различие источников supply и проверка движения токенов.",
+      "summary_en": "Supply-source reconciliation and token-flow checks.",
+      "href": "uni.html",
+      "links": [
+        {
+          "href": "onchain-sql.html",
+          "label_ru": "SQL / RPC",
+          "label_en": "SQL / RPC"
+        }
+      ],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "sky",
+      "title_ru": "SKY — экономика стейблкоина и держателя",
+      "title_en": "SKY — stablecoin and holder economics",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Предложение, стейкинг, потоки и зависимость экономики от ставок.",
+      "summary_en": "Supply, staking, flows and rate-sensitive economics.",
+      "href": "sky.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "lyft",
+      "title_ru": "LYFT — мост от отчётного к устойчивому FCF",
+      "title_en": "LYFT — reported versus recurring FCF",
+      "kind": "equity",
+      "readiness": "snapshot",
+      "summary_ru": "Оборотный капитал, SBC и качество денежного потока.",
+      "summary_en": "Working capital, stock-based compensation and cash-flow quality.",
+      "href": "lyft.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "aapl",
+      "title_ru": "Apple — качество бизнеса и DCF",
+      "title_en": "Apple — business quality and DCF",
+      "kind": "equity",
+      "readiness": "snapshot",
+      "summary_ru": "Оценка бизнеса, предпосылки роста и сценарный калькулятор.",
+      "summary_en": "Business valuation, growth assumptions and scenario calculator.",
+      "href": "aapl.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "gpro",
+      "title_ru": "GoPro — сделка, финансирование и риск",
+      "title_en": "GoPro — deal financing and risk",
+      "kind": "equity",
+      "readiness": "snapshot",
+      "summary_ru": "Условия сделки, потребность в капитале и альтернативные исходы.",
+      "summary_en": "Deal conditions, funding requirements and alternative outcomes.",
+      "href": "gpro.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "anthropic",
+      "title_ru": "Anthropic — рост, затраты и сценарная оценка",
+      "title_en": "Anthropic — growth, costs and scenario valuation",
+      "kind": "company",
+      "readiness": "snapshot",
+      "summary_ru": "Долгосрочные предпосылки выручки, вычислительных затрат и стоимости.",
+      "summary_en": "Long-term revenue, compute-cost and valuation assumptions.",
+      "href": "ant.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "avail",
+      "title_ru": "AVAIL — фундаментальный и on-chain разбор",
+      "title_en": "AVAIL — fundamental and on-chain research",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Предложение, использование сети и исходные исследовательские материалы.",
+      "summary_en": "Supply, network usage and underlying research materials.",
+      "href": "avail-research.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "egld",
+      "title_ru": "EGLD — экономика сети и сценарии",
+      "title_en": "EGLD — network economics and scenarios",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Валидаторы, использование сети и драйверы оценки.",
+      "summary_en": "Validators, adoption and valuation drivers.",
+      "href": "egld-research.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "morpho",
+      "title_ru": "MORPHO — экономика протокола и токена",
+      "title_en": "MORPHO — protocol versus token economics",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Разделение депозитов, комиссий, выручки и прав держателей.",
+      "summary_en": "Deposits, fees, protocol revenue and token-holder rights.",
+      "href": "morpho.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "hype",
+      "title_ru": "HYPE — обратная оценка и ожидания роста",
+      "title_en": "HYPE — reverse valuation and growth expectations",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Какие операционные предпосылки требует модель стоимости.",
+      "summary_en": "Operating assumptions required by the valuation model.",
+      "href": "hype.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "ltc",
+      "title_ru": "LTC — спрос, эмиссия и безопасность сети",
+      "title_en": "LTC — demand, issuance and network security",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Роль комиссий, наград майнерам и халвинга.",
+      "summary_en": "Fees, miner rewards and halving economics.",
+      "href": "ltc.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "snx",
+      "title_ru": "SNX — блокировка и предложение токена",
+      "title_en": "SNX — token lock and supply",
+      "kind": "token",
+      "readiness": "snapshot",
+      "summary_ru": "Условия хранения токенов, эмиссия и экономический смысл блокировки.",
+      "summary_en": "Token custody, issuance and the economics of locking.",
+      "href": "snx.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "sql-rpc",
+      "title_ru": "SQL / RPC — воспроизводимая сверка",
+      "title_en": "SQL / RPC — reproducible reconciliation",
+      "kind": "data",
+      "readiness": "snapshot",
+      "summary_ru": "Запросы и проверка цепочки данных на примерах ETHFI и UNI.",
+      "summary_en": "Queries and data-lineage checks using ETHFI and UNI examples.",
+      "href": "onchain-sql.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "buybacks",
+      "title_ru": "Top-100 — исследование обратных выкупов",
+      "title_en": "Top-100 — buyback research",
+      "kind": "data",
+      "readiness": "snapshot",
+      "summary_ru": "Проверка механизма выкупа и связи с экономикой держателя.",
+      "summary_en": "Buyback-mechanism research and holder-economics questions.",
+      "href": "buybacks-top100.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "dex",
+      "title_ru": "DEX — отраслевой ландшафт",
+      "title_en": "DEX — sector landscape",
+      "kind": "sector",
+      "readiness": "snapshot",
+      "summary_ru": "Бизнес-модели торговой инфраструктуры и сравнительная экономика.",
+      "summary_en": "Trading-infrastructure business models and comparative economics.",
+      "href": "dex-landscape.html",
+      "links": [
+        {
+          "href": "dex-cex-memo.html",
+          "label_ru": "Мемо DEX / CEX",
+          "label_en": "DEX / CEX memo"
+        }
+      ],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "stablecoins",
+      "title_ru": "Стейблкоины и платежи",
+      "title_en": "Stablecoins and payments",
+      "kind": "sector",
+      "readiness": "snapshot",
+      "summary_ru": "Экономика платежной инфраструктуры и исследовательская карта сектора.",
+      "summary_en": "Payment-infrastructure economics and sector research.",
+      "href": "stablecoins.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "venture",
+      "title_ru": "Venture intelligence — новые компании",
+      "title_en": "Venture intelligence — emerging companies",
+      "kind": "sector",
+      "readiness": "snapshot",
+      "summary_ru": "Исследовательская подборка компаний, рынков и источников.",
+      "summary_en": "Research collection of companies, markets and sources.",
+      "href": "vc-intelligence.html",
+      "links": [],
+      "dates_ru": "Даты наблюдений и ограничения — внутри кейса",
+      "dates_en": "Observation dates and limits are shown in the case"
+    },
+    {
+      "id": "cross-asset",
+      "title_ru": "Кросс-активная матрица",
+      "title_en": "Cross-asset screening matrix",
+      "kind": "screening",
+      "readiness": "snapshot",
+      "summary_ru": "Исходный фильтр по денежному потоку, оценке и размытию.",
+      "summary_en": "Original cash-flow, valuation and dilution screen.",
+      "href": "screen.html",
+      "links": [],
+      "dates_ru": "Матрица сохраняет исходный срез 30.11.2026",
+      "dates_en": "Matrix retains its original 30 Nov 2026 snapshot"
+    },
+    {
+      "id": "ai-evaluation",
+      "title_ru": "Financial AI Evaluation — учебный бенчмарк",
+      "title_en": "Financial AI Evaluation — educational benchmark",
+      "kind": "learning",
+      "readiness": "educational",
+      "summary_ru": "Набор заданий и критериев оценки финансовых ответов AI.",
+      "summary_en": "Cases and scoring criteria for evaluating financial AI answers.",
+      "href": "ai-evaluation.html",
+      "links": [],
+      "dates_ru": "Самостоятельный учебный проект; условия и примеры внутри",
+      "dates_en": "Self-directed educational project; scope and examples inside"
+    }
+  ]
+}
