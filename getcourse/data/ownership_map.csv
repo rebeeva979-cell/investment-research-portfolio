@@ -1,0 +1,13 @@
+entity,owner,ownership_pct,effective_date_or_period,evidence_status,interpretation
+Sistema GetCourse,InvestTechCenter,31.73714,2025/2026 registry snapshot,registry_aggregator,Current reported stake; full capitalization and voting rights require official extract
+Sistema GetCourse,ACORN LLC,15,2026 registry snapshot,registry_aggregator,Displayed share; full list may be incomplete in search excerpt
+Sistema GetCourse,Greum Limited Cyprus,12,2026 registry snapshot,registry_aggregator,Foreign legal entity; beneficial ownership/citizenship not established
+Sistema GetCourse,West Street EMS Partners Luxembourg,7,2026 registry snapshot,registry_aggregator,Foreign legal entity; exact fund/partner structure requires documents
+Sistema GetCourse,West Street EMS Partners Employee Offshore Fund LP,2,2026 registry snapshot,registry_aggregator,Foreign legal entity; exact structure and rights require documents
+Sistema GetCourse,Janeville Limited Cyprus,historic,2021-2023,historic_registry_and_press,Historic shareholder; not current according to current register history
+Sistema GetCourse,Bradley Hall Holdings Limited UK,historic,2021_press,historic_press,Reported in 2021 shareholder snapshot; current status not established
+Internet Universitet,Sistema GetCourse,100,2025/2026 registry,registry_aggregator,Wholly owned subsidiary
+BotHelp,Internet Universitet,95,2025/2026 registry,registry_aggregator,Combined group ownership 100% when adding direct GetCourse 5%
+BotHelp,Sistema GetCourse,5,2025/2026 registry,registry_aggregator,Combined group ownership 100% when adding indirect 95%
+InvestTechCenter,Internet Universitet,47.86,from 2025-07-30,registry_aggregator,Not enough alone to establish control
+InvestTechCenter,Tatyana Korobova,52.14,from 2025-06-24,registry_aggregator,Individual co-owner

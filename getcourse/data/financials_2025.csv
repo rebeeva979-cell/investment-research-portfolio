@@ -1,0 +1,25 @@
+entity,metric,2025_RUB_m,2024_RUB_m,source_status,notes
+Sistema GetCourse,revenue,6290.875,6404.267,reported_statement_extract,Standalone
+Sistema GetCourse,cost_of_sales,3413.791,3222.050,reported_statement_extract,Standalone
+Sistema GetCourse,gross_profit,2877.084,3182.217,reported_statement_extract,Standalone
+Sistema GetCourse,selling_expenses,284.584,593.090,reported_statement_extract,Standalone
+Sistema GetCourse,administrative_expenses,586.022,452.201,reported_statement_extract,Standalone
+Sistema GetCourse,profit_from_sales_EBIT_proxy,2006.478,2136.926,reported_statement_extract,Standalone
+Sistema GetCourse,subsidiary_property_contribution_expense,4700.344,190.000,reported_statement_extract,Recipient and accounting counterpart unresolved
+Sistema GetCourse,net_income,-2430.877,2316.429,reported_statement_extract,Standalone
+Sistema GetCourse,cash_contribution_to_subsidiary,2577.506,,reported_cash_flow_extract,Not reconciled to P&L expense
+BotHelp,revenue,350.736,270.536,financial_statement_extract,Standalone
+BotHelp,gross_profit,231.275,180.286,financial_statement_extract,Standalone
+BotHelp,profit_from_sales,183.183,171.191,financial_statement_extract,Standalone
+BotHelp,net_income,197.751,171.011,financial_statement_extract,Standalone
+BotHelp,CFO,122.545,20.454,financial_statement_extract,Cash-flow closing cash conflicts with balance sheet
+BotHelp,cash_balance,3.151,6.297,financial_statement_extract,Balance sheet
+BotHelp,cash_flow_closing_cash,-84.761,,extracted_cash_flow,Unresolved contradiction; do not rely on value
+BotHelp,intangible_assets,97.729,51.015,financial_statement_extract,Increase not reconciled to extracted investment cash flow
+BotHelp,financial_investments,32.241,93.267,financial_statement_extract,Decrease not reconciled to extracted investment cash flow
+Internet Universitet,revenue,95.947,77.955,secondary_aggregator,Provisional; full form/notes not retrieved
+Internet Universitet,net_income,-2463.142,,secondary_aggregator,Provisional; full form/notes not retrieved
+Internet Universitet,creditor_debt,1850,,secondary_aggregator,Classification and maturity unknown
+InvestTechCenter,total_assets,2569.947,,simplified_statement_extract,Standalone
+InvestTechCenter,combined_noncurrent_assets_line_1170,2564.329,,simplified_statement_extract,Composition not itemized
+InvestTechCenter,cash_balance,5.196,,simplified_statement_extract,Standalone

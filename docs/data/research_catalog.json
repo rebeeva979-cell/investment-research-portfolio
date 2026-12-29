@@ -1,5 +1,5 @@
 {
-  "catalog_updated": "2026-12-26",
+  "catalog_updated": "2026-12-29",
   "scope": "Navigation metadata only. Readiness is not an investment recommendation or a new verification of underlying data.",
   "entries": [
     {
@@ -42,22 +42,27 @@
     },
     {
       "id": "getcourse",
-      "title_ru": "GetCourse — качество прибыли и периметр группы",
-      "title_en": "GetCourse — earnings quality and group perimeter",
+      "title_ru": "GetCourse (v1.1) — качество прибыли, периметр группы и EV DCF",
+      "title_en": "GetCourse (v1.1) — earnings quality, group perimeter and EV DCF",
       "kind": "company",
-      "readiness": "preliminary",
-      "summary_ru": "Standalone-отчётность и связанные компании; консолидация и итоговый DCF не завершены.",
-      "summary_en": "Standalone statements and related entities; consolidation and final DCF remain incomplete.",
+      "readiness": "snapshot",
+      "summary_ru": "РСБУ 2025, вклад ₽4.70 млрд в ДЗО (разрыв ₽2.12 млрд с кэшем), связанные компании и нормализованный FCFF DCF (EV ₽4.0 / 7.2 / 11.4 млрд, без оценки Equity).",
+      "summary_en": "FY2025 standalone statements, RUB 4.70bn subsidiary contribution (RUB 2.12bn cash gap), related entities, and normalized FCFF DCF (EV RUB 4.0 / 7.2 / 11.4bn, EV only).",
       "href": "getcourse.html",
       "links": [
         {
-          "href": "data/publications/GetCourse_DCF_Workbook.xlsx",
-          "label_ru": "Шаблон DCF · XLSX",
-          "label_en": "DCF template · XLSX"
+          "href": "data/publications/GetCourse_GitHub_v1_1.zip",
+          "label_ru": "Пакет v1.1 · ZIP",
+          "label_en": "v1.1 package · ZIP"
+        },
+        {
+          "href": "data/getcourse_dcf_scenarios.csv",
+          "label_ru": "Сценарии DCF · CSV",
+          "label_en": "DCF scenarios · CSV"
         }
       ],
-      "dates_ru": "Исследовательский срез 25.12.2026",
-      "dates_en": "Research cut-off 25 Dec 2026"
+      "dates_ru": "Версия 1.1 · срез 28.12.2026 (отчётность FY2025)",
+      "dates_en": "Version 1.1 · cut-off 28 Dec 2026 (FY2025 filings)"
     },
     {
       "id": "zrx",

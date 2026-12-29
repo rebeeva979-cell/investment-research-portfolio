@@ -54,9 +54,9 @@ Full numbers, sources and limitations: [`04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_202
 | [ANT](05_OTHER_ASSETS/ANTHROPIC_RESEARCH_BRIEF.md) | `2026-11-22` | IPO valuation, dilution and compute commitments | `wait` |
 | [HNT](07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md) | `2026-11-22` | Carrier usage, DC burn, BME and HIP-149 dilution | `wait` |
 
-## Research additions — published 26 December 2026
+## Research additions — updated 29 December 2026
 
-- **GetCourse (research cut-off 25 Dec):** [read case](docs/getcourse.html) · [research files](21_GETCOURSE_RESEARCH_2026-12-25/README_RU.md). Earnings quality and group perimeter; consolidation and final DCF are incomplete.
+- **GetCourse v1.1 (research cut-off 28 Dec 2026, FY2025):** [bilingual case & interactive FCFF DCF](docs/getcourse.html) · [GitHub package `getcourse/`](getcourse/) ([report](getcourse/research_report.md), [stdlib DCF model](getcourse/model/dcf_model.py), [financials CSV](getcourse/data/financials_2025.csv), [source register](getcourse/data/source_register.csv)) · [archived 25 Dec v1.0 draft](21_GETCOURSE_RESEARCH_2026-12-25/README_RU.md). Separates RUB 2.006bn operating profit from the RUB 4.700bn subsidiary-property contribution charge (RUB 2.578bn cash outflow; RUB 2.123bn gap) and models EV-only scenarios (RUB 4.0 / 7.2 / 11.4bn; no equity bridge claimed).
 - **ZRX / 0x (25 Dec):** [read report](docs/zrx.html) · [evidence and validation code](22_ZRX_RESEARCH_2026-12-25/README.md). Preliminary WATCH, not a completed on-chain audit.
 - **Tenbagger (23–24 Dec):** [full report](docs/tenbagger.html) · [interactive screener](docs/tenbagger-screener.html). Original 23 Dec package retained; 24 Dec report and supplementary sources added separately.
 - **Financial modeling study pack:** [read guide and download DOCX/XLSX](docs/financial-modeling.html) · [source files](23_FINANCIAL_MODELING_STUDY/README.md). Fictional training business, not actual operating results.
@@ -78,10 +78,13 @@ docs/                       public bilingual site (GitHub Pages root)
    ethfi.html               full ETHFI on-chain forensics case
    uni.html, sky.html       UNI and SKY holder cash-flow cases
    lyft.html, morpho.html   LYFT SEC 10-Q FCF bridge and MORPHO fee-switch case
+   aapl.html, getcourse.html AAPL 9Y DCF + 5-peer panel and GetCourse v1.1 EV-only FCFF DCF
+   zntl.html, gpro.html, ant.html Biotech rNPV, distressed merger arb, and SEC 424B4 IPO 9Y DCF
    snx.html, ltc.html       SNX SIP-423 overhang and LTC mining economics
    method.html              evidence taxonomy, pipeline, checklists
    cv.html                  web CV + EN/RU PDFs
    assets/                  CSS, JS, SVG charts, CSV, PDFs
+getcourse/                  GetCourse v1.1 (FY2025) accounting forensics, CSVs & stdlib FCFF DCF
 01_LTC/ … 05_OTHER_ASSETS/  research cases and data packs
 04_ETHFI/                   ETHFI thesis, model, risk, on-chain report
    onchain/                  reproducible fetch → build → check pipeline

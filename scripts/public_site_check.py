@@ -158,6 +158,7 @@ def main() -> int:
         ROOT / "04_ETHFI" / "test_ethfi_valuation.py",
         ROOT / "13_STABLECOINS_PAYMENTS" / "test_stablecoins.py",
         ROOT / "15_VC_INTELLIGENCE" / "test_vc_intelligence.py",
+        ROOT / "getcourse" / "test_getcourse_dcf.py",
     ]
     tests_run = 0
     for ts in test_scripts:
