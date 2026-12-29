@@ -1,4 +1,26 @@
-<!doctype html><html lang="ru" data-lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ZRX / 0x — продукт и доход держателя токена — Marina Rebeeva</title><meta name="description" content="Разделение использования 0x и экономических прав ZRX. Срез исследования: 25.12.2026."><link rel="canonical" href="https://rebeeva979-cell.github.io/investment-research-portfolio/zrx.html"><meta name="theme-color" content="#07101c"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="ZRX / 0x — продукт и доход держателя токена"><meta property="og:description" content="Разделение использования 0x и экономических прав ZRX. Срез исследования: 25.12.2026."><meta property="og:url" content="https://rebeeva979-cell.github.io/investment-research-portfolio/zrx.html"><meta property="og:image" content="https://rebeeva979-cell.github.io/investment-research-portfolio/assets/og-cover.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://rebeeva979-cell.github.io/investment-research-portfolio/assets/og-cover.png"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/research-publications.css"></head><body><nav class="nav">
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZRX / 0x (v1.1) — product monetization vs token value accrual | Marina Rebeeva</title>
+<meta name="description" content="ZRX / 0x Protocol research as of 28 Dec 2026: 0.15% API fee at the product layer, but protocol fee = 0 * tx.gasprice since Sep 2021, dormant governance and 0.00 ETH staking rewards. HOLD / WATCHLIST, no holder cash flow demonstrated.">
+<link rel="canonical" href="https://rebeeva979-cell.github.io/investment-research-portfolio/zrx.html">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<meta name="theme-color" content="#07101c">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ZRX / 0x (v1.1) — product monetization vs token value accrual | Marina Rebeeva">
+<meta property="og:description" content="0x monetizes its API (0.15% EVM fee), but ZRX holders have no demonstrated claim: protocol fee 0, governance dormant, staking rewards 0.00 ETH. HOLD / WATCHLIST as of 28 Dec 2026.">
+<meta property="og:url" content="https://rebeeva979-cell.github.io/investment-research-portfolio/zrx.html">
+<meta property="og:image" content="https://rebeeva979-cell.github.io/investment-research-portfolio/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://rebeeva979-cell.github.io/investment-research-portfolio/assets/og-cover.png">
+<link rel="stylesheet" href="assets/style.css">
+<style>.pub-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}</style>
+</head>
+<body>
+<nav class="nav">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="monogram">MR</span>
@@ -20,179 +42,91 @@
       </div>
     </div>
   </div>
-</nav><main class="wrap publication"><header class="publication-head"><p class="eyebrow">RESEARCH LIBRARY · опубликовано 26.12.2026</p><h1>ZRX / 0x — продукт и доход держателя токена</h1><p class="lede">Разделение использования 0x и экономических прав ZRX. Срез исследования: 25.12.2026.</p><p class="publication-note">Предварительный вывод автора: WATCH; денежный поток держателям не установлен. Исходные статусы доказательств сохранены. Это публикация датированного исследования, без нового RPC-аудита и обновления рыночных метрик.</p><div class="publication-actions"><a class="btn" href="data/publications/ZRX_Research_2026-12-25.zip">Скачать пакет ZIP</a><a class="btn" href="https://github.com/rebeeva979-cell/investment-research-portfolio/tree/main/22_ZRX_RESEARCH_2026-12-25">Данные и код на GitHub</a></div></header><div class="publication-body"><h2>ZRX (0x Protocol) — Token Research</h2>
-<p><strong>As of:</strong> 25 December 2026<br />
-<strong>Status:</strong> Preliminary / evidence-led research, not final investment valuation<br />
-<strong>Network:</strong> Ethereum ERC-20<br />
-<strong>Token contract:</strong> <code>0xe41d2489571d322189246dafa5ebde1f4699f498</code></p>
-<h3>1. Executive summary</h3>
-<p>0x is trading infrastructure: its APIs and smart-contract system route and settle token swaps across multiple liquidity sources and EVM networks. The protocol's product usage must be separated from the economics of its governance token, ZRX.</p>
-<p>The key finding from the initial source review is a material <strong>value-accrual gap</strong>:</p>
-<ul>
-<li>ZRX is described as the governance token.</li>
-<li>The historical staking design linked ZRX staking and market-maker incentives to protocol fees.</li>
-<li>0x's current support documentation (last updated 18 June 2026) says governance is dormant following the deployment of 0x Settler in 2024.</li>
-<li>The official staking interface states that protocol fees are paused; it displays weekly rewards of 0.00 ETH.</li>
-<li>Legacy protocol-fee documentation itself states that fees were removed for Exchange V3 and V4 in September 2021.</li>
-</ul>
-<p>Therefore, trading volume on 0x cannot be treated as revenue accruing to ZRX holders. At this stage, the evidence does <strong>not</strong> support a cash-flow-based token valuation.</p>
-<p><strong>Preliminary stance: WATCH / NOT INVESTABLE ON CASH-FLOW THESIS until value accrual and governance activity are independently re-established.</strong> This is a research classification, not a price target or personalized investment recommendation.</p>
-<h3>2. Protocol overview and business model</h3>
-<p>0x provides infrastructure for token trading. Its APIs aggregate liquidity and route swaps; transactions are settled through smart contracts. The September 2026 Kraken asset statement describes 130+ liquidity sources across 15+ EVM-compatible networks and more than 60 million trades settled, with cumulative trade value above $154 billion. These are issuer/venue ecosystem scale indicators, not ZRX revenue.</p>
-<p>The current architecture must be evaluated around the Settler contracts and the Swap/Gasless APIs. Historical Exchange V3/V4 staking economics should not be projected forward without evidence that the mechanism is active in the current product architecture.</p>
-<h3>3. Token design and utility</h3>
-<h4>3.1 Supply</h4>
-<p>The token has a stated hard cap of 1,000,000,000 ZRX. The Ethereum token contract is listed in official 0x documentation as <code>0xe41d2489571d322189246dafa5ebde1f4699f498</code>.</p>
-<p>This package does not claim that the full 1 billion is circulating. Circulating supply, treasury balances, vesting/unlock schedules, and beneficial ownership require a separate dated contract-level and wallet-level reconciliation.</p>
-<h4>3.2 Governance</h4>
-<p>ZRX has historically represented governance voting power. However, 0x's support article updated 18 June 2026 says governance is currently dormant following the rollout of 0x Settler in mid-2024, and says it is unlikely to become active in the near future absent a compelling event.</p>
-<p>The DAO treasury interface continues to describe ZRX-holder control over treasury allocations. That interface is evidence of the governance design and treasury framework; it does not by itself prove active governance participation or current economic value transfer.</p>
-<h4>3.3 Staking and rewards</h4>
-<p>The legacy staking specification describes staking pools, maker rewards, and voting weight. It is historical mechanism documentation, not proof of current rewards.</p>
-<p>The live staking interface currently states that protocol fees are paused and reports weekly rewards of 0.00 ETH. This is a critical negative datapoint for a yield/value-accrual thesis.</p>
-<h3>4. Usage and monetization</h3>
-<p>DefiLlama's 0x page reported the following aggregator-volume snapshot when checked for this research:</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>Metric</th>
-<th style="text-align: right;">Snapshot</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>DEX aggregator volume, 24h</td>
-<td style="text-align: right;">$7.69m</td>
-</tr>
-<tr>
-<td>DEX aggregator volume, 7d</td>
-<td style="text-align: right;">$59.22m</td>
-</tr>
-<tr>
-<td>DEX aggregator volume, 30d</td>
-<td style="text-align: right;">$501.69m</td>
-</tr>
-<tr>
-<td>Cumulative DEX aggregator volume</td>
-<td style="text-align: right;">$35.674bn</td>
-</tr>
-</tbody>
-</table></div>
-<p>These are aggregator trading-volume metrics. They are <strong>not</strong> protocol fees, revenue, profit, treasury income, or holder distributions. They may also be affected by chain coverage, attribution methodology, routing and aggregation definitions. The snapshot is stored in <code>data/market_snapshot.csv</code>.</p>
-<p>A revenue model requires independently verified:
-1. 0x protocol fees actually collected under the current Settler/API architecture;
-2. revenue retained by ZeroEx Inc. versus DAO/treasury or third parties;
-3. recurring operating costs, incentives, rebates and partner economics;
-4. any explicit mechanism distributing value to ZRX holders.</p>
-<p>No such complete, current dataset was established in this preliminary pass.</p>
-<h3>5. Value-accrual assessment</h3>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>Potential mechanism</th>
-<th>Evidence status</th>
-<th>Preliminary interpretation</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Governance rights</td>
-<td>Documented; activity described as dormant</td>
-<td>Utility exists in design, but current governance demand is weak/unproven</td>
-</tr>
-<tr>
-<td>Staking rewards</td>
-<td>Interface says fees paused; weekly rewards 0.00 ETH</td>
-<td>No current reward stream demonstrated</td>
-</tr>
-<tr>
-<td>Protocol fee sharing</td>
-<td>Legacy mechanism documented; fees removed from V3/V4 in 2021</td>
-<td>Cannot be assumed active</td>
-</tr>
-<tr>
-<td>Treasury exposure</td>
-<td>DAO treasury interface describes ZRX-holder control</td>
-<td>Governance optionality, not direct cash flow</td>
-</tr>
-<tr>
-<td>Buybacks/burns</td>
-<td>Not verified in this research pass</td>
-<td>Do not include in valuation</td>
-</tr>
-<tr>
-<td>Direct revenue claim</td>
-<td>Not established</td>
-<td>No DCF based on volume</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Conclusion:</strong> 0x product adoption can be commercially meaningful while ZRX token value capture remains limited. The token thesis must be assessed independently from protocol usage.</p>
-<h3>6. Bear / Base / Bull framework</h3>
-<p>This is a qualitative scenario framework, not a price forecast.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>Scenario</th>
-<th>Conditions</th>
-<th>Token implication</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Bear</td>
-<td>Governance remains dormant; no fee/reward mechanism; product usage does not create ZRX demand</td>
-<td>ZRX behaves primarily as a speculative governance token; volume growth may not translate into token value</td>
-</tr>
-<tr>
-<td>Base</td>
-<td>0x maintains API/settlement usage, but ZRX utility remains governance-oriented and inactive</td>
-<td>Product survives; token value accrual remains weak or difficult to quantify</td>
-</tr>
-<tr>
-<td>Bull</td>
-<td>Governance reactivates; transparent fee capture is introduced; a legally and technically durable mechanism links net protocol economics to ZRX</td>
-<td>A fundamental valuation framework may become possible after implementation and cash-flow verification</td>
-</tr>
-</tbody>
-</table></div>
-<p>No numerical token price targets are assigned because a current holder cash-flow stream and defensible supply/market snapshot have not been verified.</p>
-<h3>7. Risks</h3>
-<ol>
-<li><strong>Value-accrual risk:</strong> protocol usage may not benefit ZRX holders.</li>
-<li><strong>Governance inactivity:</strong> official support documentation describes governance as dormant.</li>
-<li><strong>Legacy-documentation risk:</strong> old staking and fee pages can create a misleading impression of active rewards.</li>
-<li><strong>Competition:</strong> DEX aggregators compete on execution quality, liquidity access, pricing, latency, chain coverage and integrations.</li>
-<li><strong>Business/token separation:</strong> ZeroEx Inc. product monetization, partner economics and DAO treasury activity must not be conflated with token-holder economics.</li>
-<li><strong>Smart-contract and operational risk:</strong> routing, settlement, bridge integrations, API availability and contract upgrades introduce technical risks.</li>
-<li><strong>Regulatory risk:</strong> trading infrastructure and token-related governance may face jurisdiction-specific regulatory constraints.</li>
-<li><strong>Data attribution risk:</strong> aggregator volume is not equivalent to unique underlying exchange volume or protocol revenue.</li>
-</ol>
-<h3>8. What must be verified before final valuation</h3>
-<ul>
-<li>Current ZRX total supply via <code>totalSupply()</code> and dated circulating-supply methodology.</li>
-<li>Holder concentration and labeled exchange, treasury, vesting, team and contract wallets.</li>
-<li>Current DAO treasury balances and historical net outflows.</li>
-<li>Current governance proposal/voting activity, not just the existence of a governance portal.</li>
-<li>Current Settler/API fee schedule and evidence of actual fees collected.</li>
-<li>Whether any active staking contract distributes rewards; reconcile on-chain flows with the staking UI.</li>
-<li>Buyback, burn, or treasury acquisition activity, if any.</li>
-<li>30d/90d protocol revenue and operating-cost proxies with attribution definitions.</li>
-<li>Market price, circulating market cap, FDV, liquidity and unlock schedule on one common timestamp.</li>
-</ul>
-<h3>9. Preliminary investment conclusion</h3>
-<p><strong>Classification: WATCH — value accrual not demonstrated.</strong></p>
-<p>The strongest negative evidence is not that 0x lacks product usage; it is that the documented token utility appears disconnected from current product economics. DefiLlama's volume snapshot confirms measurable routed trading activity, but the official governance/staking evidence does not establish an active holder reward mechanism.</p>
-<p>The research should only move from WATCH to a positive fundamental thesis if primary-source verification demonstrates (a) active governance demand or another durable token utility, and (b) a transparent, recurring and material mechanism connecting protocol economics to ZRX.</p>
-<h3>10. Sources</h3>
-<p>See <code>data/source_register.csv</code> and <code>data/claims_ledger.csv</code>. Key primary sources:
-- 0x official contract addresses and token contract.
-- 0x official support article on governance/staking status.
-- 0x official staking interface.
-- 0x official protocol-fee documentation.
-- 0x protocol staking specification.
-- 0x DAO treasury interface.
-- DefiLlama 0x protocol dashboard.
-- Kraken UK Crypto Asset Statement (27 September 2026), used as a secondary disclosure source for protocol scale and token description.</p>
-<hr />
-<p><em>Research note: This is an initial, source-backed screening package. It is not a complete archive-RPC audit, legal opinion, tax opinion, or individualized investment recommendation.</em></p></div><footer class="publication-footer"><a href="research.html">Каталог исследований</a> · <a href="index.html#contact">Обсудить проект</a></footer></main><script src="assets/app.js"></script></body></html>
+</nav>
+
+<header class="report-hero"><div class="wrap">
+  <p class="tiny dim" style="margin:0 0 18px"><a href="research.html">← <span class="ru">Каталог исследований</span><span class="en">Research catalog</span></a> &nbsp;/&nbsp; Crypto &amp; Digital Assets · Token value-accrual audit</p>
+  <div class="meta"><span class="ticker" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(110,231,200,.3);padding:3px 7px;border-radius:5px">ZRX</span><span class="badge wait">HOLD / WATCHLIST</span><span class="mono dim">v1.1 · 0x Protocol · as of 28.12.2026 · DONE WITH LIMITATIONS</span><span class="mono dim">7 min read</span></div>
+  <h1 class="ru">Продукт 0x зарабатывает, но держатель ZRX — нет: успех API ≠ денежный поток токену.</h1>
+  <h1 class="en">0x monetizes its product, ZRX holders do not: API success ≠ token cash flow.</h1>
+  <p class="dek ru">0x продаёт инфраструктуру торговли (Swap, Cross-Chain, Gasless API, 370+ источников ликвидности, 17+ сетей) с комиссией 0.15% на EVM и сбором trade surplus. Но по первичным источникам протокольная комиссия Exchange V3/V4 отменена 29.09.2021 (формула <code>0 * tx.gasprice</code>), governance официально «спит» после перехода на Settler в 2024 году, а дашборд стейкинга показывает 0.00 ETH недельных наград. Связь выручки API с держателями ZRX не подтверждена.</p>
+  <p class="dek en">0x sells trading infrastructure (Swap, Cross-Chain, Gasless APIs, 370+ liquidity sources, 17+ chains) with a 0.15% EVM fee and trade-surplus collection. Yet primary sources show Exchange V3/V4 protocol fees were removed on 29 Sep 2021 (formula <code>0 * tx.gasprice</code>), governance is officially dormant since the 2024 Settler deployment, and the staking dashboard shows 0.00 ETH weekly rewards. No link from API revenue to ZRX holders is evidenced.</p>
+  <div class="kpi">
+    <div><b>$0.061</b><span class="ru">цена 28.12 · MCap ≈ $51.75M</span><span class="en">price 28 Dec · MCap ≈ $51.75M</span></div>
+    <div><b>84.84%</b><span class="ru">в обращении (848.4M / 1B)</span><span class="en">circulating (848.4M / 1B)</span></div>
+    <div><b>0 · 0.00 ETH</b><span class="ru">прот. комиссия · награды стейкинга</span><span class="en">protocol fee · staking rewards</span></div>
+    <div class="warn"><b>HOLD / WATCHLIST</b><span class="ru">поток держателю не доказан</span><span class="en">no holder cash flow shown</span></div>
+  </div>
+  <div class="pub-actions">
+    <a class="btn primary" href="data/publications/ZRX_Research_GitHub_2026-12-28.zip"><span class="ru">Скачать пакет v1.1 (ZIP)</span><span class="en">Download v1.1 package (ZIP)</span> <span class="arrow">↓</span></a>
+    <a class="btn" href="data/ZRX_Investment_Memo_2026-12-28.md"><span class="ru">Инвестмемо v1.1 (.md)</span><span class="en">Investment memo v1.1 (.md)</span> <span class="arrow">↗</span></a>
+    <a class="btn" href="https://github.com/rebeeva979-cell/investment-research-portfolio/tree/main/zrx" target="_blank" rel="noopener"><span class="ru">Материалы на GitHub (zrx/)</span><span class="en">Files on GitHub (zrx/)</span> <span class="arrow">↗</span></a>
+  </div>
+</div></header>
+
+<main class="wrap" style="padding-top:38px"><div class="report-grid"><article class="report-body">
+  <div class="callout amber">
+    <p class="ru" style="margin:0"><b>Главный вывод:</b> у продукта есть правдоподобная и монетизированная бизнес-модель, у токена — нет доказанного существенного права на эту монетизацию. Поэтому ни мультипликатор к выручке, ни DCF по выручке API к ZRX не применяются.</p>
+    <p class="en" style="margin:0"><b>Core finding:</b> the product has a plausible, monetized business model; the token has no demonstrated, material claim on it. Neither a revenue multiple nor an API-revenue DCF is applied to ZRX.</p>
+  </div>
+
+  <h2 class="ru">1. Три слоя экономики: что доказано и чего нельзя выводить</h2>
+  <h2 class="en">1. Three economic layers: what is evidenced vs what cannot be inferred</h2>
+  <div class="table-wrap"><table><thead><tr><th><span class="ru">Слой</span><span class="en">Layer</span></th><th><span class="ru">Что подтверждено</span><span class="en">What is evidenced</span></th><th><span class="ru">Что нельзя выводить</span><span class="en">What cannot be inferred</span></th></tr></thead><tbody>
+    <tr><td>API / <span class="ru">продукт</span><span class="en">product</span></td><td><span class="ru">Комиссия 0.15% на EVM (Standard), сбор trade surplus, монетизация для интеграторов</span><span class="en">0.15% EVM fee (Standard), trade-surplus collection, integrator monetization</span></td><td><span class="ru">Аудированная выручка, маржа, кэш</span><span class="en">Audited revenue, margin, cash balance</span></td></tr>
+    <tr><td><span class="ru">Протокол</span><span class="en">Protocol</span></td><td><span class="ru">Комиссии V3/V4 отменены (ZEIP-91, 29.09.2021); текущая формула <code>0 * tx.gasprice</code></span><span class="en">V3/V4 fees removed (ZEIP-91, 29 Sep 2021); current formula <code>0 * tx.gasprice</code></span></td><td><span class="ru">Что комиссии API — это протокольные комиссии</span><span class="en">That API fees are protocol fees</span></td></tr>
+    <tr><td><span class="ru">Держатель ZRX</span><span class="en">ZRX holder</span></td><td><span class="ru">Награды стейкинга 0.00 ETH/нед.; governance спит (Help Center, 18.06.2026)</span><span class="en">Staking rewards 0.00 ETH/week; governance dormant (Help Center, 18 Jun 2026)</span></td><td><span class="ru">Доходность, buyback, burn, дивиденд или право на выручку компании</span><span class="en">Yield, buyback, burn, dividend or claim on company revenue</span></td></tr>
+  </tbody></table></div>
+
+  <h2 class="ru">2. Предложение и рыночный срез (28.12.2026)</h2>
+  <h2 class="en">2. Supply and market snapshot (28 Dec 2026)</h2>
+  <p class="ru">Цена ≈ $0.061, в обращении 848,396,563 ZRX из 1,000,000,000 (84.84%). Капитализация в обращении = $0.061 × 848.4M ≈ <strong>$51.75M</strong> (CryptoSlate показывает ≈ $51.54M из-за другого момента среза цены), FDV ≈ <strong>$61.0M</strong>. Разрыв 15–16% между обращением и максимумом сам по себе не доказывает давления продаж: нужен проверенный анализ кошельков, вестинга и прав вывода — в этом выпуске он не завершён.</p>
+  <p class="en">Price ≈ $0.061; circulating supply 848,396,563 of 1,000,000,000 ZRX (84.84%). Circulating market cap = $0.061 × 848.4M ≈ <strong>$51.75M</strong> (CryptoSlate shows ≈ $51.54M due to a different price timestamp); FDV ≈ <strong>$61.0M</strong>. The 15–16% gap to max supply is not proof of selling pressure; verified wallet, vesting and withdrawal-rights analysis is required and is not complete in this release.</p>
+
+  <h2 class="ru">3. Сценарная чувствительность — не целевые цены</h2>
+  <h2 class="en">3. Scenario sensitivity — not price targets</h2>
+  <div class="table-wrap"><table><thead><tr><th class="num-r"><span class="ru">Кратность</span><span class="en">Multiple</span></th><th class="num-r"><span class="ru">Цена</span><span class="en">Implied price</span></th><th class="num-r">MCap (circ.)</th><th class="num-r">FDV</th></tr></thead><tbody>
+    <tr><td class="num-r">1×</td><td class="num-r">$0.061</td><td class="num-r">$51.75M</td><td class="num-r">$61.0M</td></tr>
+    <tr><td class="num-r">2×</td><td class="num-r">$0.122</td><td class="num-r">$103.50M</td><td class="num-r">$122.0M</td></tr>
+    <tr><td class="num-r">5×</td><td class="num-r">$0.305</td><td class="num-r">$258.76M</td><td class="num-r">$305.0M</td></tr>
+    <tr><td class="num-r">10×</td><td class="num-r">$0.610</td><td class="num-r">$517.52M</td><td class="num-r">$610.0M</td></tr>
+  </tbody></table></div>
+  <p class="ru tiny dim">Обращение и максимальное предложение зафиксированы. Значения совпадают с <code>zrx/scenario_model.csv</code> и проверяются автотестом <code>zrx/test_zrx_scenarios.py</code>. 10× означало бы FDV ≈ $610M — для этого нужен механизм захвата стоимости токеном, а не только рост продукта.</p>
+  <p class="en tiny dim">Circulating and max supply held constant. Values match <code>zrx/scenario_model.csv</code> and are checked by <code>zrx/test_zrx_scenarios.py</code>. A 10× outcome implies ≈ $610M FDV, which would require a token value-capture mechanism, not product growth alone.</p>
+
+  <h2 class="ru">4. Bull / Base / Bear</h2>
+  <h2 class="en">4. Bull / Base / Bear</h2>
+  <ul class="ru">
+    <li><b>Bull:</b> 0x сохраняет позиции в инфраструктуре; governance возрождается и вводит юридически и технически реальный механизм value accrual.</li>
+    <li><b>Base:</b> продукт монетизирует API, экономика остаётся на уровне компании; токен торгуется на ликвидности, наследии и ожиданиях редизайна.</li>
+    <li><b>Bear:</b> конкуренция сжимает монетизацию API, governance спит дальше, у держателей нет права на выручку; возможный навес предложения (требует проверки кошельков).</li>
+  </ul>
+  <ul class="en">
+    <li><b>Bull:</b> 0x remains a recognized infrastructure provider; governance revives and adopts a credible value-accrual mechanism.</li>
+    <li><b>Base:</b> product monetizes APIs at the company layer; token trades on liquidity, legacy design and redesign optionality.</li>
+    <li><b>Bear:</b> API competition compresses monetization, governance stays dormant, holders keep no revenue claim; possible supply overhang (needs wallet verification).</li>
+  </ul>
+
+  <h2 class="ru">5. Decision Card (v1.1 · 28.12.2026)</h2>
+  <h2 class="en">5. Decision Card (v1.1 · 28 Dec 2026)</h2>
+  <div class="table-wrap"><table><tbody>
+    <tr><th><span class="ru">Статус</span><span class="en">Status</span></th><td><strong>HOLD / WATCHLIST</strong> (<span class="ru">не тезис о накоплении стоимости токеном</span><span class="en">not a value-accrual thesis</span>) · <code>DONE WITH LIMITATIONS</code></td></tr>
+    <tr><th><span class="ru">Условия пересмотра</span><span class="en">Reopen triggers</span></th><td><span class="ru">Реализованный ZEIP с долей выручки / buyback / burn для ZRX; возобновление наград стейкинга; активная governance с контролем над активами; проверенное сокращение ликвидного предложения; аудированная отчётность 0x</span><span class="en">Implemented ZEIP with revenue share / buyback / burn for ZRX; resumed staking rewards; active governance controlling assets; verified reduction in liquid supply; audited 0x financials</span></td></tr>
+    <tr><th><span class="ru">Не выполнено</span><span class="en">Not completed</span></th><td><span class="ru">90-дневный анализ переводов крупных держателей; контроль кошельков External Development Pool / Team Vesting / ZRX Vault; казна DAO; выручка 0x по продуктам</span><span class="en">90-day transfer analysis of large holders; control of External Development Pool / Team Vesting / ZRX Vault wallets; DAO treasury; 0x revenue by product</span></td></tr>
+  </tbody></table></div>
+
+  <h2 class="ru">6. Источники и история версий</h2>
+  <h2 class="en">6. Sources &amp; version history</h2>
+  <ul>
+    <li><a href="https://docs.0xprotocol.org/en/latest/basics/protocol_fees.html" target="_blank" rel="noopener">0x Protocol — Protocol Fees (ZEIP-91, <code>0 * tx.gasprice</code>)</a></li>
+    <li><a href="https://help.0x.org/articles/3953981845-how-to-get-support-for-0x-protocol-0x-governance-or-zrx-staking-questions" target="_blank" rel="noopener">0x Help Center — governance dormant (18.06.2026)</a></li>
+    <li><a href="https://0x.org/pricing" target="_blank" rel="noopener">0x — API pricing (0.15% EVM fee)</a> · <a href="https://governance.0xprotocol.org/staking" target="_blank" rel="noopener">Staking dashboard (0.00 ETH)</a></li>
+    <li><a href="https://etherscan.io/token/0xe41d2489571d322189246dafa5ebde1f4699f498" target="_blank" rel="noopener">Etherscan — ZRX contract</a> · <a href="https://cryptoslate.com/coins/0x/" target="_blank" rel="noopener">CryptoSlate market snapshot</a></li>
+    <li><a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/zrx/sources.md" target="_blank" rel="noopener">Full source register</a> · <a href="https://github.com/rebeeva979-cell/investment-research-portfolio/blob/main/zrx/limitations.md" target="_blank" rel="noopener">Limitations &amp; reopen checklist</a></li>
+    <li><span class="ru">Архив v1.0 (25.12.2026, предварительный WATCH):</span><span class="en">Archived v1.0 (25 Dec 2026, preliminary WATCH):</span> <a href="data/publications/ZRX_Research_2026-12-25.zip">ZRX_Research_2026-12-25.zip</a> · <a href="https://github.com/rebeeva979-cell/investment-research-portfolio/tree/main/22_ZRX_RESEARCH_2026-12-25" target="_blank" rel="noopener"><code>22_ZRX_RESEARCH_2026-12-25/</code></a></li>
+  </ul>
+  <div class="callout"><p class="ru" style="margin:0">Независимое исследование на дату среза (28.12.2026), не инвестиционная рекомендация. Рыночные данные — сторонние снимки; перед любыми решениями обновите их.</p><p class="en" style="margin:0">Point-in-time independent research (28 Dec 2026), not investment advice. Market data are third-party snapshots; refresh before any decision.</p></div>
+</article></div></main>
+<footer class="footer"><div class="wrap"><span>© Marina Rebeeva · independent research · <a href="research.html"><span class="ru">Каталог исследований</span><span class="en">Research catalog</span></a></span><span class="mono">ZRX v1.1 · 28.12.2026</span></div></footer>
+<script src="assets/app.js"></script>
+</body></html>

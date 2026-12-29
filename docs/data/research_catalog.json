@@ -66,22 +66,27 @@
     },
     {
       "id": "zrx",
-      "title_ru": "ZRX / 0x — использование продукта и value capture",
-      "title_en": "ZRX / 0x — product usage and value capture",
+      "title_ru": "ZRX / 0x (v1.1) — монетизация продукта против прав держателя",
+      "title_en": "ZRX / 0x (v1.1) — product monetization vs holder value accrual",
       "kind": "token",
-      "readiness": "preliminary",
-      "summary_ru": "Реестр доказательств и пробелы в оценке прав держателя токена.",
-      "summary_en": "Evidence register and unresolved token-holder economics.",
+      "readiness": "snapshot",
+      "summary_ru": "API берёт 0.15%, но протокольная комиссия = 0, governance спит, награды стейкинга 0.00 ETH. HOLD / WATCHLIST, сценарии без целевых цен.",
+      "summary_en": "API charges 0.15%, but protocol fee is 0, governance dormant, staking rewards 0.00 ETH. HOLD / WATCHLIST; sensitivities, not targets.",
       "href": "zrx.html",
       "links": [
         {
-          "href": "data/publications/ZRX_Research_2026-12-25.zip",
-          "label_ru": "Данные и код · ZIP",
-          "label_en": "Data and code · ZIP"
+          "href": "data/publications/ZRX_Research_GitHub_2026-12-28.zip",
+          "label_ru": "Пакет v1.1 · ZIP",
+          "label_en": "v1.1 package · ZIP"
+        },
+        {
+          "href": "data/zrx_scenario_model.csv",
+          "label_ru": "Сценарии · CSV",
+          "label_en": "Scenarios · CSV"
         }
       ],
-      "dates_ru": "Исследовательский срез 25.12.2026",
-      "dates_en": "Research cut-off 25 Dec 2026"
+      "dates_ru": "Версия 1.1 · срез 28.12.2026 (DONE WITH LIMITATIONS)",
+      "dates_en": "Version 1.1 · cut-off 28 Dec 2026 (done with limitations)"
     },
     {
       "id": "tenbagger",
