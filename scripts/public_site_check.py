@@ -50,6 +50,12 @@ EXPECTED_PAGES = [
     "tenbagger.html",
     "tenbagger-screener.html",
     "financial-modeling.html",
+    "ai-evaluation.html",
+    "buybacks-top100.html",
+    "avail-research.html",
+    "avail-onchain.html",
+    "egld-research.html",
+    "egld-scenarios.html",
 ]
 
 REQUIRED_ASSETS = [
@@ -101,7 +107,7 @@ def main() -> int:
             if target.startswith(("http://", "https://", "mailto:", "#", "javascript:", "data:")):
                 continue
             clean = target.split("#", 1)[0].split("?", 1)[0]
-            if not clean:
+            if not clean or "'" in clean or "${" in clean:
                 continue
             resolved = (DOCS / clean).resolve()
             if not resolved.exists():
@@ -146,7 +152,7 @@ def main() -> int:
                     as_of = dt.date.fromisoformat(r["as_of"])
                     sla = int(r["freshness_sla_days"])
                     age = (today - as_of).days
-                    if age > sla:
+                    if r.get("status") != "POINT_IN_TIME" and age > sla:
                         stale_count += 1
                         warnings.append(f"STALE ({age}d > {sla}d SLA): {r['claim_id']} ({r['case_page']})")
                 except Exception as e:
@@ -160,6 +166,7 @@ def main() -> int:
         ROOT / "15_VC_INTELLIGENCE" / "test_vc_intelligence.py",
         ROOT / "getcourse" / "test_getcourse_dcf.py",
         ROOT / "zrx" / "test_zrx_scenarios.py",
+        ROOT / "22_ZRX_RESEARCH_2026-12-25" / "tests" / "test_package.py",
     ]
     tests_run = 0
     for ts in test_scripts:

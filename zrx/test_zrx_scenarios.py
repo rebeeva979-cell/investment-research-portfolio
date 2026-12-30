@@ -38,6 +38,9 @@ class TestZrxScenarioModel(unittest.TestCase):
             (ZRX_DIR / "investment_memo.md").read_text(encoding="utf-8"),
             (DOCS_DATA / "ZRX_Investment_Memo_2026-12-28.md").read_text(encoding="utf-8"),
         )
+        memo = (ZRX_DIR / "investment_memo.md").read_text(encoding="utf-8")
+        self.assertIn("$258.76M", memo)
+        self.assertNotIn("$258.26M", memo)
 
 
 if __name__ == "__main__":

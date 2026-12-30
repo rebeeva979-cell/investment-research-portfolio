@@ -19,19 +19,16 @@
 GitHub Pages serves `docs/` as the site root. Internal career notes, personal IPS,
 personal holdings and private work plans are intentionally excluded from the public repository.
 
-## Lead case — ETHFI (`as_of: 2026-11-24` snapshot; valuation model `as_of: 2026-11-30`)
+## Lead case — ETHFI (`as_of: 2026-11-24` full snapshot → `2026-12-14` direct RPC audit)
 
 Question: does the documented buyback actually return value to ETHFI holders?
 
-What the on-chain work found (synced with `04_ETHFI/onchain/data/ethfi_metrics.csv`; full claim dates & SLAs tracked in [`FRESHNESS_REGISTER.csv`](FRESHNESS_REGISTER.csv)):
-
-- **667 matched CoW orders** bought **3,105,084 ETHFI for $1,975,784** (average **$0.6363**) between 8 September and 24 November 2026 (69 active days, average 45,001 ETHFI/day).
-- The flow runs from Funding Safe `0xf40bcc…f7021` → Buyback Safe `0x43f4ca…6408c` → CoW `0x9008D1…0ab41` → an ops EOA and LayerZero.
+- **Direct RPC audit (`2026-12-14`, [`docs/onchain-sql.html`](docs/onchain-sql.html)):** **4,277,928 ETHFI** bought for **$2,437,084 USDC** via CoW (**824–826** trades, VWAP **$0.5697**, `Diff = 0.000000` vs RPC), plus **$950k USDC** (27.8%) routed outside CoW; **0 ETHFI burned** and **0 routed to sETHFI**.
+- **Committed snapshot pipeline (`2026-11-24`, `04_ETHFI/onchain/data/ethfi_metrics.csv`; full claim dates tracked in [`FRESHNESS_REGISTER.csv`](FRESHNESS_REGISTER.csv)):** 667 matched CoW orders bought 3,105,084 ETHFI for $1,975,784 (average $0.6363, 69 active days); Funding Safe `0xf40bcc…f7021` → Buyback Safe `0x43f4ca…6408c` → CoW `0x9008D1…0ab41` → ops EOA & LayerZero.
 - **No ETHFI went from the buyback Safe to sETHFI.** Holder revenue is **$0** over the last 30 and 90 days; the last non-zero observation is 1 April 2026.
-- Buyback / revenue is **19.8%** over 30 days versus a 30% buyback allocation (60% including cashback, unverified); annualised it is **$9.07M** (**1.95%** of market cap) and covers ~**30.8%** of scheduled unlocks. Position mark vs spot ($0.466) is **−26.7%**.
-- Supply has three conflicting bases: on-chain 998,535,999; CoinGecko 998,535,999 (treats total as circulating); DefiLlama 983,600,557 + 16,399,443 locked = 1B. On-chain burn is 1,464,001.
-- Top-10 wallets hold **62.19%** of supply; EOA float is 47.5% with a top-1 EOA at 21.4% of float.
-- DEX depth is **$1.23M** (0.26% of market cap); a $250k sale costs ~38.8% by Uniswap QuoterV2.
+- Buyback / revenue was **19.8%** over 30 days (Nov snapshot); annualised $9.07M (1.95% of market cap) covering ~30.8% of scheduled unlocks.
+- Supply has three conflicting bases: on-chain 998,535,999; CoinGecko 998,535,999; DefiLlama 983,600,557 + 16,399,443 locked = 1B. On-chain burn is 1,464,001.
+- Top-10 wallets hold **62.19%** of supply; DEX depth **$1.23M** (0.26% of market cap); $250k sale slippage ~38.8% via Uniswap QuoterV2.
 - Research verdict: **WAIT**, with explicit upgrade and invalidation triggers.
 
 Full numbers, sources and limitations: [`04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_2026-11-20.md`](04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_2026-11-20.md).
@@ -42,16 +39,19 @@ Full numbers, sources and limitations: [`04_ETHFI/ETHFI_ONCHAIN_VERIFICATION_202
 
 | Case | `as_of` | Question | Public Status |
 |---|---|---|---|
-| [UNI](docs/uni.html) | `2026-11-28` | Do Uniswap fees reach the UNI holder? 4.81M UNI burned in 90d verified at `0xdead` via archive RPC | `conditional add (staged)` |
-| [SKY](docs/sky.html) | `2026-11-30` | Is the token backed by real holder cash flow? 12.8× FDV, F/M 1.01, −18M SKY 90d deflation | `conditional add (staged)` |
-| [LYFT](docs/lyft.html) | `2026-11-28` | Do rides convert into clean FCF? SEC 10-Q bridge net of SBC and insurance reserves (6.5–7.9× EV) | `conditional add` |
+| [GetCourse v1.1](docs/getcourse.html) | `2026-12-28` | RUB 2.43B net loss vs RUB 2.01B EBIT & RUB 4.70B subsidiary contribution; EV-only FCFF DCF (RUB 4.0 / 7.2 / 11.4B) | `watchlist / valuation-sensitive` |
+| [ZRX / 0x v1.1](docs/zrx.html) | `2026-12-28` | 0.15% API fee vs `0 * tx.gasprice` protocol fee, dormant governance & 0.00 ETH staking rewards | `hold / watchlist` |
+| [AAPL](docs/aapl.html) | `2026-12-21` | FY26 10-K: $136.1B FCF, 85–100% R&D-adj ROIC, 5-peer panel, interactive 9Y DCF ($225.75 Base vs $337.76) | `wait (valuation risk)` |
+| [ZNTL](docs/zntl.html) | `2026-12-20` | Biotech rNPV ($0.25 / $0.95 / $4.30 vs $1.42), $228.9M cash vs $11.43M/mo burn & ATM dilution | `wait / binary` |
+| [GPRO](docs/gpro.html) | `2026-12-21` | Distressed merger arb (+115.5% gross spread) vs Dec 31 / Jan 5 funding gates & NWC break-even matrix | `wait / no-go` |
+| [ANT](docs/ant.html) | `2026-12-21` | SEC 424B4 IPO audit: 85.5% functional GM vs $900.9B compute commitments & 9Y DCF ($64.65 vs $155.07) | `watch / wait` |
+| [LYFT](docs/lyft.html) | `2026-12-16` | Revised ADD → WAIT: stripping $599.8M working-capital inflow & SBC lifts EV/FCF from 4.24× to 42.21× | `wait (revised)` |
+| [UNI](docs/uni.html) | `2026-12-14` | Archive RPC: 115.83M UNI burned permanently at `0xdead` (+1.04M in 14d Dec), 0 Timelock outflows | `conditional add (staged)` |
+| [SKY](docs/sky.html) | `2026-12-14` | $87.7M/yr holder flow (12.8× FDV, 30 Nov), paused on 14% fund buyout proposal (−38% discount) & rate risk | `wait (governance risk)` |
+| [ETHFI](docs/ethfi.html) | `2026-12-14` | Direct RPC: 4.28M ETHFI ($2.44M CoW) + $950k non-CoW; 0 burned and $0 to sETHFI holders | `wait` |
 | [MORPHO](docs/morpho.html) | `2026-11-30` | Does the MORPHO holder receive protocol revenue? $9.59B TVL, fee switch OFF ($0 to holders) | `wait` |
-| [ETHFI](docs/ethfi.html) | `2026-11-24` | Does the CoW buyback ($1.98M) reach sETHFI holders? $0 holder revenue since Apr 2026 | `wait` |
 | [LTC](docs/ltc.html) | `2026-11-30` | Is Litecoin's security paid for by real demand or by emissions? Fee share 0.20% | `wait` |
 | [SNX](docs/snx.html) | `2026-11-28` | Does SIP-423 lock remove sell-side risk? 236.5M SNX in 3-of-5 Safe, 303× gap to $10M hurdle | `defensive` |
-| [GPRO](05_OTHER_ASSETS/GPRO_RESEARCH_BRIEF.md) | `2026-11-23` | Merger probability vs residual downside | `wait` |
-| [ZNTL](05_OTHER_ASSETS/ZNTL_RESEARCH_BRIEF.md) | `2026-11-23` | Cash runway, clinical risk and dilution | `wait` |
-| [ANT](05_OTHER_ASSETS/ANTHROPIC_RESEARCH_BRIEF.md) | `2026-11-22` | IPO valuation, dilution and compute commitments | `wait` |
 | [HNT](07_HNT/HNT_RESEARCH_BRIEF-2026-11-22.md) | `2026-11-22` | Carrier usage, DC burn, BME and HIP-149 dilution | `wait` |
 
 ## Research additions — updated 29 December 2026

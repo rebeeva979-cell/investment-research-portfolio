@@ -28,6 +28,7 @@
     </a>
     <div class="navlinks">
       <a href="index.html#work"><span class="ru">Кейсы</span><span class="en">Work</span></a>
+      <a href="research.html"><span class="ru">Каталог</span><span class="en">Catalog</span></a>
       <a href="screen.html"><span class="ru">Скрининг</span><span class="en">Screen</span></a>
       <a href="dex-landscape.html"><span class="ru">Секторы</span><span class="en">Sectors</span></a>
       <a href="onchain-sql.html"><span class="ru">SQL / RPC</span><span class="en">SQL / RPC</span></a>
@@ -47,8 +48,7 @@
 <header class="report-hero"><div class="wrap">
   <p class="tiny dim" style="margin:0 0 18px"><a href="research.html">← <span class="ru">Каталог исследований</span><span class="en">Research catalog</span></a> &nbsp;/&nbsp; Crypto &amp; Digital Assets · Token value-accrual audit</p>
   <div class="meta"><span class="ticker" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mint);border:1px solid rgba(110,231,200,.3);padding:3px 7px;border-radius:5px">ZRX</span><span class="badge wait">HOLD / WATCHLIST</span><span class="mono dim">v1.1 · 0x Protocol · as of 28.12.2026 · DONE WITH LIMITATIONS</span><span class="mono dim">7 min read</span></div>
-  <h1 class="ru">Продукт 0x зарабатывает, но держатель ZRX — нет: успех API ≠ денежный поток токену.</h1>
-  <h1 class="en">0x monetizes its product, ZRX holders do not: API success ≠ token cash flow.</h1>
+  <h1><span class="ru">Продукт 0x зарабатывает, но держатель ZRX — нет: успех API ≠ денежный поток токену.</span><span class="en">0x monetizes its product, ZRX holders do not: API success ≠ token cash flow.</span></h1>
   <p class="dek ru">0x продаёт инфраструктуру торговли (Swap, Cross-Chain, Gasless API, 370+ источников ликвидности, 17+ сетей) с комиссией 0.15% на EVM и сбором trade surplus. Но по первичным источникам протокольная комиссия Exchange V3/V4 отменена 29.09.2021 (формула <code>0 * tx.gasprice</code>), governance официально «спит» после перехода на Settler в 2024 году, а дашборд стейкинга показывает 0.00 ETH недельных наград. Связь выручки API с держателями ZRX не подтверждена.</p>
   <p class="dek en">0x sells trading infrastructure (Swap, Cross-Chain, Gasless APIs, 370+ liquidity sources, 17+ chains) with a 0.15% EVM fee and trade-surplus collection. Yet primary sources show Exchange V3/V4 protocol fees were removed on 29 Sep 2021 (formula <code>0 * tx.gasprice</code>), governance is officially dormant since the 2024 Settler deployment, and the staking dashboard shows 0.00 ETH weekly rewards. No link from API revenue to ZRX holders is evidenced.</p>
   <div class="kpi">
@@ -93,6 +93,15 @@
   </tbody></table></div>
   <p class="ru tiny dim">Обращение и максимальное предложение зафиксированы. Значения совпадают с <code>zrx/scenario_model.csv</code> и проверяются автотестом <code>zrx/test_zrx_scenarios.py</code>. 10× означало бы FDV ≈ $610M — для этого нужен механизм захвата стоимости токеном, а не только рост продукта.</p>
   <p class="en tiny dim">Circulating and max supply held constant. Values match <code>zrx/scenario_model.csv</code> and are checked by <code>zrx/test_zrx_scenarios.py</code>. A 10× outcome implies ≈ $610M FDV, which would require a token value-capture mechanism, not product growth alone.</p>
+
+  <h2 class="ru">3.1 Сравнение value capture по портфолио (ZRX vs UNI / ETHFI / SKY)</h2>
+  <h2 class="en">3.1 Cross-portfolio value-capture comparison (ZRX vs UNI / ETHFI / SKY)</h2>
+  <div class="table-wrap"><table><thead><tr><th><span class="ru">Токен</span><span class="en">Token</span></th><th><span class="ru">Монетизация продукта</span><span class="en">Product monetization</span></th><th><span class="ru">Поток держателю</span><span class="en">Holder cash flow</span></th><th><span class="ru">Статус</span><span class="en">Verdict</span></th></tr></thead><tbody>
+    <tr><td><strong>ZRX</strong></td><td><span class="ru">0.15% API fee (компания)</span><span class="en">0.15% API fee (company)</span></td><td><span class="ru">0 · стейкинг 0.00 ETH</span><span class="en">0 · 0.00 ETH staking</span></td><td><strong>HOLD / WATCHLIST</strong></td></tr>
+    <tr><td><a href="ethfi.html">ETHFI</a></td><td><span class="ru">Выручка протокола + выкуп CoW</span><span class="en">Protocol rev + CoW buyback</span></td><td><span class="ru">$0 на sETHFI / 0 burn (RPC)</span><span class="en">$0 to sETHFI / 0 burn (RPC)</span></td><td>WAIT</td></tr>
+    <tr><td><a href="sky.html">SKY</a></td><td><span class="ru">Спред USDS / T-bills</span><span class="en">USDS / T-bills spread</span></td><td><span class="ru">$87.7M/год (но риск governance)</span><span class="en">$87.7M/yr (governance risk)</span></td><td>WAIT (governance)</td></tr>
+    <tr><td><a href="uni.html">UNI</a></td><td><span class="ru">Комиссии DEX + сжигание</span><span class="en">DEX fees + burn sink</span></td><td><span class="ru">115.83M UNI на 0xdead (RPC)</span><span class="en">115.83M UNI at 0xdead (RPC)</span></td><td>ADD · STAGED</td></tr>
+  </tbody></table></div>
 
   <h2 class="ru">4. Bull / Base / Bear</h2>
   <h2 class="en">4. Bull / Base / Bear</h2>

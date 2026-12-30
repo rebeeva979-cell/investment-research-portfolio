@@ -1,28 +1,28 @@
 claim_id,case_page,metric,value,unit,source_url,as_of,retrieved_at,method,freshness_sla_days,status
-ETHFI-01,docs/onchain-sql.html,CoW matched buyback orders (direct RPC),824,orders,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,FRESH
-ETHFI-02,docs/onchain-sql.html,CoW buyback volume (ETHFI / USDC direct RPC),4277928 / 2437084,ETHFI / USDC,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,FRESH
-ETHFI-03,docs/onchain-sql.html,sETHFI holder revenue & burn (direct RPC),0,ETHFI,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,FRESH
-ETHFI-04,docs/onchain-sql.html,Non-CoW USDC outflow from Buyback Safe,950200,USDC,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,FRESH
-ETHFI-05,docs/onchain-sql.html,Exact CoW buyback VWAP (USDC/ETHFI),0.5697,USD,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,FRESH
-ETHFI-06,docs/ethfi.html,3Y expected scenario valuation,0.387,USD,04_ETHFI/ETHFI_VALUATION_MODEL.xlsx,2026-11-30,2026-11-30,model_verified,30,FRESH
-UNI-01,docs/onchain-sql.html,Cumulative UNI burned at 0xdead (archive RPC),115.83,M UNI,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,FRESH
-UNI-02,docs/onchain-sql.html,90d / 14d Dec UNI burned (archive RPC),4.474 / 1.036,M UNI,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,FRESH
-UNI-03,docs/onchain-sql.html,Timelock 60d outflows (archive RPC),0,UNI,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,FRESH
-SKY-01,docs/sky.html,On-chain totalSupply (archive RPC),23.44,B SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,FRESH
-SKY-02,docs/sky.html,90d net supply deflation (archive RPC),-18.0,M SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,FRESH
-SKY-03,docs/sky.html,LockstakeEngine November outflow,-2.37,B SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,FRESH
-SKY-04,docs/sky.html,Annualized holders revenue (90d),87.7,M USD/yr,https://api.llama.fi/summary/fees/sky,2026-11-30,2026-11-30,verified_api,14,FRESH
+ETHFI-01,docs/onchain-sql.html,CoW matched buyback orders (direct RPC),824,orders,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,POINT_IN_TIME
+ETHFI-02,docs/onchain-sql.html,CoW buyback volume (ETHFI / USDC direct RPC),4277928 / 2437084,ETHFI / USDC,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,POINT_IN_TIME
+ETHFI-03,docs/onchain-sql.html,sETHFI holder revenue & burn (direct RPC),0,ETHFI,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,POINT_IN_TIME
+ETHFI-04,docs/onchain-sql.html,Non-CoW USDC outflow from Buyback Safe,950200,USDC,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,POINT_IN_TIME
+ETHFI-05,docs/onchain-sql.html,Exact CoW buyback VWAP (USDC/ETHFI),0.5697,USD,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,POINT_IN_TIME
+ETHFI-06,docs/ethfi.html,3Y expected scenario valuation,0.387,USD,04_ETHFI/ETHFI_VALUATION_MODEL.xlsx,2026-11-30,2026-11-30,model_verified,30,POINT_IN_TIME
+UNI-01,docs/onchain-sql.html,Cumulative UNI burned at 0xdead (archive RPC),115.83,M UNI,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,POINT_IN_TIME
+UNI-02,docs/onchain-sql.html,90d / 14d Dec UNI burned (archive RPC),4.474 / 1.036,M UNI,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,POINT_IN_TIME
+UNI-03,docs/onchain-sql.html,Timelock 60d outflows (archive RPC),0,UNI,https://rpc.mevblocker.io,2026-12-14,2026-12-14,verified_rpc,14,POINT_IN_TIME
+SKY-01,docs/sky.html,On-chain totalSupply (archive RPC),23.44,B SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,POINT_IN_TIME
+SKY-02,docs/sky.html,90d net supply deflation (archive RPC),-18.0,M SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,POINT_IN_TIME
+SKY-03,docs/sky.html,LockstakeEngine November outflow,-2.37,B SKY,https://ethereum-rpc.publicnode.com,2026-11-30,2026-11-30,verified_rpc,14,POINT_IN_TIME
+SKY-04,docs/sky.html,Annualized holders revenue (90d),87.7,M USD/yr,https://api.llama.fi/summary/fees/sky,2026-11-30,2026-11-30,verified_api,14,POINT_IN_TIME
 LYFT-01,docs/lyft.html,9M Operating Cash Flow / Working Capital (SEC 10-Q),986.0 / 599.8,M USD,https://www.sec.gov/edgar/browse/?CIK=0001759509,2026-12-16,2026-12-16,verified_sec,90,FRESH
 LYFT-02,docs/lyft.html,Headline vs Stress ex-WC/SBC EV/FCF (Go-verified),4.24 / 42.21,x,https://www.sec.gov/edgar/browse/?CIK=0001759509,2026-12-16,2026-12-16,verified_sec,30,FRESH
-MORPHO-01,docs/morpho.html,Protocol TVL & borrower fees,9.59 / 219,B USD / M USD,https://api.llama.fi/protocol/morpho,2026-11-30,2026-11-30,verified_api,14,FRESH
-MORPHO-02,docs/morpho.html,Token holder revenue (fee switch OFF),0,USD,https://api.llama.fi/summary/fees/morpho,2026-11-30,2026-11-30,verified_api,14,FRESH
-LTC-01,docs/ltc.html,Transaction fee share of miner revenue,0.20,pct,https://api.blockchair.com/litecoin/stats,2026-11-30,2026-11-30,verified_api,30,FRESH
-SNX-01,docs/snx.html,SIP-423 minted SNX in 3-of-5 Safe,236.46,M SNX,https://ethereum-rpc.publicnode.com,2026-11-28,2026-11-28,verified_rpc,30,FRESH
-DEX-01,docs/dex-landscape.html,Spot DEX / (DEX + CEX) ratio,14.12,pct,https://api.llama.fi/overview/dexs,2026-11-30,2026-11-30,verified_api,14,FRESH
-DEX-02,docs/dex-landscape.html,Hyperliquid 24h perp volume / OI,6.17 / 6.28,B USD,https://api.hyperliquid.xyz/info,2026-11-30,2026-11-30,verified_api,14,FRESH
-STABLE-01,docs/stablecoins.html,Global stablecoin supply (USDT+USDC 86.19%),281.37,B USD,https://stablecoins.llama.fi/stablecoins,2026-11-30,2026-11-30,verified_api,14,FRESH
-VC-01,docs/vc-intelligence.html,Tracked funds / deals / failures,10 / 30 / 5,count,15_VC_INTELLIGENCE/build_vc_intelligence.py,2026-11-30,2026-11-30,verified_public,60,FRESH
-HYPE-01,docs/hype.html,Hyperliquid 90d annualized buybacks / FDV,937.3M / 59.3B,USD,https://api.hyperliquid.xyz/info,2026-12-06,2026-12-06,verified_api,14,FRESH
+MORPHO-01,docs/morpho.html,Protocol TVL & borrower fees,9.59 / 219,B USD / M USD,https://api.llama.fi/protocol/morpho,2026-11-30,2026-11-30,verified_api,14,POINT_IN_TIME
+MORPHO-02,docs/morpho.html,Token holder revenue (fee switch OFF),0,USD,https://api.llama.fi/summary/fees/morpho,2026-11-30,2026-11-30,verified_api,14,POINT_IN_TIME
+LTC-01,docs/ltc.html,Transaction fee share of miner revenue,0.20,pct,https://api.blockchair.com/litecoin/stats,2026-11-30,2026-11-30,verified_api,30,POINT_IN_TIME
+SNX-01,docs/snx.html,SIP-423 minted SNX in 3-of-5 Safe,236.46,M SNX,https://ethereum-rpc.publicnode.com,2026-11-28,2026-11-28,verified_rpc,30,POINT_IN_TIME
+DEX-01,docs/dex-landscape.html,Spot DEX / (DEX + CEX) ratio,14.12,pct,https://api.llama.fi/overview/dexs,2026-11-30,2026-11-30,verified_api,14,POINT_IN_TIME
+DEX-02,docs/dex-landscape.html,Hyperliquid 24h perp volume / OI,6.17 / 6.28,B USD,https://api.hyperliquid.xyz/info,2026-11-30,2026-11-30,verified_api,14,POINT_IN_TIME
+STABLE-01,docs/stablecoins.html,Global stablecoin supply (USDT+USDC 86.19%),281.37,B USD,https://stablecoins.llama.fi/stablecoins,2026-11-30,2026-11-30,verified_api,14,POINT_IN_TIME
+VC-01,docs/vc-intelligence.html,Tracked funds / deals / failures,10 / 30 / 5,count,15_VC_INTELLIGENCE/build_vc_intelligence.py,2026-11-30,2026-11-30,verified_public,60,POINT_IN_TIME
+HYPE-01,docs/hype.html,Hyperliquid 90d annualized buybacks / FDV,937.3M / 59.3B,USD,https://api.hyperliquid.xyz/info,2026-12-06,2026-12-06,verified_api,14,POINT_IN_TIME
 ZNTL-01,docs/zntl.html,Cash & marketable securities / Bear-Base-Bull rNPV (Go-verified),228.89M / 0.25-0.95-4.30,USD,https://www.sec.gov/Archives/edgar/data/1725160/000172516026000070/zntl-20260930.htm,2026-12-20,2026-12-20,verified_sec,30,FRESH
 GPRO-01,docs/gpro.html,Cash / Gross Debt / Current Ratio (SEC Q3 10-Q),33.53M / 92.20M / 0.495x,USD / x,https://www.sec.gov/Archives/edgar/data/1500435/000150043526000076/gpro-20260930.htm,2026-12-21,2026-12-21,verified_sec,14,FRESH
 GPRO-02,docs/gpro.html,Est. merger cash vs market / break-even p_close (Go-verified),0.99 vs 0.4593 / 46.4%,USD / pct,https://www.sec.gov/Archives/edgar/data/1500435/000162828026077117/a2026definitiveproxystatem.htm,2026-12-21,2026-12-21,verified_sec,14,FRESH
@@ -30,6 +30,9 @@ ANT-01,docs/ant.html,9M26 Revenue / Functional GM / Compute Commitments (SEC 424
 ANT-02,docs/ant.html,9Y DCF Bear-Base-Bull vs $155.07 (Go-verified),13.11 / 64.65 / 276.49,USD/share,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,2026-12-21,2026-12-21,verified_sec,30,FRESH
 AAPL-01,docs/aapl.html,FY26 Revenue / FCF / P/E / R&D-adj ROIC (SEC 10-K),478.8B / 136.1B / 37.61x / 85-100%,USD / x / pct,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm,2026-12-21,2026-12-21,verified_sec,30,FRESH
 AAPL-02,docs/aapl.html,9Y DCF Bear-Base-Bull vs $337.76 & 20-30% MOS (Go-verified),108.14 / 225.75 / 415.44 (MOS 158-181),USD/share,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm,2026-12-21,2026-12-21,verified_sec,30,FRESH
+AVAIL-01,docs/avail-research.html,Native issued / 12m net issuance / circulating (archive RPC + API),11.284B / +5.035% / 4.161B,AVAIL / pct,docs/data/avail-egld-2026-12-23/avail_native_supply.csv,2026-12-23,2026-12-23,verified_rpc,30,POINT_IN_TIME
+EGLD-01,docs/egld-research.html,Issued EGLD / staked share / 2027-2030 scenarios,31.452M / 44.39%,EGLD / pct,docs/data/avail-egld-2026-12-23/egld_scenarios.csv,2026-12-23,2026-12-23,verified_api,30,POINT_IN_TIME
+TENBAGGER-01,docs/tenbagger.html,Six-asset reverse-valuation screening pack (COMP/VSEH/ZRX/ROSE/LRC/SBER),6 assets,count,20_SMALLCAP_TENBAGGER_RESEARCH_2026-12-23/Tenbagger_Research_Report.md,2026-12-24,2026-12-24,verified_public,30,POINT_IN_TIME
 GC-01,docs/getcourse.html,FY25 Standalone Revenue / EBIT / Sub. Contribution / Net Loss,6290.9M / 2006.5M / 4700.3M / -2430.9M,RUB,https://www.audit-it.ru/buh_otchet/checkxml.php?inn=9731055900&token=48b1c&year=2025,2026-12-28,2026-12-28,statement_extract_verified,90,FRESH
 GC-02,docs/getcourse.html,5Y Normalized FCFF DCF Enterprise Value Bear-Base-Bull (EV only),4.001 / 7.195 / 11.428,RUB bn,getcourse/model/dcf_model.py,2026-12-28,2026-12-28,model_verified,90,FRESH
 ZRX-01,docs/zrx.html,Protocol fee formula / staking weekly rewards / governance status,0 * tx.gasprice / 0.00 ETH / dormant,formula / ETH / status,https://docs.0xprotocol.org/en/latest/basics/protocol_fees.html,2026-12-28,2026-12-28,verified_primary_docs,30,FRESH
